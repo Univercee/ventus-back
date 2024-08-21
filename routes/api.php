@@ -14,5 +14,5 @@ use Illuminate\Support\Facades\Route;
 | be assigned to the "api" middleware group. Make something great!
 |
 */
-
+Route::options('/{any}', function(){ return ''; })->where('any', '.*');
 Route::post('/send', [MailController::class, 'sendEmail'])->middleware('cors');
