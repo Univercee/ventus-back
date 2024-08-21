@@ -15,4 +15,4 @@ use Illuminate\Support\Facades\Route;
 |
 */
 Route::options('/{any}', function(){ return ''; })->where('any', '.*');
-Route::post('/send', [MailController::class, 'sendEmail'])->middleware('cors');
+Route::post('/send', [MailController::class, 'sendTelegram'])->middleware('cors');
