@@ -15,8 +15,10 @@ class MailController extends Controller
         $validated = $request->validate([
             'name' => 'required',
             'phone' => 'required',
+            'count' => 'required',
+            'client_type' => 'required'
         ]);
-        $status = EmailManager::send($validated["name"], $validated["phone"]);
+        $status = EmailManager::send($validated["name"], $validated["phone"], $validated["count"], $validated["client_type"]);
         return response()->json(["status"=>$status, "timestamp"=>now()]);
     }
 
@@ -25,11 +27,15 @@ class MailController extends Controller
         $validated = $request->validate([
             'name' => 'required',
             'phone' => 'required',
+            'count' => 'required',
+            'client_type' => 'required'
         ]);
         $name = $validated['name'];
         $phone = $validated['phone'];
         $text = "Имя: $name\n";
         $text .= "Номер телефона: +$phone\n";
+        $text .= "Тип клиента: ".EmailManager::getClientType($validated["client_type"])."\n";
+        $text .= "Количество продукции: ".$validated["count"]."\n";
         $text .= "Дата обращения: ".date("Y-m-d H:i:s")."\n";
         return TeleBot::sendMessage([
             'chat_id' => 403014710,

@@ -6,6 +6,8 @@ use Illuminate\Http\Request;
 use PHPMailer\PHPMailer\PHPMailer;
 use Throwable;
 
+use function PHPUnit\Framework\returnSelf;
+
 class EmailManager
 { 
   private static $mail_to = "aleksandr.ostromogilskii@gmail.com";
@@ -36,6 +38,15 @@ class EmailManager
       return 'OK';
     } catch(Throwable $e){
       return 'Some error occurred';
+    }
+  }
+
+  public static function getClientType($client_type){
+    switch ($client_type) {
+      case 0:
+        return 'Физическое лицо';
+      case 1:
+        return 'Юридическое лицо';
     }
   }
 }
