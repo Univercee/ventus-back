@@ -17,6 +17,12 @@ class NewsController extends Controller
     }
 
     //
+    function get(Request $request, int $id){
+        $news = News::with('categories')->where('id', $id)->first();
+        return response()->json($news);
+    }
+
+    //
     function create(Request $request){
         $validator = Validator::make($request->all(), [
             'title' => 'required|max:255',
