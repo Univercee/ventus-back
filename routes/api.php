@@ -21,7 +21,7 @@ Route::post('/send', [MailController::class, 'sendTelegram'])->middleware('cors'
 
 Route::get('/categories', [CategoriesController::class, 'getAll'])->middleware('cors');
 
-Route::get('/news', [NewsController::class, 'getAll'])->middleware('cors');
+Route::get('/news', [NewsController::class, 'getFiltered'])->middleware('cors');
 Route::get('/news/{id}', [NewsController::class, 'get'])->middleware('cors'); 
 Route::post('/news', [NewsController::class, 'create'])->middleware('cors');
 Route::delete('/news/{id}', [NewsController::class, 'delete'])->middleware('cors');

@@ -8,12 +8,28 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Validation\Rules\File;
 
+const ITEMS_ON_PAGE = 2;
+
 class NewsController extends Controller
 {
     //
-    function getAll(Request $request){
-        $news = News::with('categories')->get('*')->all();
-        return response()->json($news);
+    function getFiltered(Request $request){
+        $page = $request->query('page', 1);
+        $category = $request->query('category', '');
+        $search = $request->query('search', '');
+        
+        $news = News::whereRelation('categories', 'name', 'like', "%$category%")
+            ->where('title', 'like', "%$search%")
+            ->with('categories');
+        $news_count = $news->get('id')->count();
+        $paginated_news = $news->paginate(ITEMS_ON_PAGE, '*', 'page', $page)->items();
+        return response()->json([
+            "pagination" => [
+                "pages_count" => ceil($news_count/ITEMS_ON_PAGE),
+                "items_on_page" => ITEMS_ON_PAGE,
+            ],
+            "data" => $paginated_news
+        ]);
     }
 
     //
