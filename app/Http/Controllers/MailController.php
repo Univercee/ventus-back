@@ -27,15 +27,20 @@ class MailController extends Controller
         $validated = $request->validate([
             'name' => 'required',
             'phone' => 'required',
-            'count' => 'required',
+            'count' => '',
+            'type' => 'required',
             'client_type' => 'required'
         ]);
         $name = $validated['name'];
+        $type = $validated['type'];
         $phone = $validated['phone'];
         $text = "Имя: $name\n";
         $text .= "Номер телефона: +$phone\n";
         $text .= "Тип клиента: ".EmailManager::getClientType($validated["client_type"])."\n";
-        $text .= "Количество продукции: ".$validated["count"]."\n";
+        $text .= "Тип заявки: $type\n";
+        $text .= "Количество продукции: ";
+        $text .= isset($validated["count"]) && $validated["count"] > 0 ? $validated["count"] : "Не указано";
+        $text .= "\n";
         $text .= "Дата обращения: ".date("Y-m-d H:i:s")."\n";
         return TeleBot::sendMessage([
             'chat_id' => 403014710,
