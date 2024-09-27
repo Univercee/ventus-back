@@ -1,0 +1,32 @@
+.twitter-picker {
+  width: 100% !important;
+  background-color: none !important;
+  border: none !important;
+  box-shadow: none !important;
+
+  * {
+    border: none !important;
+  }
+}
+
+#rc-editable-input-2 {
+  width: 100% !important;
+}
+
+.color-picker{
+  &__item {
+    width: 22%;
+    aspect-ratio: 1/1;
+    border: solid rgba(220,220,220,.9) 1px;
+    // cursor: pointer;
+    border-radius: .5rem;
+
+    // &:hover {
+    //   border: solid #293241 3px;
+    // }
+
+    // &.selected {
+    //   border: solid #293241 3px;
+    // }
+  }
+}

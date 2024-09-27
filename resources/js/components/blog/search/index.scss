@@ -1,0 +1,21 @@
+.search-row {
+  display: flex;
+  padding: 1rem;
+  border: solid rgba($color: $color-muted, $alpha: .5) 1px;
+
+  input {
+    flex: 1 1 90%;
+    border: none;
+    outline: none !important;
+    color: rgba($color: $color-muted, $alpha: 1);
+    &::placeholder {
+      font-style: italic;
+    }
+  }
+
+  svg {
+    width: 15px;
+    max-width: 15px;
+    flex: 1 1 10%;
+  }
+}

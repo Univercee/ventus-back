@@ -1,0 +1,7 @@
+@include media-breakpoint-down(md) {
+  .blog__news-page {
+    .blog__wrapper {
+      flex-direction: column;
+    }
+  }
+}

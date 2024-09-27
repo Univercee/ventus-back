@@ -1,4 +1,7 @@
 <?php
+use App\Managers\AskNewsTitle;
+use App\Managers\StartCommand;
+use App\Managers\TelegramBlogHandler;
 
 return [
     /*-------------------------------------------------------------------------
@@ -23,7 +26,6 @@ return [
     */
 
     'bots' => [
-        'default' => 'bot',
         'bot' => [
             'token' => env('TELEGRAM_BOT_TOKEN'),
             'name' => env('TELEGRAM_BOT_NAME', null),
@@ -54,9 +56,36 @@ return [
                 // Your update handlers
             ],
         ],
+        'blog_bot' => [
+            'token' => env('TELEGRAM_BLOG_BOT_TOKEN'),
+            'name' => env('TELEGRAM_BLOG_BOT_NAME'),
+            'api_url' => env('TELEGRAM_API_URL', 'https://api.telegram.org/bot{TOKEN}/{METHOD}'),
+            'exceptions' => true,
+            'async' => false,
+            'storage' => \WeStacks\TeleBot\Storage\JsonStorage::class,
+            'http' => [
+                'http_errors' => false,
+            ],
 
-        // 'second_bot' => [
-        //     'token'         => env('TELEGRAM_BOT2_TOKEN', '123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11'),
-        // ],
+            'webhook' => [
+                // 'url'               => env('TELEGRAM_BOT_WEBHOOK_URL', env('APP_URL').'/webhook/bot/'.env('TELEGRAM_BLOG_BOT_TOKEN')),
+                // 'certificate'       => env('TELEGRAM_BOT_CERT_PATH', storage_path('app/ssl/public.pem')),
+                // 'ip_address'        => '8.8.8.8',
+                // 'max_connections'   => 40,
+                // 'allowed_updates'   => ["message", "edited_channel_post", "callback_query"],
+                // 'secret_token'      => env('TELEGRAM_BLOG_BOT_TOKEN', null),
+            ],
+
+            'poll' => [
+                // 'limit'             => 100,
+                // 'timeout'           => 0,
+                // 'allowed_updates'   => ["message", "edited_channel_post", "callback_query"]
+            ],
+
+            'handlers' => [
+                StartCommand::class,
+                AskNewsTitle::class
+            ],
+        ],
     ],
 ];

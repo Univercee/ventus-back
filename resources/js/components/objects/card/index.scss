@@ -1,0 +1,27 @@
+.object-card {
+  flex: 0 1 auto;
+  min-width: 13rem;
+
+  &__image {
+    width: 100%;
+    margin-bottom: .5rem;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+  }
+
+  &__year {
+    color: $color-muted;
+    font-size: .9rem;
+  }
+
+  &__title {
+    font-family: 'Uncage';
+    color: $color-blue-dark !important;
+  }
+}
+
+@include media-breakpoint-down(sm){
+  .object-card {
+    width: 100%;
+  }
+}

@@ -1,0 +1,42 @@
+.blog {
+  h5 {
+    font-family: 'Uncage' !important;
+    color: $color-blue-dark !important;
+  }
+  &__wrapper {
+    display: flex;
+    gap: 3rem;
+  }
+
+  &__news-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+  }
+
+  &__news {
+    flex: 1 1 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  &__nav {
+    flex: 1 1 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .blog__container {
+    display: flex;
+    justify-content: center;
+    align-self: center;
+  }
+
+  .blog__wrapper {
+    flex-direction: column-reverse;
+    width: 90%;
+  }
+}

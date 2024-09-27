@@ -1,2 +1,11 @@
 User-agent: *
-Disallow:
+Allow: /
+Allow: /about
+Allow: /blog
+Allow: /contacts
+Allow: /rss.xml
+Allow: /sitemap.xml
+Disallow: /files/*
+Disallow: /images/*
+Sitemap: https://ventus-fresh.ru/sitemap.xml
+

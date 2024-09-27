@@ -1,0 +1,22 @@
+{
+  "vk": {
+    "link": "https://vk.com/ventus.fresh",
+    "image": "/images/socials/vk.png"
+  },
+  "instagram": {
+    "link": "https://www.instagram.com/_ventus_fresh_company_",
+    "image": "/images/socials/instagram.png"
+  },
+  "youtube": {
+    "link": "https://www.youtube.com/@VENTUS-FRESH",
+    "image": "/images/socials/youtube.png"
+  },
+  "telegram": {
+    "link": "https://t.me/ventus_fresh_official",
+    "image": "/images/socials/telegram.png"
+  },
+  "rutube": {
+    "link": "https://rutube.ru/channel/36851173/",
+    "image": "/images/socials/rutube.svg"
+  }
+}

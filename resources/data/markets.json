@@ -1,0 +1,26 @@
+{
+  "wb": {
+    "image": "/images/wb.webp",
+    "imageSm": "/images/socials/wb.png",
+    "scale": "1",
+    "alt": "Wildberries",
+    "link": "https://www.wildberries.ru/brands/311027089-ventus-fresh",
+    "rating": "4.7"
+  },
+  "ozon": {
+    "image": "/images/ozon.webp",
+    "imageSm": "/images/socials/ozon.png",
+    "scale": ".8",
+    "alt": "Ozon",
+    "link": "https://www.ozon.ru/seller/ventus-fresh-1462023/stroitelstvo-i-remont-9700/?miniapp=seller_1462023",
+    "rating": "4.7"
+  },
+  "yaMarket": {
+    "image": "/images/yandex_market.webp",
+    "imageSm": "/images/socials/yandex_market.png",
+    "scale": "1",
+    "alt": "Yandex Market",
+    "link": "https://market.yandex.ru/business--ventus-fresh/92498005",
+    "rating": "5.0"
+  }
+}

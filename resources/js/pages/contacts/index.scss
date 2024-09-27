@@ -1,0 +1,41 @@
+.contacts {
+  margin-bottom: 3rem;
+
+  &__ticket {
+    @extend .shadow;
+    width: 100%;
+    background-color: white;
+    border-radius: .75rem;
+    display: flex;
+    overflow: hidden;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  &__distributors {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    
+    &__item {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .contacts {
+    &__distributors {
+      grid-template-columns: 1fr;
+    }
+  }
+  .ya_map {
+    height: 17rem;
+  }
+}

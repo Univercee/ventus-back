@@ -1,0 +1,13 @@
+.swiper-pagination-bullet {
+  border: solid white 1px;
+  opacity: 1 !important;
+  background: transparent !important;
+
+  &-active {
+    background: white !important;
+  }
+}
+
+.swiper-button-prev, .swiper-button-next {
+  color: $color-blue-dark !important;
+}

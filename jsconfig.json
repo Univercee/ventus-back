@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "paths": {
+        "~bootstrap/*": ["./node_modules/bootstrap/*"],
+        "~fonts/*": ["./resources/fonts/*"],
+        "~styles/*": ["./resources/css*"],
+        "@layout/*": ["./resources/js/pages/_layout/*"],
+        "@components/*": ["./resources/js/components/*"],
+        "@data/*": ["./resources/data/*"],
+        "@pages/*": ["./resources/js/pages/*"],
+        "@libs/*": ["./resources/js/libs/*"],
+        "@/*": ["./resources/js/*"],
+    }
+  }
+}

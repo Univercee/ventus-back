@@ -1,0 +1,61 @@
+.about {
+  @extend .mt-5;
+
+  &__wrapper {
+    position: relative;
+  }
+
+  &__content {
+    width: 75%;
+  }
+
+  &__socials {
+    @extend .gap-3, .shadow;
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    background-color: white;
+    top: -5rem;
+    left: 1rem;
+    z-index: 1;
+    border-radius: .75rem;
+    padding: 1.5rem;
+    padding-bottom: 4rem;
+    justify-content: space-around;
+  }
+
+  &__image {
+    position: absolute;
+    width: 25%;
+    overflow: hidden;
+
+    &_mobile {
+      display: none !important;
+    }
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .about__socials {
+    width: calc(100% - 2rem);
+  }
+  .about__image {
+    display: none;
+  }
+
+  .about__content {
+    width: 100%;
+  }
+
+  .about__image_mobile {
+    display: flex !important;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .about__signature {
+    flex-direction: column-reverse !important;
+    align-items: start !important;
+    gap: 1rem;
+  }
+}

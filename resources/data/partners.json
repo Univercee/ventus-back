@@ -1,0 +1,77 @@
+[
+  {
+    "image": "/images/partners/galtex.png",
+    "scale": 1,
+    "link": "https://galtex.ru/"
+  },
+  {
+    "image": "/images/partners/lsr.png",
+    "scale": 2,
+    "link": "https://www.lsr.ru/msk/"
+  },
+  {
+    "image": "/images/partners/okna_star.png",
+    "scale": 1,
+    "link": "https://www.oknastar.ru/"
+  },
+  {
+    "image": "/images/partners/pik.png",
+    "scale": 0.7,
+    "link": "https://www.pik.ru/"
+  },
+  {
+    "image": "/images/partners/renovation.png",
+    "scale": 1.1,
+    "link": "https://fr.mos.ru/"
+  },
+  {
+    "image": "/images/partners/samolet.png",
+    "scale": 2,
+    "link": "https://samolet.ru/  "
+  },
+  {
+    "image": "/images/partners/sezar.png",
+    "scale": 1,
+    "link": "https://sezar-group.ru/"
+  },
+  {
+    "image": "/images/partners/sistema.png",
+    "scale": 0.6,
+    "link": "http://www.tdsystem.ru/"
+  },
+  {
+    "image": "/images/partners/dyshat_legko.png",
+    "scale": 1,
+    "link": "https://ppk-levsha.ru/product/okonnyy-pritochnyy-ventilyatsionnyy-klapan-ventus-ok-400"
+  },
+  {
+    "image": "/images/partners/gutegrad.svg",
+    "scale": 1,
+    "link": "https://gutegrad.ru/product/ventilyaczionnyj-klapan-ventus-ok-400/"
+  },
+  {
+    "image": "/images/partners/moskowsky_service.svg",
+    "scale": 1.3,
+    "link": "https://remontokonmoscow.ru/uslugi/ventilyatsionnyie-klapanyi/pritochnyy-klapan-na-plastikovye-okna-prostoe-no-effektivnoe-sredstvo-uluchsheniya-mikroklimata/"
+  },
+  {
+    "image": "/images/partners/snab_center.svg",
+    "scale": 0.6,
+    "link": "https://snabcentr.com/catalog/product/44377"
+  },
+  {
+    "image": "/images/partners/td_sistema.png",
+    "scale": 1.1,
+    "link": "https://www.centr-ok.ru/__okonnie-komplektuyushchie/ventilyatsionnie-klapani/i_pritochniy-okonniy-klapan-ventus-ok-400/"
+  },
+  {
+    "image": "/images/partners/vent_style.png",
+    "scale": 1.2,
+    "link": "https://www.vent-style.ru/goods/okonnyy-pritochnyy-ventilyacionnyy-klapan-ventus-ok-400-reguliruemyy-s-filtrom"
+  },
+  {
+    "image": "/images/partners/windox.png",
+    "scale": 1.2,
+    "link": "https://windox.ru/ventus/ventus_400.html"
+  }
+]
