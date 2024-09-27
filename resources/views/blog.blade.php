@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html lang="ru">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,10 +9,14 @@
         <meta property="og:title" content="VENTUS OK 400 - Новости">
         <meta property="og:description" content="Все о компании Ventus Fresh. Все новости компании Ventus Fresh">
         <meta rel="canonical" content="https://ventus-fresh.ru/blog">
+        <meta property="og:image" content="http://dev.ventus-fresh.ru/og.webp">
+        <meta property="og:image:secure_url" content="https://dev.ventus-fresh.ru/og.webp" /> 
+        <meta property="og:image:type" content="image/webp" /> 
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        @include('shared.scripts')
     </head>
     <body>
-        <div id="root"></div>
-        @viteReactRefresh
-        @vite(['resources/js/index.jsx'])
+        @include('shared.body')
     </body>
 </html>
