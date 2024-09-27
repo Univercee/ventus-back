@@ -27,11 +27,11 @@ use Illuminate\Support\Facades\Redirect;
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title><?php echo $item["name"]; ?> - торговый агент Ventus Fresh</title>
+        <title><?php echo $item["name"]; ?></title>
         <meta name="description" content="<?php echo $item["name"]; ?> - торговый агент Ventus Fresh. Контактный номер <?php echo $item["phone"]; ?>">
         <meta property="og:type" content="article">
-        <meta property="og:title" content="<?php echo $item["name"]; ?> - торговый агент Ventus Fresh">
-        <meta property="og:description" content="<?php echo $item["name"]; ?> - торговый агент Ventus Fresh. Контактный номер <?php echo $item["phone"]; ?>">
+        <meta property="og:title" content="<?php echo $item["name"]; ?>">
+        <meta property="og:description" content="<?php echo $item["name"]; ?> - торговый агент Ventus Fresh">
         <meta rel="canonical" content="{{env('APP_URL')}}/items">
         <meta property="og:image" content="{{env('APP_URL')}}<?php echo $item["image"]; ?>">
         <meta property="og:image:type" content="image/webp" /> 

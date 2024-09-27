@@ -3,12 +3,12 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>VENTUS OK 400 - Новости</title>
-        <meta name="description" content="Все о компании Ventus Fresh. Все новости компании Ventus Fresh">
+        <title>Ventus OK 400 - Контакты</title>
+        <meta name="description" content="Позвоните нам в рабочее время с 9:00 до 17:00 по телефону +74953637776, отправьте письмо на почту info@ventus-fresh.ru или оставьте заявку на сайте">
         <meta property="og:type" content="website">
-        <meta property="og:title" content="VENTUS OK 400 - Новости">
-        <meta property="og:description" content="Все о компании Ventus Fresh. Все новости компании Ventus Fresh">
-        <meta rel="canonical" content="{{env('APP_URL')}}/blog">
+        <meta property="og:title" content="Ventus OK 400 - Контакты">
+        <meta property="og:description" content="Позвоните нам в рабочее время с 9:00 до 17:00 по телефону +74953637776, отправьте письмо на почту info@ventus-fresh.ru или оставьте заявку на сайте">
+        <meta rel="canonical" content="{{env('APP_URL')}}/contacts">
         <meta property="og:image" content="{{env('APP_URL')}}/og.webp">
         <meta property="og:image:type" content="image/webp" /> 
         <meta property="og:image:width" content="1200">
