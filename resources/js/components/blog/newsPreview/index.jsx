@@ -37,7 +37,7 @@ function Component({id, title, text, created_at, images, categories}){
           }}
         >
           {images.map((el, i) => (
-            <SwiperSlide key={i} className='w-100 h-100'><img src={import.meta.env.VITE_SERVER_SECURE_URL+'/storage/'+el} alt={`Изображиние ${i}`} /></SwiperSlide>  
+            <SwiperSlide key={i} className='w-100 h-100'><img src={import.meta.env.VITE_APP_URL+'/storage/'+el} alt={`Изображиние ${i}`} /></SwiperSlide>  
           ))}
         </Swiper>
       </div>

@@ -9,7 +9,7 @@ export default defineConfig({
       jsxFragment: 'Fragment',
     },
     plugins: [
-        laravel(['resources/js/index.jsx', 'resources/css/index.scss']),
+        laravel(['resources/js/index.jsx']),
         react(),
     ],
     resolve: {
