@@ -32,7 +32,7 @@ use Illuminate\Support\Facades\Redirect;
         <meta property="og:type" content="website">
         <meta property="og:title" content="<?php echo $item["name"]; ?>">
         <meta property="og:description" content="<?php echo $item["name"]; ?> - дистрибьютор Ventus Fresh по региону <?php echo $item["area"]; ?>">
-        <meta rel="canonical" content="{{env('APP_URL')}}/items">
+        <meta rel="canonical" content="{{env('APP_URL')}}/distributors.blade/<?php echo $id; ?>">
         <meta property="og:image" content="{{env('APP_URL')}}<?php echo $item["image"]; ?>">
         <meta property="og:image:type" content="image/webp" /> 
         <meta property="og:image:width" content="1200">

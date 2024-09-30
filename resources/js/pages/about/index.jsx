@@ -16,18 +16,8 @@ function About(){
       >
       </SEO>
       <Header></Header>
-      <main style={{paddingTop: '7rem'}}>
+      <main>
         <Section id="about" sectionClassName="about">
-          <div
-            className='about__socials'
-            style={{
-              '--delay': '0s'
-            }}
-          >
-            {Object.entries(links).map((el,i)=>(
-              <a key={i} href={el[1].link}><img style={{height: '2.5rem'}} src={el[1].image} alt="" /></a>
-            ))}
-          </div>
           <div className='d-flex flex-column position-relative bg-white shadow'
             style={{
               borderRadius: '.75rem',
@@ -69,8 +59,8 @@ function About(){
                 </div>
                 <div className='d-flex align-items-center p-5 justify-content-between about__signature'>
                   <div className='d-flex flex-column'>
-                    <p className='accented fs-5'>Горкунов Сергей Сергеевич,</p>
-                    <p className='accented fs-5'>Директор по развитию</p>
+                    <p className='accented fs-6'>Горкунов Сергей Сергеевич,</p>
+                    <p className='accented fs-6'>Директор по развитию</p>
                     <div className='mt-3'>
                       <img style={{width: '8rem'}} src="/images/logo-dark.webp" alt="logo" />
                     </div>

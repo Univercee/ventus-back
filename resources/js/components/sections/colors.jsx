@@ -36,7 +36,7 @@ function Colors() {
               <a href="#form"><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
-          <p className='note mt-2 text-center'>Доступны любые цвета. Для получения подробной информации <a className='link' href="#contacts">свяжитесь</a> с нашим специалистом</p>
+          <p className='note mt-2 text-center'>Доступны любые цвета. Для получения подробной информации <a className='link' href="#form">свяжитесь</a> с нашим специалистом</p>
         </div>
       </div>
     </Section>
