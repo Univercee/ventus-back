@@ -3,6 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="google-site-verification" content="mdsVd-cx2KDiSOoc9NFdzrxXkBVJ-Nqw1koLZTkBd44" />
         <title>VENTUS OK 400 - Оконный клапан приточной вентиляции</title>
         <meta name="description" content="Эффективное решение для притока свежего воздуха в жилые и коммерческие помещения. Обеспечивает высокую пропускную способность, надежность и простоту монтажа.">
         <meta property="og:type" content="website">
