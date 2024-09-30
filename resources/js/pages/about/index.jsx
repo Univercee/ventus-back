@@ -1,7 +1,6 @@
 import Header from '@layout/header'
 import Footer from '@layout/footer'
 import Section from '@layout/section'
-import links from '@data/links.json'
 import './index.scss'
 import SEO from '@layout/SEO'
 

@@ -7,7 +7,7 @@ import Policy from "../../pages/policy";
 import About from "../../pages/about";
 import Contacts from "../../pages/contacts";
 import ScrollToTop from '../../components/lib/scrollToTop'
-import Distributors from "../../pages/distributor";
+import Distributors from "../../pages/distributors";
 import Agents from "../../pages/Agents";
 import Blog from "../../pages/blog";
 import NotFound from "../../pages/notFound";
