@@ -8,11 +8,11 @@
         <meta property="og:type" content="website">
         <meta property="og:title" content="Ventus OK 400 - Контакты">
         <meta property="og:description" content="Позвоните нам в рабочее время с 9:00 до 17:00 по телефону +74953637776, отправьте письмо на почту info@ventus-fresh.ru или оставьте заявку на сайте">
-        <meta rel="canonical" content="{{env('APP_URL')}}/contacts">
         <meta property="og:image" content="{{env('APP_URL')}}/og.webp">
         <meta property="og:image:type" content="image/webp" /> 
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
+        <link rel="canonical" href="{{env('APP_URL')}}/contacts" />
         @include('shared.scripts')
     </head>
     <body>
