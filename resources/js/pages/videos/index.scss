@@ -13,11 +13,21 @@
     text-align: center;
     gap: .75rem;
     flex: 1 1 50%;
+
+    &__title {
+      text-align: center;
+      margin-top: 3rem;
+      min-height: 4rem;
+    }
   }
 }
 
 @include media-breakpoint-down(md){
   .videos__item {
     flex: 1 1 100%;
+
+    &__title {
+      min-height: 0;
+    }
   }
 }
