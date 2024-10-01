@@ -5,13 +5,13 @@
 .preview {
   padding: 0 !important;
   overflow: hidden;
-  background-image: url('/images/18431.avif');
+  background-image: url('/images/background.avif');
   background-position: 50%;
   background-size: cover;
   min-height: calc(100svh - 6rem);
 
   &__container {
-    background-color: rgba($color: #000000, $alpha: .4);
+    background-color: rgba($color: #000000, $alpha: .35);
     width: 100vw !important;
     max-width: 100vw !important;
     padding: 0 0 25px 0 !important;
