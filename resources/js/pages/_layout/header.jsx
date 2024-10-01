@@ -35,12 +35,13 @@ function Header(){
         <div  className={`header__wrapper bg-white ${scrollPosition>0?'shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
           <div className="px-4">
             <div className='header__content'>
-              <Link to={"/"}><img style={{height: '3rem'}} src="/images/logo-dark.webp" alt="Логотип VentusFresh" /></Link>
+              <Link to={"/"}><img style={{height: '2.5rem'}} src="/images/logo-dark.webp" alt="Логотип VentusFresh" /></Link>
               <div className="d-flex w-100 justify-content-between align-items-center desktop">
                 <div className={`d-flex link-group`}>
                   <Link className={`link-group__item ${location.pathname=='/'?'active':''}`} to={'/'}>Главная</Link>
                   <Link className={`link-group__item ${location.pathname=='/about'?'active':''}`} to={'/about'}>О компании</Link>
                   <Link className={`link-group__item ${location.pathname=='/blog'?'active':''}`} to={'/blog'}>Блог</Link>
+                  <Link className={`link-group__item ${location.pathname=='/videos'?'active':''}`} to={'/videos'}>Видео</Link>
                   <Link className={`link-group__item ${location.pathname=='/contacts'?'active':''}`} to={'/contacts'}>Контакты</Link>
                 </div>
                 <div className="d-flex gap-5">
@@ -75,6 +76,7 @@ function Header(){
                 <Link className="header__link" onClick={onLinkClick} to={'/'}>Главная</Link>
                 <Link className="header__link" onClick={onLinkClick} to={'/about'}>О компании</Link>
                 <Link className="header__link" onClick={onLinkClick} to={'/blog'}>Блог</Link>
+                <Link className="header__link" onClick={onLinkClick} to={'/videos'}>Видео</Link>
                 <Link className="header__link" onClick={onLinkClick} to={'/contacts'}>Контакты</Link>
               </div>
             </div>

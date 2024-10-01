@@ -12,6 +12,7 @@ import Agents from "@pages/Agents";
 import Blog from "@pages/blog";
 import NotFound from "@pages/notFound";
 import News from '@pages/news'
+import Videos from "@pages/videos"
 
 const router = createBrowserRouter([
   {
@@ -66,6 +67,12 @@ const router = createBrowserRouter([
     path: "/blog/:id",
     element: <ScrollToTop>
       <News></News>
+    </ScrollToTop>,
+  },
+  {
+    path: "/videos",
+    element: <ScrollToTop>
+      <Videos></Videos>
     </ScrollToTop>,
   },
   {

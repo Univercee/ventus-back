@@ -1,0 +1,23 @@
+.videos {
+
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: .75rem;
+    flex: 1 1 50%;
+  }
+}
+
+@include media-breakpoint-down(md){
+  .videos__item {
+    flex: 1 1 100%;
+  }
+}
