@@ -2,16 +2,16 @@ import * as React from "react";
 import {
   createBrowserRouter
 } from "react-router-dom";
-import Home from "../../pages/home";
-import Policy from "../../pages/policy";
-import About from "../../pages/about";
-import Contacts from "../../pages/contacts";
-import ScrollToTop from '../../components/lib/scrollToTop'
-import Distributors from "../../pages/distributors";
-import Agents from "../../pages/Agents";
-import Blog from "../../pages/blog";
-import NotFound from "../../pages/notFound";
-import News from '../../pages/news'
+import Home from "@pages/home";
+import Policy from "@pages/policy";
+import About from "@pages/about";
+import Contacts from "@pages/contacts";
+import ScrollToTop from '@components/lib/scrollToTop'
+import Distributors from "@pages/distributors";
+import Agents from "@pages/Agents";
+import Blog from "@pages/blog";
+import NotFound from "@pages/notFound";
+import News from '@pages/news'
 
 const router = createBrowserRouter([
   {

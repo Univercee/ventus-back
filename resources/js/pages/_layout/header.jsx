@@ -33,7 +33,7 @@ function Header(){
     <>
       <header className="header">
         <div  className={`header__wrapper bg-white ${scrollPosition>0?'shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
-          <div className="container-md">
+          <div className="px-4">
             <div className='header__content'>
               <Link to={"/"}><img style={{height: '3rem'}} src="/images/logo-dark.webp" alt="Логотип VentusFresh" /></Link>
               <div className="d-flex w-100 justify-content-between align-items-center desktop">
