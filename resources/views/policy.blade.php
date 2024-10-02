@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>VENTUS OK 400 - Политика обработки данных</title>
         <meta name="description" content="Политика обработки данных">
-        <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
+        <meta name="keywords" content="ventus fresh, вентус фреш, ventus ok 400, политика обработка данных" />
         <meta property="og:type" content="website">
         <meta property="og:url" content="{{env('APP_URL')}}/private-policy" />
         <meta property="og:title" content="VENTUS OK 400 - Политика обработки данных">

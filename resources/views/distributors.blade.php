@@ -29,7 +29,7 @@ use Illuminate\Support\Facades\Redirect;
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title><?php echo $item["name"]; ?></title>
         <meta name="description" content="<?php echo $item["name"]; ?> - дистрибьютор Ventus Fresh по региону <?php echo $item["area"]; ?>. Контактный номер <?php echo $item["phone"]; ?>">
-        <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
+        <meta name="keywords" content="ventus fresh, вентус фреш, официальный дистрибьютор, <?php echo $item["name"]; ?>" />
         <meta property="og:type" content="website">
         <meta property="og:url" content="{{env('APP_URL')}}/distributors/<?php echo $id; ?>" />
         <meta property="og:title" content="<?php echo $item["name"]; ?>">

@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>VENTUS OK 400 - Новости</title>
         <meta name="description" content="Здесь вы можете найти полезную информацию о вентиляции помещений, вентиляционном клапане Ventus OK 400 и новости компании Ventus Fresh">
-        <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
+        <meta name="keywords" content="ventus fresh, вентус фреш, ventus ok 400, оконный приточный клапан, новости, блог" />
         <meta property="og:type" content="website">
         <meta property="og:url" content="{{env('APP_URL')}}/blog" />
         <meta property="og:title" content="VENTUS OK 400 - Новости">
