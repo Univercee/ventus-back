@@ -17,7 +17,7 @@
         @include('shared.scripts')
     </head>
     <body>
-        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden;">
+        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
             <h2 itemprop="name">VENTUS OK 400 - Новости</h2>
             <img src="{{env('APP_URL')}}/images/logo-dark.webp" itemprop="contentUrl" />
             <span itemprop="description">Здесь вы можете найти полезную информацию о вентиляции помещений, вентиляционном клапане Ventus OK 400 и новости компании Ventus Fresh</span>

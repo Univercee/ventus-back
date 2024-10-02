@@ -21,7 +21,7 @@ use App\Models\News;
         @include('shared.scripts')
     </head>
     <body>
-        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden;">
+        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
             <h2 itemprop="name"><?php echo $item["title"]; ?></h2>
             <img src="{{env('APP_URL')}}/storage/<?php echo $item["images"][0]; ?>" itemprop="contentUrl" />
             <span itemprop="description">Новость Ventus Fresh от <?php echo date("d/m/Y", strtotime($item["created_at"])); ?> - <?php echo str_replace("\"", "'", $item["title"]); ?></span>
