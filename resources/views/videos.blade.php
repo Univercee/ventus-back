@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>VENTUS OK 400 - Видео</title>
         <meta name="description" content="Смотрите видео о приточном вентиляционном клапане Ventus OK 400. Видео об установке приточного вентиляционного клапана Ventus OK 400">
+        <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
         <meta property="og:type" content="website">
         <meta property="og:title" content="VENTUS OK 400 - Видео">
         <meta property="og:description" content="Смотрите видео о приточном вентиляционном клапане Ventus OK 400. Видео об установке приточного вентиляционного клапана Ventus OK 400">

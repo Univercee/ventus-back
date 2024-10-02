@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>VENTUS OK 400 - О компании</title>
         <meta name="description" content="Компания Ventus Fresh основана в 2023 году. Контактный телефон +7 (495) 363-77-76. Электронная почта info@ventus-fresh.ru">
+        <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
         <meta property="og:type" content="website">
         <meta property="og:title" content="VENTUS OK 400 - О компании">
         <meta property="og:description" content="Компания Ventus Fresh основана в 2023 году. Контактный телефон +7 (495) 363-77-76. Электронная почта info@ventus-fresh.ru">

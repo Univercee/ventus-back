@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Ventus OK 400 - Контакты</title>
         <meta name="description" content="Позвоните нам в рабочее время с 9:00 до 17:00 по телефону +74953637776, отправьте письмо на почту info@ventus-fresh.ru или оставьте заявку на сайте">
+        <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
         <meta property="og:type" content="website">
         <meta property="og:title" content="Ventus OK 400 - Контакты">
         <meta property="og:description" content="Позвоните нам в рабочее время с 9:00 до 17:00 по телефону +74953637776, отправьте письмо на почту info@ventus-fresh.ru или оставьте заявку на сайте">
