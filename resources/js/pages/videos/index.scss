@@ -9,7 +9,7 @@
 
   &__row {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(max(10rem, 19%), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(max(10rem, 24%), 1fr));
     width: 100%;
     justify-content: start;
     align-items: center;
