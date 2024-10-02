@@ -1,23 +1,69 @@
 .videos {
 
-  &__row {
+  &__wrapper {
     display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    width: 100%;
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(max(10rem, 19%), 1fr));
+    width: 100%;
+    justify-content: start;
+    align-items: center;
     flex-wrap: wrap;
+    gap: .5rem;
+
+    &_large {
+      grid-template-columns: repeat(auto-fill, minmax(max(20rem, 49%), 1fr));
+
+      .videos__item {
+        aspect-ratio: auto !important;
+        margin-bottom: 2rem;
+      }
+    }
+
+    .videos__item {
+      aspect-ratio: 9/16;
+
+      &__outer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: .25rem;
+        border-radius: .75rem;
+        transition: border .2s;
+        cursor: pointer;
+        border: solid $color-primary 2px;
+      }
+
+      video {
+        width: 100%;
+        aspect-ratio: 9/16;
+        border-radius: .75rem;
+      }
+    }
   }
 
   &__item {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
     gap: .75rem;
     flex: 1 1 50%;
+    border-radius: .75rem;
+    overflow: hidden;
+
+    iframe {
+      border-radius: .75rem;
+      overflow: hidden;
+    }
 
     &__title {
-      text-align: center;
-      margin-top: 3rem;
       min-height: 4rem;
+      font-size: 1.2rem;
+      color: $color-dark !important;
     }
   }
 }
