@@ -8,7 +8,6 @@ import { useParams } from 'react-router-dom'
 import './index.scss'
 import { useDispatch, useSelector } from 'react-redux'
 import { fetchNewsById } from '@libs/store/features/news'
-import SEO from '@layout/SEO'
 
 function Page(){
   const dispatch = useDispatch()
@@ -26,13 +25,6 @@ function Page(){
 
   return (
     <>
-      <SEO
-        title={`${data.title}`}
-        description={`Новость Ventus Fresh от ${formatDate(data.created_at)} - ${data.title}`}
-        type={"article"}
-        canonical={`https://ventus-fresh.ru/blog/${id}`}
-      >
-      </SEO>
       <Header></Header>
       <main>
         {status==='fulfilled' && data.id && <Section sectionClassName={'blog'} sectionClassNameVariation='blog__news-page'>

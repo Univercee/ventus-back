@@ -9,11 +9,11 @@ function Partners() {
       for (let j = 0; j < columns; j++) {
         let img = <img src="" alt="" />
         if(i*columns+j < partners.length){
-          img = <img src={partners[i*columns+j]["image"]} style={{transform: `scale(${partners[i*columns+j]["scale"]})`}} alt="" />
+          img = <img src={partners[i*columns+j]["image"]} style={{transform: `scale(${partners[i*columns+j]["scale"]})`}} alt={partners[i*columns+j]["link"]} />
         }
-          grid.push(<a href={partners[i*columns+j]["link"]} target='_blank' key={i*columns+j} className={`partners__table__logo ${j==0?'first-column':''} ${j==columns-1?'last-column':''} ${i==0?'first-row':''} ${i==rows-1?'last-row':''}`}>
-            {img}
-          </a>)
+        grid.push(<a href={partners[i*columns+j]["link"]} target='_blank' key={i*columns+j} className={`partners__table__logo ${j==0?'first-column':''} ${j==columns-1?'last-column':''} ${i==0?'first-row':''} ${i==rows-1?'last-row':''}`}>
+          {img}
+        </a>)
       }
     }
     return grid;

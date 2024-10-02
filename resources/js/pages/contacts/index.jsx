@@ -11,7 +11,6 @@ import axios from 'axios'
 import PhoneInput from 'react-phone-input-2'
 import 'react-phone-input-2/lib/style.css'
 import './index.scss'
-import SEO from '@layout/SEO';
 
 function Contacts(){
   const ya_map = useRef()
@@ -69,13 +68,6 @@ function Contacts(){
   }
   return (
     <>
-      <SEO
-        title={`Ventus OK 400 - Контакты`}
-        description={`Позвоните нам в рабочее время с 9:00 до 17:00 по телефону +74953637776, отправьте письмо на почту info@ventus-fresh.ru или оставьте заявку на сайте`}
-        type={"website"}
-        canonical={`https://ventus-fresh.ru/contacts`}
-      >
-      </SEO>
       <Header></Header>
       <main>
         <Section id="contacts" sectionClassName="contacts">

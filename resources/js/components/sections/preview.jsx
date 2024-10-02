@@ -20,7 +20,7 @@ function Preview() {
               <div className='road'></div>
             </div>
           </div>
-          <img className='preview__main-image' src='/images/product_3.webp'></img>
+          <img className='preview__main-image' src='/images/product_3.webp' alt='Оконный клапан Ventus OK 400'></img>
           <div className='d-flex gap-5'>
             <div className='preview__description preview__description_3'>
               <div className='road'></div>

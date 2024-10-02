@@ -8,7 +8,6 @@ import { useEffect, useState } from 'react'
 import { useParams } from 'react-router'
 import { useNavigate } from "react-router-dom"
 import './index.scss'
-import SEO from '@layout/SEO'
 
 function Page(){
   const { id } = useParams() 
@@ -25,18 +24,11 @@ function Page(){
 
   return (
     <>
-      <SEO
-        title={`${data["name"]} - торговый агент Ventus Fresh`}
-        description={`${data["name"]} - торговый агент Ventus Fresh. Контактный номер ${data["name"]}`}
-        type={"website"}
-        canonical={`https://ventus-fresh.ru/agent/${id}`}
-      >
-      </SEO>
       <Header></Header>
       <main>
         <Section id='agents' sectionClassName='agents'>
           <div className='agents__image'>
-            <img src={data.image} alt="" />
+            <img src={data.image} alt={data["name"]} />
           </div>
           <div className='agents__body'>
             <h5 className='agents__body__name'>{data.name}</h5>

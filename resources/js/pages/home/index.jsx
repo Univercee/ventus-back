@@ -8,22 +8,16 @@ import Service from '@components/sections/service'
 import Partners from '@components/sections/partners'
 import Documents from '@components/sections/Documents'
 import Form from '@components/sections/form'
+import Stories from '@components/stories'
 import './index.scss'
-import SEO from '@layout/SEO'
 
 function Home(){
   return (
     <>    
-      <SEO
-        title={"VENTUS OK 400 - Оконный клапан приточной вентиляции"}
-        description={"Эффективное решение для притока свежего воздуха в жилые и коммерческие помещения. Обеспечивает высокую пропускную способность, надежность и простоту монтажа."}
-        type={"website"}
-        canonical={`https://ventus-fresh.ru`}
-      >
-      </SEO>
       <Header></Header>
       <main style={{paddingTop: 0}}>
         <Preview></Preview>
+        <Stories></Stories>
         <Advantages></Advantages>
         <Complectation></Complectation>
         <Colors></Colors>

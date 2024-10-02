@@ -11,7 +11,6 @@ import { useSelector, useDispatch } from 'react-redux'
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import './index.scss'
-import SEO from '@layout/SEO'
 
 function Blog(){
   const news = useSelector(state => state.news.data)
@@ -32,13 +31,6 @@ function Blog(){
 
   return (
     <>
-      <SEO
-        title={"VENTUS OK 400 - Новости"}
-        description={"Все о компании Ventus Fresh. Все новости компании Ventus Fresh"}
-        type={"website"}
-        canonical={`https://ventus-fresh.ru/blog`}
-      >
-      </SEO>
       <Header></Header>
       <main>
         <Section sectionClassName={'blog'}>

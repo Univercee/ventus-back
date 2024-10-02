@@ -2,18 +2,10 @@ import Header from '@layout/header'
 import Footer from '@layout/footer'
 import Section from '@layout/section'
 import './index.scss'
-import SEO from '@layout/SEO'
 
 function About(){
   return (
     <>
-      <SEO
-        title={"VENTUS OK 400 - О компании"}
-        description={"Компания Ventus Fresh основана в 2023 году. Контактный телефон +7 (495) 363-77-76. Электронная почта info@ventus-fresh.ru"}
-        type={"website"}
-        canonical={"https://ventus-fresh.ru/about"}
-      >
-      </SEO>
       <Header></Header>
       <main>
         <Section id="about" sectionClassName="about">
@@ -27,7 +19,7 @@ function About(){
               <div className='about__content'>
                 <div className='p-5 pb-0'>
                   <div className='about__image_mobile w-100 mb-4'>
-                    <img className='w-100' src="/images/image_380.png" alt="" />
+                    <img className='w-100' src="/images/image_380.png" alt="Оконный приточный клапан Ventus OK 400" itemprop="contentUrl"/>
                   </div>
                   <div className='d-flex flex-column gap-3'>
                     <p>
@@ -61,7 +53,7 @@ function About(){
                     <p className='accented fs-6'>Горкунов Сергей Сергеевич,</p>
                     <p className='accented fs-6'>Директор по развитию</p>
                     <div className='mt-3'>
-                      <img style={{width: '8rem'}} src="/images/logo-dark.webp" alt="logo" />
+                      <img style={{width: '8rem'}} src="/images/logo-dark.webp" alt="Логотип Ventus Fresh" />
                     </div>
                   </div>
                   <div className='align-self-start'>
@@ -74,7 +66,7 @@ function About(){
               </div>
             </div>
             <div className='about__image' style={{bottom: 0, right: 0}}>
-              <img className='w-100' style={{filter: 'drop-shadow(3px 3px 2px #293241)'}} src="/images/image-CRFP7A2AW-transformed.webp" alt="" />
+              <img className='w-100' style={{filter: 'drop-shadow(3px 3px 2px #293241)'}} src="/images/image-CRFP7A2AW-transformed.webp" alt="Горкунов Сергей" />
             </div>
           </div>
         </Section>

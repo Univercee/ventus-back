@@ -19,14 +19,14 @@ function Service() {
                   <a className='link' href='tel:+74957891134' style={{textTransform: 'uppercase', width: 'max-content'}}>+7 (495) 789-11-34</a>
                 </div>
                 <a style={{width: 'max-content'}} href='https://remontokonmoscow.ru/' target='_blank'>
-                  <img loading="lazy" className='mt-2' style={{width: '100px'}} src="/images/agents/moskowsky_service.svg" alt="" />
+                  <img loading="lazy" className='mt-2' style={{width: '100px'}} src="/images/agents/moskowsky_service.svg" alt="Московский оконный сервис" />
                 </a>
               </div>
             </div>
             <div className='d-flex flex-column gap-3 my-card ticket shadow w-100' style={{'--delay': `.1s`}}>
               <p>Вы также можете ознакомиться с инструкцией и сделать все сами. Конструкция клапана позволяет установить его самостоятельно в течении 30-ти минут</p>
               <div className='d-flex gap-1 mt-1'>
-                <img loading="lazy" style={{width: '25px', height: '27px'}} src="/images/pdf_3997593.png" alt="" />
+                <img loading="lazy" style={{width: '25px', height: '27px'}} src="/images/pdf_3997593.png" alt="pdf" />
                 <a target="_blank" className='link align-self-end' href={link}>Инструкция по установке</a>
               </div>
             </div>
