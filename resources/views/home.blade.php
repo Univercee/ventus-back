@@ -18,6 +18,11 @@
         @include('shared.scripts')
     </head>
     <body>
+        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden;">
+            <h2 itemprop="name">VENTUS OK 400 - Оконный клапан приточной вентиляции</h2>
+            <img src="{{env('APP_URL')}}/og.webp" itemprop="contentUrl" />
+            <span itemprop="description">Эффективное решение для притока свежего воздуха в жилые и коммерческие помещения. Обеспечивает высокую пропускную способность, надежность и простоту монтажа.</span>
+        </div>
         @include('shared.body')
     </body>
 </html>

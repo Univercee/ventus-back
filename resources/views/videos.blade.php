@@ -4,11 +4,11 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>VENTUS OK 400 - Видео</title>
-        <meta name="description" content="Смотрите видео о приточном вентиляционном клапане Ventus OK 400. Видео об установке приточного вентиляционного клапана Ventus OK 400">
+        <meta name="description" content="Здесь вы сможете найти видео о клапане Ventus OK 400 и о компании Ventus Fresh">
         <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
         <meta property="og:type" content="website">
         <meta property="og:title" content="VENTUS OK 400 - Видео">
-        <meta property="og:description" content="Смотрите видео о приточном вентиляционном клапане Ventus OK 400. Видео об установке приточного вентиляционного клапана Ventus OK 400">
+        <meta property="og:description" content="Здесь вы сможете найти видео о клапане Ventus OK 400 и о компании Ventus Fresh">
         <meta property="og:image" content="{{env('APP_URL')}}/og.webp">
         <meta property="og:image:type" content="image/webp" /> 
         <meta property="og:image:width" content="1200">
@@ -17,6 +17,11 @@
         @include('shared.scripts')
     </head>
     <body>
+        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden;">
+            <h2 itemprop="name">VENTUS OK 400 - Оконный клапан приточной вентиляции</h2>
+            <img src="{{env('APP_URL')}}/og.webp" itemprop="contentUrl" />
+            <span itemprop="description">Здесь вы сможете найти видео о клапане Ventus OK 400 и о компании Ventus Fresh</span>
+        </div>
         @include('shared.body')
     </body>
 </html>
