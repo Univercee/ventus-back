@@ -19,8 +19,9 @@ function Page() {
             {stories.map((el, i)=>(
               <div key={el.id} className='videos__item'>
                 <div className='videos__item__outer'>
-                  <video type="video/mp4" controls>
-                    <source src={el.src} />
+                  <video controls>
+                    <source src={el.srcMp4}  type="video/mp4"/>
+                    <source src={el.srcWebm}  type="video/webm"/>
                   </video>
                 </div>
               </div>

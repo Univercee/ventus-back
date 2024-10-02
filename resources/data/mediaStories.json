@@ -1,18 +1,22 @@
 [
   {
     "id": 1,
-    "src": "/media/1.mp4"
+    "srcWebm": "/media/1.webm",
+    "srcMp4": "/media/1.mp4"
   },
   {
     "id": 2,
-    "src": "/media/2.mp4"
+    "srcWebm": "/media/2.webm",
+    "srcMp4": "/media/2.mp4"
   },
   {
     "id": 3,
-    "src": "/media/3.mp4"
+    "srcWebm": "/media/3.webm",
+    "srcMp4": "/media/3.mp4"
   },
   {
     "id": 4,
-    "src": "/media/4.mp4"
+    "srcWebm": "/media/4.webm",
+    "srcMp4": "/media/4.mp4"
   }
 ]
