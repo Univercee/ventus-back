@@ -75,7 +75,7 @@ function Contacts(){
             <div className='d-flex flex-column align-self-start gap-4 w-50 p-4'>
               <div className='d-flex flex-column'>
                 <h4>Адрес</h4>
-                <p>Москва, Пресненская Набережная, 12, башня "Федерация"</p>
+                <p>Москва, Пресненская Набережная, 12, башня "Федерация", этаж 13, офис 29</p>
               </div>
               <div className='d-flex flex-column'>
                 <h4>Отдел продаж</h4>
