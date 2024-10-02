@@ -7,6 +7,7 @@
         <meta name="description" content="Здесь вы сможете найти видео о клапане Ventus OK 400 и о компании Ventus Fresh">
         <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
         <meta property="og:type" content="website">
+        <meta property="og:url" content="{{env('APP_URL')}}/videos" />
         <meta property="og:title" content="VENTUS OK 400 - Видео">
         <meta property="og:description" content="Здесь вы сможете найти видео о клапане Ventus OK 400 и о компании Ventus Fresh">
         <meta property="og:image" content="{{env('APP_URL')}}/og.webp">

@@ -8,6 +8,7 @@
         <meta name="description" content="Эффективное решение для притока свежего воздуха в жилые и коммерческие помещения. Обеспечивает высокую пропускную способность, надежность и простоту монтажа.">
         <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
         <meta property="og:type" content="website">
+        <meta property="og:url" content="{{env('APP_URL')}}" />
         <meta property="og:title" content="VENTUS OK 400 - Оконный клапан приточной вентиляции">
         <meta property="og:description" content="Эффективное решение для притока свежего воздуха в жилые и коммерческие помещения. Обеспечивает высокую пропускную способность, надежность и простоту монтажа.">
         <meta property="og:image" content="{{env('APP_URL')}}/og.webp">

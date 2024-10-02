@@ -31,6 +31,7 @@ use Illuminate\Support\Facades\Redirect;
         <meta name="description" content="<?php echo $item["name"]; ?> - торговый агент Ventus Fresh. Контактный номер <?php echo $item["phone"]; ?>">
         <meta name="keywords" content="оконный вентиляционный клапан, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
         <meta property="og:type" content="article">
+        <meta property="og:url" content="{{env('APP_URL')}}/agents/<?php echo $id; ?>" />
         <meta property="og:title" content="<?php echo $item["name"]; ?>">
         <meta property="og:description" content="<?php echo $item["name"]; ?> - торговый агент Ventus Fresh">
         <meta property="og:image" content="{{env('APP_URL')}}<?php echo $item["image"]; ?>">
