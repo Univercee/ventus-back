@@ -43,7 +43,7 @@ class MailController extends Controller
         $text .= "\n";
         $text .= "Дата обращения: ".date("Y-m-d H:i:s")."\n";
         return TeleBot::sendMessage([
-            'chat_id' => 403014710,
+            'chat_id' => env('TELEGRAM_ADMIN_ID'),
             'text' => $text
         ]);
     }
