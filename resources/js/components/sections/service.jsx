@@ -19,7 +19,7 @@ function Service() {
                   <a className='link' href='tel:+74957891134' style={{textTransform: 'uppercase', width: 'max-content'}}>+7 (495) 789-11-34</a>
                 </div>
                 <a style={{width: 'max-content'}} href='https://remontokonmoscow.ru/' target='_blank'>
-                  <img loading="lazy" className='mt-2' style={{width: '100px'}} src="/images/agents/moskowsky_service.svg" alt="Московский оконный сервис" />
+                  <img loading="lazy" className='mt-2' style={{width: '10rem'}} src="/images/partners/moskowsky_service.svg" alt="Московский оконный сервис" />
                 </a>
               </div>
             </div>

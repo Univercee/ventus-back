@@ -14,6 +14,19 @@ function Page() {
     <main>
       <Section id="videos" sectionClassName="videos">
         <div>
+          <h2>Наши видео</h2>
+          <div className='videos__row videos__row_large'>
+            {videos.map((el,i)=>(
+              <div key={el.id} className='videos__item'>
+                <div style={{aspectRatio: '16/9'}}>
+                  <iframe width="100%" height="100%" loading='lazy' title={el.title} src={el.src} allow="clipboard-write; autoplay" allowFullScreen></iframe>
+                </div>
+                <h5 className='videos__item__title'>{el.title}</h5>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div>
           <h2>Нас рекомендуют блогеры</h2>
           <div className='videos__row'>
             {stories.map((el, i)=>(
@@ -24,19 +37,6 @@ function Page() {
                     <source src={el.srcWebm+'#t=0.001'}  type="video/webm"/>
                   </video>
                 </div>
-              </div>
-            ))}
-          </div>
-        </div>
-        <div>
-          <h2>Наши видео</h2>
-          <div className='videos__row videos__row_large'>
-            {videos.map((el,i)=>(
-              <div key={el.id} className='videos__item'>
-                <div style={{aspectRatio: '16/9'}}>
-                  <iframe width="100%" height="100%" loading='lazy' title={el.title} src={el.src} allow="clipboard-write; autoplay" allowFullScreen></iframe>
-                </div>
-                <h5 className='videos__item__title'>{el.title}</h5>
               </div>
             ))}
           </div>
