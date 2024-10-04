@@ -8,7 +8,10 @@ function Service() {
   return (
     <Section id="service" sectionClassName="service">
       <h2>Сервисный центр</h2>
-      <div className='d-flex align-items-center section-content'>
+      <div className='d-flex align-items-center section-content flex-row-reverse'>
+        <div className='w-50 p-3 d-flex justify-content-center align-items-center'>
+          <img loading="lazy" className='w-100' src="/images/windows-doors-services-abstract-concept.webp" alt="" />
+        </div>
         <div className='w-50 d-flex gap-4 justify-content-center flex-column'>
           <div className='d-flex gap-3 flex-column'>
             <div className='d-flex flex-column gap-3 my-card ticket shadow w-100' style={{'--delay': `0s`}}>
@@ -31,9 +34,6 @@ function Service() {
               </div>
             </div>
           </div>
-        </div>
-        <div className='w-50 d-flex justify-content-center align-items-center'>
-          <img loading="lazy" className='img-vector' src="/images/windows-doors-services-abstract-concept.webp" alt="" />
         </div>
       </div>
     </Section>
