@@ -8,9 +8,11 @@ function Partners() {
     for (let i = 0; i < rows; i++) {
       for (let j = 0; j < columns; j++) {
         let img = <img src="" alt="" />
+        
         if(i*columns+j < partners.length){
           img = <img src={partners[i*columns+j]["image"]} style={{transform: `scale(${partners[i*columns+j]["scale"]})`}} alt={partners[i*columns+j]["link"]} />
         }
+        else return grid
         grid.push(<a href={partners[i*columns+j]["link"]} target='_blank' key={i*columns+j} className={`partners__table__logo ${j==0?'first-column':''} ${j==columns-1?'last-column':''} ${i==0?'first-row':''} ${i==rows-1?'last-row':''}`}>
           {img}
         </a>)
@@ -22,13 +24,30 @@ function Partners() {
   return (
     <Section id="partners" sectionClassName="partners">
       <h2 className='mb-4 text-center'>Наши партнеры</h2>
-      <div className='partners__table desktop'>
-        {createTable(3, 5)}
+      <div className='section-content flex-column align-items-center gap-5'>
+        <div className='section-content'>
+          <img className='w-50 align-self-center mb-3' src="/images/partnership.jpg" alt="" />
+          <div className='d-flex flex-column align-items-center'>
+            <p>
+              Мы уверены, что благодаря нашим партнерам, мы сможем продолжать предоставлять высококачественные услуги и решения, которые соответствуют самым высоким стандартам качества. Мы высоко ценим их поддержку и надеемся на дальнейшее совместное развитие!
+              <br/>
+              <br/>
+              Если вы хотите стать нашим партнером или узнать больше о том, как мы можем сотрудничать, не стесняйтесь связаться с нами!
+            </p>
+            <div className='flex-grow-1 d-flex align-items-center my-4'>
+              <div className='d-flex flex-column align-items-center gap-3'>
+                <div>
+                  <a href="#form"><button className='my-button'>Оставить заявку на сотрудничество</button></a>
+                  <p className='note text-center mt-1'>Наш специалист свяжется с вами течении часа</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className='partners__table'>
+          {createTable(5, 4)}
+        </div>
       </div>
-      <div className='partners__table mobile'>
-        {createTable(5, 3)}
-      </div>
-      
     </Section>
   );
 }

@@ -73,5 +73,15 @@
     "image": "/images/partners/windox.png",
     "scale": 1.2,
     "link": "https://windox.ru/ventus/ventus_400.html"
+  },
+  {
+    "image": "/images/partners/bazaprorab.png",
+    "scale": 1.2,
+    "link": "https://bazaprorab.ru/catalog/okna_vorota_zhalyuzi/okonnaya_furnitura/297135/"
+  },
+  {
+    "image": "/images/partners/burkin.jpg",
+    "scale": 0.8,
+    "link": "https://pavel-studios.com/"
   }
 ]
