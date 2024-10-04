@@ -1,5 +1,5 @@
 .img-vector {
-  width: min(300px, 100%);
+  width: min(20rem, 100%);
 }
 
 .preview {
@@ -222,13 +222,10 @@
 
 .partners {
   &__table {
-    display: flex;
-    align-items: stretch;
-    justify-content: center;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(max(25%), 1fr));
 
     &__logo {
-      width: 20%;
       aspect-ratio: 1/1;
       display: flex;
       align-items: center;
@@ -237,6 +234,7 @@
       border: solid rgba(41, 50, 65, .2) 1px;
       transition: all .3s;
       cursor: pointer;
+      overflow: hidden;
 
       img {
         object-fit: contain;
@@ -352,7 +350,6 @@
 
   .partners {
     &__table__logo {
-      width: 33%;
       img{
         filter: grayscale(0);
       }
