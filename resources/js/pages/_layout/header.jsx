@@ -35,7 +35,10 @@ function Header(){
         <div  className={`header__wrapper bg-white ${scrollPosition>0?'shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
           <div className="px-4">
             <div className='header__content'>
-              <Link to={"/"}><img style={{height: '2.5rem'}} src="/images/logo-dark.webp" alt="Логотип VentusFresh" /></Link>
+              <div className="d-flex flex-column">
+                <Link to={"/"}><img style={{height: '2.5rem'}} src="/images/logo-dark.webp" alt="Логотип VentusFresh" /></Link>
+                <div className="header__logo-text">Приточная вентиляция</div>
+              </div>
               <div className="d-flex w-100 justify-content-between align-items-center desktop">
                 <div className={`d-flex link-group`}>
                   <Link className={`link-group__item ${location.pathname=='/'?'active':''}`} to={'/'}>Главная</Link>
