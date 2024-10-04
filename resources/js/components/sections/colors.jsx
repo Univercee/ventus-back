@@ -5,6 +5,10 @@ import ColorPicker from '@components/lib/color-picker';
 function Colors() {
   const [color, setColor] = useState('#3572EF')
 
+  function scrollToForm(){
+    document.getElementById('form').scrollIntoView()
+  }
+
   return (
     <Section id="colors" sectionClassName="colors">
       <h2>Цветовая палитра</h2>
@@ -15,14 +19,14 @@ function Colors() {
             <div style={{backgroundColor: 'black', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
               <div><h6>Черный</h6></div>
-              <a href="#form"><button className='my-button my-button_medium'>Заказать</button></a>
+              <a onClick={scrollToForm}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
           <div className='my-card shadow colors__color-card p-0' style={{'--delay': `.2s`}}>
             <div style={{backgroundColor: 'whitesmoke', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
               <div><h6>Белый</h6></div>
-              <a href="#form"><button className='my-button my-button_medium'>Заказать</button></a>
+              <a onClick={scrollToForm}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
         </div>
@@ -33,7 +37,7 @@ function Colors() {
             <div style={{backgroundColor: color, height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
               <ColorPicker color={color} setColor={setColor}></ColorPicker>
-              <a href="#form"><button className='my-button my-button_medium'>Заказать</button></a>
+              <a onClick={scrollToForm}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
           <p className='note mt-2 text-center'>Доступны любые цвета. Для получения подробной информации <a className='link' href="#form">свяжитесь</a> с нашим специалистом</p>

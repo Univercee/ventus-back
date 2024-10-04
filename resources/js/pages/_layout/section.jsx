@@ -16,7 +16,6 @@ function Section({sectionClassName, sectionClassNameVariation="", id, children})
   useEffect(()=>{
     if(onScreen){
       setAnimated(true)
-      // window.location.href = `#${id}`
     }
   }, [onScreen])
 

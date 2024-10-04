@@ -29,6 +29,10 @@ function Header(){
     setIsOpen(o => !o)
   }
 
+  function scrollToForm(){
+    document.getElementById('form').scrollIntoView()
+  }
+
   return (
     <>
       <header className="header">
@@ -84,7 +88,7 @@ function Header(){
               </div>
             </div>
             <div className="d-flex flex-column align-items-center justify-content-between gap-3">
-              <a href="#form"><button onClick={onLinkClick} className="my-button w-100">Оставить заявку</button></a>
+              <a onClick={scrollToForm}><button onClick={onLinkClick} className="my-button w-100">Оставить заявку</button></a>
               <div className='d-flex gap-3'>
                 <a href={links.instagram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.instagram.image} alt="" /></a>
                 <a href={links.telegram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.telegram.image} alt="" /></a>

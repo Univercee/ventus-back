@@ -3,6 +3,10 @@ import partners from '@data/partners.json'
 
 function Partners() {
 
+  function scrollToForm(){
+    document.getElementById('form').scrollIntoView()
+  }
+
   function createTable(rows, columns){
     let grid = []
     for (let i = 0; i < rows; i++) {
@@ -37,7 +41,7 @@ function Partners() {
             <div className='flex-grow-1 d-flex align-items-center my-4'>
               <div className='d-flex flex-column align-items-center gap-3'>
                 <div>
-                  <a href="#form"><button className='my-button'>Оставить заявку на сотрудничество</button></a>
+                  <a onClick={scrollToForm}><button className='my-button'>Оставить заявку на сотрудничество</button></a>
                   <p className='note text-center mt-1'>Наш специалист свяжется с вами течении часа</p>
                 </div>
               </div>
