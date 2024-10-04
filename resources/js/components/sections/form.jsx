@@ -11,16 +11,26 @@ function Form() {
   const [status, setStatus] = useState('input')
   const [phone, setPhone] = useState(null);
   const [name, setName] = useState(null)
-  const [count, setCount] = useState(0)
+  const [subject, setSubject] = useState(0)
+  const [count, setCount] = useState(null)
+  const [description, setDescription] = useState(null)
   const [clientType, setClientType] = useState(0)
 
   useEffect(()=>{
     validate()
-  }, [name, phone])
+  }, [name, phone, count, description])
+
+  useEffect(()=>{
+    subject==2?setCount(1):setCount(null)
+    subject==4??setDescription(null)
+  }, [subject])
 
   function validate(){
     try{
-      setIsValid(phone.length==11 && name.length>0)
+      let _isValid = phone.length==11 && name.length>0
+      if(subject==2) _isValid = _isValid && count!=null && count>0
+      if(subject==4) _isValid = _isValid && description!=null && description.length>0
+      setIsValid(_isValid)
     }catch{
       setIsValid(false)
     }
@@ -29,6 +39,7 @@ function Form() {
   function sendForm(e){
     e.preventDefault()
     validate()
+    if(description===null) setDescription("")
     if(phone===null) setPhone("")
     if(name===null) setName("")
     if(!isValid) return
@@ -42,19 +53,24 @@ function Form() {
     }, 3000) 
     
     axios.post('/api/send', {
+      client_type: clientType,
       name: name,
       phone: phone,
-      client_type: clientType,
-      count: count,
-      type: "Заявка на покупку"
+      subject: subject,
+      description: description,
+      count: count
     })
   }
 
   return (
     <Section id="form" sectionClassName="form">
       <h2>Оставить заявку</h2>
-      <p className='mb-4 text-center'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
-      <div className='d-flex w-100 section-content'>
+      <p className='text-center desktop mb-3'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
+      <div className='w-100 section-content flex-row-reverse align-items-start'>
+        <div className='w-50 mb-4 d-flex flex-column justify-content-center align-items-center'>
+          <img style={{maxWidth: 'min(100%, 35rem)', aspectRatio: '1/1'}} src="/images/20943659.webp" alt="" />
+          <p className='text-center mobile tablet'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
+        </div>
         <form className='my-form w-50' action="">
           <div className='d-flex flex-column gap-2'>
             <label htmlFor="client_type">Тип клиента</label>
@@ -89,9 +105,40 @@ function Form() {
             ></PhoneInput>
           </div>
           <div className='d-flex flex-column gap-2'>
-            <label htmlFor="count">Желаемое количество продукции</label>
-            <input onChange={e=>setCount(e.target.value)} type="number" id='count' min={0} required/>
+            <label htmlFor="subject">Тема обращения</label>
+            {subject==1 && <p className='text-danger height-showup'>Только для юр.лиц</p>}
+            <select className="my-input" style={{cursor: 'pointer'}} onChange={e=>setSubject(e.target.value)} value={subject} required name="subject" id="subject">
+              <option style={{cursor: 'pointer'}} value="0">Не указано</option>
+              <option style={{cursor: 'pointer'}} value="1">Заказать бесплатный образец</option>
+              <option style={{cursor: 'pointer'}} value="2">Сделать заказ</option>
+              <option style={{cursor: 'pointer'}} value="3">Заявка на сотрудничество</option>
+              <option style={{cursor: 'pointer'}} value="4">Другое</option>
+            </select>
           </div>
+          {subject=='2' && <div className='d-flex flex-column gap-2 height-showup'>
+            <label htmlFor="count">Желаемое количество продукции</label>
+            <input
+              onChange={e=>setCount(e.target.value)}
+              type="number"
+              id='count'
+              name='count'
+              min={1}
+              required
+              defaultValue={count}
+              className={`my-input ${count>0?'':'invalid'}`}
+            />
+          </div>}
+          {subject=='4' && <div className='d-flex flex-column gap-2 height-showup'>
+            <label htmlFor="description">Описание</label>
+            <textarea
+              className={`${description==null || description.length>0?'':'invalid'}`}
+              placeholder='Как мы можем вам помочь?'
+              onChange={e=>setDescription(e.target.value)}
+              name="description"
+              id="description"
+              required
+            ></textarea>
+          </div>}
           <div className='w-100 d-flex justify-content-center' style={{height: '7rem'}}>
             {status == 'input' && <div className='w-100'>
               <button className='my-button w-100' type='submit' onClick={e=>sendForm(e)}>Отправить</button>
@@ -101,9 +148,6 @@ function Form() {
             {status=='loaded' && <Check></Check>}
           </div>
         </form>
-        <div className='w-50 d-flex justify-content-center align-items-center'>
-          <img className='img-vector' src="/images/20943659.webp" alt="" />
-        </div>
       </div>
     </Section>
   );

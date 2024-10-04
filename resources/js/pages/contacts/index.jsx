@@ -24,6 +24,7 @@ function Contacts(){
   const [phone, setPhone] = useState(null);
   const [name, setName] = useState(null)
   const [clientType, setClientType] = useState(0)
+  const [description, setDescription] = useState(null)
 
   
   useEffect(()=>{
@@ -34,11 +35,11 @@ function Contacts(){
 
   useEffect(()=>{
     validate()
-  }, [name, phone])
+  }, [name, phone, description])
 
   function validate(){
     try{
-      setIsValid(phone.length==11 && name.length>0)
+      setIsValid(phone.length==11 && name.length>0 && description.length>0)
     }catch{
       setIsValid(false)
     }
@@ -47,6 +48,7 @@ function Contacts(){
   function sendForm(e){
     e.preventDefault()
     validate()
+    if(description===null) setDescription("")
     if(phone===null) setPhone("")
     if(name===null) setName("")
     if(!isValid) return
@@ -63,7 +65,8 @@ function Contacts(){
       name: name,
       phone: phone,
       client_type: clientType,
-      type: "Вопрос по продукции"
+      description: description,
+      subject: 4
     })
   }
   return (
@@ -128,9 +131,13 @@ function Contacts(){
           </div>
         </Section>
         <Section id="form" sectionClassName="form">
-          <h2>Задать вопрос</h2>
-          <p className='mb-4 text-center'>Остались вопросы? Заполните форму, и наш специалист свяжется с вами в течении часа</p>
-          <div className='d-flex w-100 section-content'>
+          <h2>Остались вопросы?</h2>
+          <p className='text-center desktop mb-3'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
+          <div className='w-100 section-content flex-row-reverse'>
+            <div className='w-50 mb-4 d-flex flex-column justify-content-center align-items-center'>
+              <img className='w-100' style={{maxWidth: '30rem'}} src="/images/20943659.webp" alt="" />
+              <p className='text-center mobile tablet'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
+            </div>
             <form className='my-form w-50' action="">
               <div className='d-flex flex-column gap-2'>
                 <label htmlFor="client_type">Тип клиента</label>
@@ -164,6 +171,17 @@ function Contacts(){
                   onChange={phone => setPhone(phone)}
                 ></PhoneInput>
               </div>
+              <div className='d-flex flex-column gap-2 height-showup'>
+                <label htmlFor="description">Описание</label>
+                <textarea
+                  className={`${description===null || description.length>0?'':'invalid'}`}
+                  placeholder='Как мы можем вам помочь?'
+                  onChange={e=>setDescription(e.target.value)}
+                  name="description"
+                  id="description"
+                  required
+                ></textarea>
+              </div>
               <div className='w-100 d-flex justify-content-center' style={{height: '7rem'}}>
                 {status == 'input' && <div className='w-100'>
                   <button className='my-button w-100' type='submit' onClick={e=>sendForm(e)}>Отправить</button>
@@ -173,9 +191,6 @@ function Contacts(){
                 {status=='loaded' && <Check></Check>}
               </div>
             </form>
-            <div className='w-50 d-flex justify-content-center align-items-center'>
-              <img loading="lazy" className='img-vector' src="/images/20943659.webp" alt="" />
-            </div>
           </div>
         </Section>
       </main>
