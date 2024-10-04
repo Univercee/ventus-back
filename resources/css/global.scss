@@ -60,6 +60,10 @@ section {
   }
 }
 
+.section-content {
+  display: flex;
+}
+
 .note {
   font-size: 0.7rem;
   margin-top: 0.3rem;
@@ -76,6 +80,22 @@ section {
   top: 0;
   left: 0;
   background-color: rgba($color: #000000, $alpha: .4);
+
+  &_fixed {
+    position: fixed !important;
+    left: 0;
+    top: 0;
+    z-index: 9999;
+    background-color: rgba($color: #000000, $alpha: .6) !important;
+  }
+
+  &__close {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    color: white !important;
+    cursor: pointer;
+  }
 }
 
 .link-group {
@@ -105,7 +125,7 @@ section {
 .my-button {
   background-color: transparent;
   border: solid $color-primary 2px;
-  font-size: 1.5rem;
+  font-size: 1.3rem;
   font-weight: 600;
   padding: 1rem 2rem;
   transition: all .2s;
@@ -195,6 +215,10 @@ section {
   opacity: 0;
 }
 
+.height-showup {
+  animation: showup .1s ease-out 0s forwards;
+}
+
 .animated .showup {
   animation: showup 1s ease var(--delay) forwards;
 }
@@ -217,23 +241,19 @@ section {
     box-shadow: none !important;
     // font-size: 1.5rem !important;
   }
-
-  &.invalid {
-    border-bottom: solid #ef233c 1px !important;
-  }
 }
 
 .corner-borders {
+  --color: black;
   --s: 30px; /* the size on the corner */
   --t: 3px;  /* the thickness of the border */
   --g: 0px; /* the gap between the border and image */
   
   padding: calc(var(--g) + var(--t));
-  outline: var(--t) solid white; /* the color here */
+  outline: var(--t) solid var(--color); /* the color here */
   outline-offset: calc(-1*var(--t));
   mask:
-    conic-gradient(at var(--s) var(--s),#0000 75%,#000 0)
-    0 0/calc(100% - var(--s)) calc(100% - var(--s)),
+    conic-gradient(at var(--s) var(--s),#0000 75%,#000 0) 0 0/calc(100% - var(--s)) calc(100% - var(--s)),
     linear-gradient(#000 0 0) content-box;
 }
 
@@ -250,12 +270,36 @@ section {
     font-size: 1.2rem;
     position: relative;
   }
+
+  textarea {
+    // border: solid $color-dark 1px;
+    border-radius: .1rem;
+    padding: .75rem;
+    font-weight: 300;
+
+    &.invalid {
+      border-color: #ef233c !important;
+    }
+
+    &::placeholder {
+      opacity: 0.5;
+    }
+
+    &:focus {
+      outline: none !important;
+    }
+  }
+
   input {
     border: none;
     border-bottom: solid $color-dark 1px;
     padding-bottom: 5px;
     font-weight: 300;
     transition: all .3s;
+
+    &.invalid {
+      border-color: #ef233c !important;
+    }
 
     &::placeholder {
       opacity: 0.5;
@@ -326,6 +370,16 @@ header {
     @extend .gap-4;
     align-items: center;
     position: relative;
+  }
+
+  
+  &__logo-text {
+    color: $color-blue-dark;
+    font-size: .53rem !important;
+    font-weight: 600;
+    text-align: end;
+    margin-top: .2rem;
+    text-transform: uppercase;
   }
 
   &__logo {
@@ -482,6 +536,9 @@ footer {
   .desktop-only {
     display: none !important;
   }
+  .my-button {
+    font-size: 1rem !important;
+  }
 }
 
 @include media-breakpoint-down(md) {
@@ -495,7 +552,7 @@ footer {
   }
 
   .section-content {
-    flex-direction: column;
+    flex-direction: column !important;
     > * {
       width: 100% !important;
     }
@@ -566,5 +623,20 @@ footer {
   100% {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes height-showup {
+  0% {
+    opacity: 0;
+    max-height: 0;
+    height: 100%;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+    max-height: 100%;
   }
 }
