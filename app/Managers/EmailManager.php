@@ -49,4 +49,21 @@ class EmailManager
         return 'Юридическое лицо';
     }
   }
+
+  public static function getSubject($subject){
+    switch ($subject) {
+      case 0:
+        return 'Не указано';
+      case 1:
+        return 'Заказать бесплатный тестовый образец';
+      case 2:
+        return 'Сделать заказ';
+      case 3:
+        return 'Заявка на сотрудничество';
+      case 4:
+        return 'Другое';
+      default:
+        return 'Не указано';
+    }
+  }
 }

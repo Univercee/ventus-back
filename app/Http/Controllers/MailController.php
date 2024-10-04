@@ -25,23 +25,33 @@ class MailController extends Controller
     //
     function sendTelegram(Request $request){
         $validated = $request->validate([
+            'client_type' => 'required',
             'name' => 'required',
             'phone' => 'required',
-            'count' => '',
-            'type' => 'required',
-            'client_type' => 'required'
+            'subject' => 'required',
+            'description' => '',
+            'count' => ''
         ]);
         $name = $validated['name'];
-        $type = $validated['type'];
+        $subject = EmailManager::getSubject($validated['subject']);
         $phone = $validated['phone'];
+        $client_type = EmailManager::getClientType($validated["client_type"]);
+        $date = date("Y-m-d H:i:s");
+
         $text = "Имя: $name\n";
         $text .= "Номер телефона: +$phone\n";
-        $text .= "Тип клиента: ".EmailManager::getClientType($validated["client_type"])."\n";
-        $text .= "Тип заявки: $type\n";
-        $text .= "Количество продукции: ";
-        $text .= isset($validated["count"]) && $validated["count"] > 0 ? $validated["count"] : "Не указано";
-        $text .= "\n";
-        $text .= "Дата обращения: ".date("Y-m-d H:i:s")."\n";
+        $text .= "Тип клиента: ".$client_type."\n";
+        $text .= "Тема обращения: $subject\n";
+        $date .= "Дата: $date\n";
+
+        if(isset($validated["count"]) && $validated["count"] > 0){
+            $text .= "Количество продукции: ".$validated["count"];
+        }
+
+        if(isset($validated["description"]) && $validated["description"] > 0){
+            $text .= "Описание обращения: ".$validated["description"];
+        }
+        
         return TeleBot::sendMessage([
             'chat_id' => env('TELEGRAM_ADMIN_ID'),
             'text' => $text
