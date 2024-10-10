@@ -71,7 +71,7 @@ function Form() {
           <img style={{maxWidth: 'min(100%, 35rem)', aspectRatio: '1/1'}} src="/images/20943659.webp" alt="" />
           <p className='text-center mobile tablet'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
         </div>
-        <form className='my-form w-50' action="">
+        <form className='my-form w-50' action="" id='form-element'>
           <div className='d-flex flex-column gap-2'>
             <label htmlFor="client_type">Тип клиента</label>
             <select className="my-input" style={{cursor: 'pointer'}} onChange={e=>setClientType(e.target.value)} value={clientType} required name="" id="client_type">

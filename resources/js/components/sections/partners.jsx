@@ -4,7 +4,7 @@ import partners from '@data/partners.json'
 function Partners() {
 
   function scrollToForm(){
-    document.getElementById('form').scrollIntoView()
+    document.getElementById('form-element').scrollIntoView()
   }
 
   function createTable(rows, columns){
@@ -48,8 +48,11 @@ function Partners() {
             </div>
           </div>
         </div>
-        <div className='partners__table'>
-          {createTable(5, 4)}
+        <div className='partners__table desktop'>
+          {createTable(4, 5)}
+        </div>
+        <div className='partners__table mobile'>
+          {createTable(6, 3)}
         </div>
       </div>
     </Section>

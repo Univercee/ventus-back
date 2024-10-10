@@ -30,9 +30,9 @@ function Complectation() {
               </Modal>
             </div>
           </div>
-          <div className='mt-3'>
+          {/* <div className='mt-3'>
             <p className='note'>*помимо клапана в комплект входят паспорт продукта и инструкция по установке. Вы можете ознакомиться с ними в разделе <a className='link' href="#documents">Документы</a></p>
-          </div>
+          </div> */}
         </div>
       </div>
     </Section>

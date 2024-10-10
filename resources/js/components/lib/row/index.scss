@@ -1,7 +1,7 @@
 .record {
   display: flex;
   width: 100%;
-  font-size: 14px;
+  font-size: 18px;
 
   &__name {
     font-size: inherit !important;
@@ -18,7 +18,7 @@
   &__separator {
     border-bottom: 1px dashed #d3d4dd;
     flex-grow: 2;
-    height: 15px;
+    height: 20px;
   }
 
   &__value {

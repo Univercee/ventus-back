@@ -1,14 +1,6 @@
 [
   {
-    "name": "Буклет.pdf",
-    "link": "/files/Buklet.pdf"
-  },
-  {
-    "name": "Воздухообмены квартиры.pdf",
-    "link": "/files/Vozduhoobmen kvartiry.pdf"
-  },
-  {
-    "name": "Инструкция.pdf",
+    "name": "Инструкция по установке.pdf",
     "link": "/files/Instrukciya.pdf"
   },
   {
@@ -16,7 +8,11 @@
     "link": "/files/Pasport001-2024.pdf"
   },
   {
-    "name": "Применение приточного оконного клапана Ventus OK-400.pdf",
+    "name": "Евразийский патент.pdf",
+    "link": "/files/Patent.pdf"
+  },
+  {
+    "name": "Отчет о применении.pdf",
     "link": "/files/Primenenie pritochnogo okonnogo klapana Ventus OK-400.pdf"
   },
   {
@@ -32,7 +28,7 @@
     "link": "/files/Sertifikat.pdf"
   },
   {
-    "name": "Сравнительная таблица.pdf",
-    "link": "/files/Sravnitelnaya Tablica.pdf"
+    "name": "Буклет.pdf",
+    "link": "/files/Buklet.pdf"
   }
 ]

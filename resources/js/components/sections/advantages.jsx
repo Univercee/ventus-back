@@ -1,34 +1,64 @@
 import Section from '@layout/section'
 import Card from '@components/lib/card';
+import Row from '@components/lib/row'
+import markets from '@data/markets.json'
 
 function Advantages() {
+
+  function scrollToForm(){
+    document.getElementById('form-element').scrollIntoView()
+  }
+
   return (
     <Section id="advantages" sectionClassName="advantages">
-      <div className='d-flex justify-content-center gap-4 flex-wrap mb-5'>
+      <div className='d-flex justify-content-center gap-4 flex-wrap mb-4 w-100'>
         <Card
           img='/images/medal_1996137.png'
           title='Соответствует ГОСТу'
-          text='Наш клапан изготовлен согласно требованиям ГОСТ 23166-2021'
+          text={<p>Наш клапан изготовлен согласно требованиям <a href="https://docs.cntd.ru/document/1200179605" className='link text-decoration-underline'>ГОСТ 23166-2021</a> и <a href="https://docs.cntd.ru/document/573697256" className='link text-decoration-underline'>СП 60.13330.2020</a></p>}
           animationDelay={.2}
-          className='my-card-100'
+          className='advantages__item my-card-100'
         ></Card>
         <Card
           img='/images/best-price_5619121.png'
           title='Лучшая цена на рынке'
           text='Мы предлагаем лучшую цену на рынке приточных клапанов'
           animationDelay={.4}
-          className='my-card-100'
+          className='advantages__item my-card-100'
         ></Card>
         <Card
           img='/images/coat-arms_1846152.png'
           title='Произведено в России'
           text='Клапан VENTUS OK 400 производится в России'
           animationDelay={.6}
-          className='my-card-100'
+          className='advantages__item my-card-100'
         ></Card>
       </div>
+      <div className='ticket showup w-100 mb-4 d-flex gap-4 section-content' style={{'--delay': '0.8s'}}>
+        <div className='d-flex flex-column advantages__preview' style={{flex: '1 1 50%'}}>
+            <div className='d-flex gap-3 align-items-center'>
+              <a href={markets.wb.link}><img loading="lazy" style={{height: '2.5rem'}} src={markets.wb.imageSm} alt="wildberries" /></a>
+              <a href={markets.ozon.link}><img loading="lazy" style={{height: '2.5rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
+              <a href={markets.yaMarket.link}><img loading="lazy" style={{height: '2.5rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
+            </div>
+            <div className='flex-grow-1 d-flex align-items-center'>
+              <img src="/images/product.webp" className='w-100'/>
+            </div>
+        </div>
+        <div className='flex-grow-1 d-flex flex-column gap-2' style={{flex: '1 1 50%'}}>
+          <div className='d-flex flex-column gap-2 mb-4'>
+            <Row name={"Воздухообмен (при 10Па)"} value={"40м.куб/ч"}></Row>
+            <Row name={"Шумоизоляция"} value={"40дБа"}></Row>
+            <Row name={"Габариты (мм)"} value={"25x20x400"}></Row>
+            <Row name={"Тип установки"} value={"Фрезировочный"}></Row>
+            <Row name={"Страна производства"} value={"Россия"}></Row>
+          </div>
+          <button className='my-button' onClick={scrollToForm}>Заказать бесплатный <span className='text-nowrap'>образец <span className='text-danger'>*</span></span></button>
+          <div className='text-danger'>*Только для юридических лиц</div>
+        </div>
+      </div>
       <div>
-        <p className='note'>*подробная информация доступна в разделе <a className='link' href="/#documents">Документы</a></p>
+        <p className='note'>*сертификаты соответствия и информация о проведенных испытаниях доступна в разделе <a className='link' href="/#documents">Документы</a></p>
       </div>
     </Section>
   );

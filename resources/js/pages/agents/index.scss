@@ -1,6 +1,6 @@
 .agents {
   padding-top: 4rem !important;
-  
+
   &__wrapper {
     @extend .section-content, .d-flex, .gap-5, .mt-4;
   }
@@ -36,6 +36,8 @@
       z-index: -1;
       border-radius: .75rem;
       text-align: start;
+      font-family: 'Uncage';
+      color: rgba($color: $color-blue-dark, $alpha: .9) !important;
     }
 
     &__title {

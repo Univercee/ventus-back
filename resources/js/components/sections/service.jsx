@@ -1,7 +1,7 @@
 import Section from '@layout/section'
 import docs from '@data/docs.json'
 
-const docName = 'Инструкция.pdf'
+const docName = 'Инструкция по установке.pdf'
 const link = docs.find(el => el.name == docName).link
 
 function Service() {

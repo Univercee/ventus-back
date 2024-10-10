@@ -30,7 +30,7 @@ function Header(){
   }
 
   function scrollToForm(){
-    document.getElementById('form').scrollIntoView()
+    document.getElementById('form-element').scrollIntoView()
   }
 
   return (

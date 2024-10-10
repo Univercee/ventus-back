@@ -6,7 +6,7 @@ function Colors() {
   const [color, setColor] = useState('#3572EF')
 
   function scrollToForm(){
-    document.getElementById('form').scrollIntoView()
+    document.getElementById('form-element').scrollIntoView()
   }
 
   return (
