@@ -26,3 +26,20 @@
     text-align: end;
   }
 }
+
+@include media-breakpoint-down(md){
+  .record {
+    margin-top: .5rem;
+    &__name{
+      width: 50%;
+      text-align: start;
+    }
+    &__separator {
+      display: none;
+    }
+    &__value {
+      width: 50%;
+      text-align: start;
+    }
+  }
+}

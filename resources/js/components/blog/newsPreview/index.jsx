@@ -5,8 +5,11 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import { Link } from 'react-router-dom';
+import { Parser } from 'html-to-react';
 
 function Component({id, title, text, created_at, images, categories}){
+
+  const htmlParser = new Parser()
 
   function formatDate(){
     const date = new Date(created_at)
@@ -56,7 +59,7 @@ function Component({id, title, text, created_at, images, categories}){
           </div>
         </div>
         {/* <div className='news-preview__separator'></div> */}
-        <div className='news-preview__text' dangerouslySetInnerHTML={{ __html: text }}></div>
+        <div className='news-preview__text'>{htmlParser.parse(text)}</div>
         <Link className='news-preview__link' to={`/blog/${id}`}>Читать далее →</Link>
       </div>
     </div>

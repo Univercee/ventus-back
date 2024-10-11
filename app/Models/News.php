@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Storage;
 
 class News extends Model
 {
-    protected $fillable = ['title', 'text', 'created_at', 'updated_at'];
+    protected $fillable = ['title', 'text', 'preview_text', 'created_at', 'updated_at'];
     protected $appends = ['images'];
 
     protected $casts = [

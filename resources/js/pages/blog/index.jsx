@@ -49,7 +49,7 @@ function Blog(){
                     <NewsPreview
                       key={el.id}
                       created_at={el.created_at}
-                      text={el.text}
+                      text={el.preview_text}
                       title={el.title}
                       categories={el.categories}
                       images={el.images}
