@@ -50,7 +50,7 @@ function Advantages() {
             <Row name={"Воздухообмен (при 10Па)"} value={"40м.куб/ч"}></Row>
             <Row name={"Шумоизоляция"} value={"40дБа"}></Row>
             <Row name={"Габариты (мм)"} value={"25x20x400"}></Row>
-            <Row name={"Тип установки"} value={"Фрезировочный"}></Row>
+            <Row name={"Тип установки"} value={"Фрезеровочный"}></Row>
             <Row name={"Страна производства"} value={"Россия"}></Row>
           </div>
           <button className='my-button' onClick={scrollToForm}>Заказать бесплатный <span className='text-nowrap'>образец <span className='text-danger'>*</span></span></button>
