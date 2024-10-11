@@ -1,5 +1,5 @@
 
-<link rel="icon" href="https://ventus-fresh.ru/favicon.ico" type="image/x-icon">
+<link rel="icon" href="{{env('APP_URL')}}/favicon.ico" type="image/x-icon">
 @if (env('APP_ENV')=='production')
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-35B0QZ2260"></script>
   <script type="text/javascript" >
