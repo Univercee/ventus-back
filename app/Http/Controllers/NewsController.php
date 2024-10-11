@@ -20,7 +20,8 @@ class NewsController extends Controller
         
         $news = News::whereRelation('categories', 'name', 'like', "%$category%")
             ->where('title', 'like', "%$search%")
-            ->with('categories');
+            ->with('categories')
+            ->orderBy('created_at', 'desc');
         $news_count = $news->get('id')->count();
         $paginated_news = $news->paginate(ITEMS_ON_PAGE, '*', 'page', $page)->items();
         return response()->json([
