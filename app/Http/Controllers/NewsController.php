@@ -8,7 +8,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Validation\Rules\File;
 
-const ITEMS_ON_PAGE = 2;
+const ITEMS_ON_PAGE = 5;
 
 class NewsController extends Controller
 {
