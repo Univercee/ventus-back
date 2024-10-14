@@ -11,6 +11,7 @@ import { useSelector, useDispatch } from 'react-redux'
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import './index.scss'
+import SetTitle from '@components/lib/setTitle'
 
 function Blog(){
   const news = useSelector(state => state.news.data)
@@ -31,6 +32,7 @@ function Blog(){
 
   return (
     <>
+      <SetTitle title={"Новости | VENTUS OK 400"}></SetTitle>
       <Header></Header>
       <main>
         <Section sectionClassName={'blog'}>

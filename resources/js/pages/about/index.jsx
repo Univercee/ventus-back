@@ -2,10 +2,12 @@ import Header from '@layout/header'
 import Footer from '@layout/footer'
 import Section from '@layout/section'
 import './index.scss'
+import SetTitle from '@components/lib/setTitle'
 
 function About(){
   return (
     <>
+      <SetTitle title={"О компании | VENTUS OK 400"}></SetTitle>
       <Header></Header>
       <main>
         <Section id="about" sectionClassName="about">

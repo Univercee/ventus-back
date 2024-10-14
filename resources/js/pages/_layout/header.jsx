@@ -84,6 +84,7 @@ function Header(){
                 <Link className="header__link" onClick={onLinkClick} to={'/about'}>О компании</Link>
                 <Link className="header__link" onClick={onLinkClick} to={'/blog'}>Блог</Link>
                 <Link className="header__link" onClick={onLinkClick} to={'/videos'}>Видео</Link>
+                <Link className="header__link" onClick={onLinkClick} to={'/objects'}>Завершенные объекты</Link>
                 <Link className="header__link" onClick={onLinkClick} to={'/contacts'}>Контакты</Link>
               </div>
             </div>

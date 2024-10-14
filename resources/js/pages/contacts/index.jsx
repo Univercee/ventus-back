@@ -11,6 +11,7 @@ import axios from 'axios'
 import PhoneInput from 'react-phone-input-2'
 import 'react-phone-input-2/lib/style.css'
 import './index.scss'
+import SetTitle from '@components/lib/setTitle';
 
 function Contacts(){
   const ya_map = useRef()
@@ -71,6 +72,7 @@ function Contacts(){
   }
   return (
     <>
+      <SetTitle title={"Контакты | Ventus OK 400"}></SetTitle>
       <Header></Header>
       <main>
         <Section id="contacts" sectionClassName="contacts">

@@ -1,11 +1,11 @@
 import './index.scss'
 
-function Component({image, address, year}) {
+function Component({data}) {
   return(
     <div className="object-card">
-      <img className="object-card__image" src={image} alt={address} />
-      <p className='object-card__year'>{year}</p>
-      <h5 className="object-card__title">{address}</h5>
+      <img className="object-card__image" src={data.image} alt={data.address} />
+      <p className='object-card__year'>{data.city}, {data.year}</p>
+      <h5 className="object-card__title">{data.name}</h5>
     </div>
   )
 }

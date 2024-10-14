@@ -19,6 +19,12 @@ function Page(){
     dispatch(fetchNewsById(id))
   }, [])
 
+  useEffect(()=>{
+    if(status==='fulfilled') {
+      document.title = data.title
+    }
+  }, [status])
+
   function formatDate(date){
     return new Date(date).toUTCString()
   }

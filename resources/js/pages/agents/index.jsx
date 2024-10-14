@@ -17,6 +17,7 @@ function Page(){
     const _data = agents.filter(el=>{ return el.id == id })
     if(_data.length>0){
       setData(_data[0])
+      document.title = _data[0].name
     } else { 
       navigate('/not-found')
     }

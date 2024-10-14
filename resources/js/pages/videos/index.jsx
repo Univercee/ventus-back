@@ -4,12 +4,14 @@ import Footer from '@layout/footer'
 import stories from '@data/mediaStories.json'
 import videos from '@data/mediaVideos.json'
 import './index.scss'
+import SetTitle from '@components/lib/setTitle'
 
 
 function Page() {
 
   return (
   <>
+    <SetTitle title={"Видео | VENTUS OK 400"}></SetTitle>
     <Header></Header>
     <main>
       <Section id="videos" sectionClassName="videos">

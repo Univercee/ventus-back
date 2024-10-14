@@ -1,16 +1,17 @@
 .object-card {
-  flex: 0 1 auto;
-  min-width: 13rem;
+  flex: 0 1 13rem;
 
   &__image {
     width: 100%;
     margin-bottom: .5rem;
-    aspect-ratio: 16/9;
+    aspect-ratio: 1/1;
     object-fit: cover;
+    border-radius: .25rem;
   }
 
   &__year {
     color: $color-muted;
+    margin-bottom: .6rem !important;
     font-size: .9rem;
   }
 
@@ -20,7 +21,13 @@
   }
 }
 
-@include media-breakpoint-down(sm){
+@include media-breakpoint-down(md){
+  .object-card {
+    flex-grow: 1;
+  }
+}
+
+@include media-breakpoint-down(md){
   .object-card {
     width: 100%;
   }

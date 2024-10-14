@@ -1,26 +1,18 @@
 [
   {
     "id": 1,
+    "city": "Новосибирск",
     "year": 2024,
-    "image": "/images/product_2.png",
-    "address": "Москва, Зоологическая улица 18"
+    "name": "Гостиница с выставочными помещениями и автостоянкой",
+    "image": "images/objects/1/1.jpg",
+    "address": "Октябрьский район, ул. Большевистская, стр. 14"
   },
   {
     "id": 1,
+    "city": "Москва",
     "year": 2024,
-    "image": "/images/product_2.png",
-    "address": "Москва, Стахановская улица 16с4"
-  },
-  {
-    "id": 1,
-    "year": 2024,
-    "image": "/images/product_2.png",
-    "address": "Москва, 1-й Вязовский проезд 7"
-  },
-  {
-    "id": 1,
-    "year": 2024,
-    "image": "/images/product_2.png",
-    "address": "Москва, Литовский бульвар 13/12"
+    "name": "ЖК \"Клубный дом Full House\"",
+    "image": "images/objects/2/1.webp",
+    "address": "проспект Вернадского"
   }
 ]

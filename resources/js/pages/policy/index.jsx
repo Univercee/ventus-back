@@ -1,10 +1,12 @@
 import Footer from '@layout/footer'
 import Section from '@layout/section'
 import './index.scss'
+import SetTitle from '@components/lib/setTitle'
 
 function Home(){
   return (
     <>
+      <SetTitle title={"Политика обработки данных | VENTUS OK 400"}></SetTitle>
       <main>
         <Section id="">
         <a className="link" href="/">На главную</a>

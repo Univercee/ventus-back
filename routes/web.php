@@ -22,3 +22,4 @@ Route::view('/blog', 'blog');
 Route::view('/blog/{id}', 'news');
 Route::view('/private-policy', 'policy');
 Route::view('/videos', 'videos');
+Route::view('/objects', 'objects');

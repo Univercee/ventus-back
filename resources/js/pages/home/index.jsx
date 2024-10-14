@@ -10,14 +10,17 @@ import Documents from '@components/sections/Documents'
 import Form from '@components/sections/form'
 import Stories from '@components/stories'
 import './index.scss'
+import SetTitle from '@components/lib/setTitle'
+
 
 function Home(){
   return (
     <>    
+      <SetTitle title={"VENTUS OK 400 - Оконный клапан приточной вентиляции"}></SetTitle>
       <Header></Header>
       <main style={{paddingTop: 0}}>
         <Preview></Preview>
-        <Stories></Stories>
+        {/* <Stories></Stories> */}
         <Advantages></Advantages>
         <Complectation></Complectation>
         <Colors></Colors>

@@ -3,12 +3,12 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>VENTUS OK 400 - Политика обработки данных</title>
+        <title>Политика обработки данных | VENTUS OK 400</title>
         <meta name="description" content="Политика обработки данных">
         <meta name="keywords" content="ventus fresh, вентус фреш, ventus ok 400, политика обработка данных" />
         <meta property="og:type" content="website">
         <meta property="og:url" content="{{env('APP_URL')}}/private-policy" />
-        <meta property="og:title" content="VENTUS OK 400 - Политика обработки данных">
+        <meta property="og:title" content="Политика обработки данных | VENTUS OK 400">
         <meta property="og:description" content="Политика обработки данных">
         <meta property="og:image" content="{{env('APP_URL')}}/og.webp">
         <meta property="og:image:type" content="image/webp" /> 
