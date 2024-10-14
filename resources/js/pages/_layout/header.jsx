@@ -43,12 +43,13 @@ function Header(){
                 <Link to={"/"}><img style={{height: '2.5rem'}} src="/images/logo-dark.webp" alt="Логотип VentusFresh" /></Link>
                 <div className="header__logo-text">Приточная вентиляция</div>
               </div>
-              <div className="d-flex w-100 justify-content-between align-items-center desktop">
+              <div className="d-flex w-100 justify-content-between align-items-center desktop-only">
                 <div className={`d-flex link-group`}>
                   <Link className={`link-group__item ${location.pathname=='/'?'active':''}`} to={'/'}>Главная</Link>
                   <Link className={`link-group__item ${location.pathname=='/about'?'active':''}`} to={'/about'}>О компании</Link>
                   <Link className={`link-group__item ${location.pathname=='/blog'?'active':''}`} to={'/blog'}>Блог</Link>
                   <Link className={`link-group__item ${location.pathname=='/videos'?'active':''}`} to={'/videos'}>Видео</Link>
+                  <Link className={`link-group__item ${location.pathname=='/objects'?'active':''}`} to={'/objects'}>Завершенные объекты</Link>
                   <Link className={`link-group__item ${location.pathname=='/contacts'?'active':''}`} to={'/contacts'}>Контакты</Link>
                 </div>
                 <div className="d-flex gap-5">
@@ -59,21 +60,20 @@ function Header(){
                     <a href={links.youtube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.youtube.image} alt="youtube" /></a>
                     <a href={links.rutube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.rutube.image} alt="rubute" /></a>
                   </div>
-                  <div className='d-flex gap-3 align-items-center desktop-only mx-2'>
+                  <div className='d-flex gap-3 align-items-center header__markets mx-2'>
                     <a href={markets.wb.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.wb.imageSm} alt="wildberries" /></a>
                     <a href={markets.ozon.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
                     <a href={markets.yaMarket.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
                   </div>
                   <div className='d-flex flex-column justify-content-center desktop'>
                     <a className='link' href="tel:+74953637776">+7 (495) 363-77-76</a>
-                    <a className='link'href="tel:+79686443717">+7 (968) 644-37-17</a>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <div className="mobile">
+        <div className="tablet">
           <div className="nav-toggler">
             <BarsToggler isOpen={isOpen} toggle={toggle}></BarsToggler>
           </div>

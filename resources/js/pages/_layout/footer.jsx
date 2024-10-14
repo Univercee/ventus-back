@@ -8,7 +8,6 @@ function Footer(){
             <ul className="d-flex flex-column">
               <h4>Контакты</h4>
               <a href="tel:+74953637776" className="footer__link"><li>+7 (495) 363-77-76</li></a>
-              <a href="tel:+79686443717" className="footer__link"><li>+7 (968) 644-37-17</li></a>
               <a href="mailto:info@ventus-fresh.ru" className="footer__link"><li>info@ventus-fresh.ru</li></a>
             </ul>
           </div>

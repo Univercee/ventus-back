@@ -81,10 +81,6 @@ function Contacts(){
                 <p>Москва, Пресненская Набережная, 12, башня "Федерация", этаж 13, офис 29</p>
               </div>
               <div className='d-flex flex-column'>
-                <h4>Отдел продаж</h4>
-                <a className='link' href='tel:+79854469171' style={{textTransform: 'uppercase', width: 'max-content'}}>+7 (985)-466-91-71</a>
-              </div>
-              <div className='d-flex flex-column'>
                 <h4>Контакты</h4>
                 <a className='link' href='tel:+74953637776' style={{textTransform: 'uppercase', width: 'max-content'}}>+7 (495) 363-77-76</a>
                 <a className='link' href='mailto:info@ventus-fresh.ru' style={{textTransform: 'uppercase', width: 'max-content'}}>info@ventus-fresh.ru</a>
