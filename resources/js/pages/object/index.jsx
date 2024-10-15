@@ -17,7 +17,7 @@ function Page(){
     const _data = objects.filter(el=>{ return el.id == id })
     if(_data.length>0){
       setData(_data[0])
-      document.title = _data[0].name
+      document.title = `${_data[0].name} | VENTUS OK 400`
     } else { 
       navigate('/not-found')
     }
@@ -25,7 +25,6 @@ function Page(){
 
   return (
     <>
-      <SetTitle title={`${data.name} | VENTUS OK 400`}></SetTitle>
       <Header></Header>
       <main>
         <Section id="object" sectionClassName="object">
