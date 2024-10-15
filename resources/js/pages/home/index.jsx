@@ -8,7 +8,6 @@ import Service from '@components/sections/service'
 import Partners from '@components/sections/partners'
 import Documents from '@components/sections/Documents'
 import Form from '@components/sections/form'
-import Stories from '@components/stories'
 import './index.scss'
 import SetTitle from '@components/lib/setTitle'
 
@@ -20,7 +19,6 @@ function Home(){
       <Header></Header>
       <main style={{paddingTop: 0}}>
         <Preview></Preview>
-        {/* <Stories></Stories> */}
         <Advantages></Advantages>
         <Complectation></Complectation>
         <Colors></Colors>
