@@ -47,8 +47,8 @@ function Advantages() {
         </div>
         <div className='flex-grow-1 d-flex flex-column gap-2' style={{flex: '1 1 50%'}}>
           <div className='d-flex flex-column gap-2 mb-4'>
-            <Row name={"Воздухообмен (при 10Па)"} value={"40м.куб/ч"}></Row>
-            <Row name={"Шумоизоляция"} value={"40дБа"}></Row>
+            <Row name={"Воздухообмен (при 10Па)"} value={"до 40м.куб/ч"}></Row>
+            <Row name={"Шумоизоляция"} value={"28дБа"}></Row>
             <Row name={"Габариты (мм)"} value={"25x20x400"}></Row>
             <Row name={"Тип установки"} value={"Фрезеровочный"}></Row>
             <Row name={"Страна производства"} value={"Россия"}></Row>
