@@ -35,7 +35,7 @@ use Illuminate\Support\Facades\Redirect;
         <meta property="og:url" content="{{env('APP_URL')}}/objects" />
         <meta property="og:title" content="<?php echo $item["name"]; ?> | VENTUS OK 400">
         <meta property="og:description" content="<?php echo $item["name"]; ?> - компания установила в здании <?php echo $item["amount"]; ?> вентиляционных клапанов в <?php echo $item["year"]; ?> году">
-        <meta property="og:image" content="{{env('APP_URL')}}<?php echo $item["image"]; ?>">
+        <meta property="og:image" content="{{env('APP_URL')}}/<?php echo $item["image"]; ?>">
         <meta property="og:image:type" content="image/webp" /> 
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
