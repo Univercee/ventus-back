@@ -3,7 +3,6 @@ import Footer from '@layout/footer'
 import Section from '@layout/section'
 import objects from '@data/objects.json'
 import './index.scss'
-import SetTitle from '@components/lib/setTitle'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { useEffect, useState } from 'react'
@@ -45,10 +44,10 @@ function Page(){
                   <div style={{minWidth: '24px', marginTop: '-1px'}}><FontAwesomeIcon icon={faBuilding} className='align-self-baseline'/> </div>
                   <p className='d-inline'>{data.stage===0?'Объект строится':'Объект сдан'}</p>
                 </div>
-                <div className='d-flex'>
+                {data.amount && <div className='d-flex'>
                   <div style={{minWidth: '24px', marginTop: '-1px'}}><FontAwesomeIcon icon={faBox} className='align-self-baseline'/> </div>
                   <p className='d-inline'>Установлено клапанов: {data.amount}</p>
-                </div>  
+                </div>} 
               </div>
             </div>
           </div>

@@ -1,6 +1,12 @@
 .object-card {
   flex: 0 1 25%;
 
+  &:hover {
+    .object-card__title {
+      text-decoration: underline;
+    }
+  }
+
   &__image {
     width: 100%;
     margin-bottom: .5rem;
