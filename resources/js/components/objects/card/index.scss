@@ -1,5 +1,5 @@
 .object-card {
-  flex: 0 1 13rem;
+  flex: 0 1 25%;
 
   &__image {
     width: 100%;
@@ -7,6 +7,19 @@
     aspect-ratio: 1/1;
     object-fit: cover;
     border-radius: .25rem;
+  }
+
+  &__body {
+    flex: 1 1 50%;
+
+    &__text {
+      display: flex;
+      flex-direction: column;
+      gap: .5rem;
+      p {
+        color: $color-dark;
+      }
+    }
   }
 
   &__year {
@@ -23,12 +36,6 @@
 
 @include media-breakpoint-down(md){
   .object-card {
-    flex-grow: 1;
-  }
-}
-
-@include media-breakpoint-down(md){
-  .object-card {
-    width: 100%;
+    flex: 0 1 100%;
   }
 }

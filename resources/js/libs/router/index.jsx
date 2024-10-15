@@ -14,6 +14,7 @@ import NotFound from "@pages/notFound";
 import News from '@pages/news'
 import Videos from "@pages/videos"
 import Objects from "@pages/objects"
+import Object from "@pages/object"
 
 const router = createBrowserRouter([
   {
@@ -80,6 +81,12 @@ const router = createBrowserRouter([
     path: "/objects",
     element: <ScrollToTop>
       <Objects></Objects>
+    </ScrollToTop>,
+  },
+  {
+    path: "/objects/:id",
+    element: <ScrollToTop>
+      <Object></Object>
     </ScrollToTop>,
   },
   {

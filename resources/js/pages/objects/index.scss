@@ -1,10 +1,15 @@
 .objects {
   &__wrapper {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(max(17rem, 20%), 1fr));
     gap: 1.5rem;
   }
 }
 
 @include media-breakpoint-down(md) {
+  .objects {
+    &__wrapper {
+      grid-template-columns: repeat(auto-fill, minmax(100%, 1fr)) !important;
+    }
+  }
 }

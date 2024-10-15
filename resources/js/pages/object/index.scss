@@ -1,0 +1,9 @@
+.object {
+  &__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+
+@include media-breakpoint-down(md) {
+}

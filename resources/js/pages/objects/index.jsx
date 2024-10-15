@@ -15,11 +15,9 @@ function Page(){
       <main>
       <h2>Наши объекты</h2>
         <Section id="objects" sectionClassName="objects">
-          <div className='d-flex flex-wrap gap-4'>
-            {objects.map(el => (
-              <ObjectCard key={el.id} data={el}></ObjectCard>
-            ))}
-          </div>
+          {objects.map(el => (
+            <ObjectCard key={el.id} data={el}></ObjectCard>
+          ))}
         </Section>
       </main>
       <Footer></Footer>
