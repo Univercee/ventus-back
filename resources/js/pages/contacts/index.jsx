@@ -17,7 +17,7 @@ function Contacts(){
   const ya_map = useRef()
   const [map_added, setMapAdded] = useState(false)
   const script = document.createElement("script")
-  script.src = "https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Aa238e66b42d7ec768320037ff68381141ae26de3160cd6465af3b3891c09a505&amp;width=589&amp;height=400&amp;lang=ru_RU&amp;scroll=true"
+  script.src = "https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A3c0513e2e7b6e9537f04d949db29fd76257ad5dc3fccd14ab0bc55c07f350f4f&amp;width=500&amp;height=400&amp;lang=ru_RU&amp;scroll=true"
   script.async = true
 
   const [isValid, setIsValid] = useState(false)
@@ -80,7 +80,7 @@ function Contacts(){
             <div className='d-flex flex-column align-self-start gap-4 w-50 p-4'>
               <div className='d-flex flex-column'>
                 <h4>Адрес</h4>
-                <p>Москва, Пресненская Набережная, 12, башня "Федерация", этаж 13, офис 29</p>
+                <p>Москва, Большая Серпуховская улица, 25с1</p>
               </div>
               <div className='d-flex flex-column'>
                 <h4>Контакты</h4>
