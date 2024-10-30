@@ -1,11 +1,7 @@
 @import '~styles/variables.scss';
-@import '~bootstrap/scss/bootstrap';
-@import '~styles/fonts.scss';
-@import '~styles/reset.scss';
-@import '~styles/global.scss';
-
-@import '~styles/libs/amocrm.scss';
-@import '~styles/libs/swiper.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
 
 .blog {
   &__wrapper {

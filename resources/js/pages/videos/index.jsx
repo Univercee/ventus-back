@@ -3,9 +3,8 @@ import Header from '@layout/header'
 import Footer from '@layout/footer'
 import stories from '@data/mediaStories.json'
 import videos from '@data/mediaVideos.json'
-import './index.scss'
 import ReactDOM from 'react-dom/client';
-
+import './index.scss'
 
 function Page() {
   return (

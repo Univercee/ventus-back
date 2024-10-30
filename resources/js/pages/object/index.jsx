@@ -2,19 +2,18 @@ import Header from '@layout/header'
 import Footer from '@layout/footer'
 import Section from '@layout/section'
 import objects from '@data/objects.json'
-import './index.scss'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { useEffect, useState } from 'react'
 import { faBox, faBuilding, faLocationDot } from '@fortawesome/free-solid-svg-icons'
 import ReactDOM from 'react-dom/client';
+import './index.scss'
 
 const splitPath = window.location.pathname.split('/')
-
+const id = splitPath[splitPath.length-1]
 
 function Page(){
   const [data, setData] = useState({}) 
   useEffect(()=>{
-    const id = splitPath[splitPath.length-1]
     const _data = objects.filter(el=>{ return el.id == id })
     if(_data.length>0){
       setData(_data[0])

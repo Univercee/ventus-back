@@ -5,8 +5,8 @@ import Record from '@components/lib/row'
 import Copy from '@components/lib/copy'
 import distributors from '@data/distributors.json'
 import { useEffect, useState } from 'react'
-import './index.scss'
 import ReactDOM from 'react-dom/client';
+import './index.scss'
 
 const splitPath = window.location.pathname.split('/')
 const id = splitPath[splitPath.length-1]

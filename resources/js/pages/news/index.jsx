@@ -6,10 +6,10 @@ import News from '@components/blog/news'
 import { useEffect } from 'react'
 import { BrowserRouter } from 'react-router-dom'
 import store from '@libs/store'
-import './index.scss'
 import { Provider, useDispatch, useSelector } from 'react-redux'
 import { fetchNewsById } from '@libs/store/features/news'
 import ReactDOM from 'react-dom/client';
+import './index.scss'
 
 const splitPath = window.location.pathname.split('/')
 const id = splitPath[splitPath.length-1]

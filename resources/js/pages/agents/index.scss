@@ -1,17 +1,14 @@
 @import '~styles/variables.scss';
-@import '~bootstrap/scss/bootstrap';
-@import '~styles/fonts.scss';
-@import '~styles/reset.scss';
-@import '~styles/global.scss';
-
-@import '~styles/libs/amocrm.scss';
-@import '~styles/libs/swiper.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
 
 .agents {
   padding-top: 4rem !important;
 
   &__wrapper {
-    @extend .section-content, .d-flex, .gap-5, .mt-4;
+    display: flex;
+    @extend .section-content, .gap-5, .mt-4 !optional;
   }
 
   &__image {
@@ -31,12 +28,12 @@
   &__body {
     position: relative;
     flex-basis: 100%;
-    @extend .shadow, .p-5;
+    @extend .shadow, .p-5 !optional;
     background-color: white;
     border-radius: .75rem;
 
     &__name {
-      @extend .shadow;
+      @extend .shadow !optional;
       padding: 1rem;
       padding-bottom: 4rem;
       position: absolute;

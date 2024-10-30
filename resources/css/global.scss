@@ -4,22 +4,22 @@
   min-height: 100dvh;
 }
 
-h2, h3 {
+h2{
   font-weight: 300 !important;
   text-transform: uppercase !important;
   letter-spacing: .6rem !important;
   font-family: 'Uncage';
 }
 
+h3 {
+  color: $color-blue-dark !important;
+  font-family: 'Uncage' !important;
+}
+
 h1 {
-  font-size: min(4vw, 1.8rem);
+  font-size: min(3vw, 10rem);
   text-transform: uppercase !important;
   letter-spacing: .3rem !important;
-  color: whitesmoke;
-
-  span {
-    font-size: min(6vw, 2.3rem);
-  }
 }
 
 h2 {
@@ -56,7 +56,7 @@ section {
 
   &:first-child {
     padding-top: 25px;
-    margin-top: 5rem;
+    margin-top: 6rem;
   }
 }
 
@@ -71,6 +71,10 @@ section {
   .link {
     text-decoration: underline !important;
   }
+}
+
+.color-blue-dark {
+  color: $color-blue-dark !important;
 }
 
 .mask {
@@ -186,14 +190,14 @@ section {
 }
 
 .ticket {
-  @extend .shadow;
+  @extend .shadow !optional;
   padding: 1.5rem !important;
   background-color: white;
   border-radius: .75rem;
 }
 
 .my-card {
-  @extend .showup;
+  @extend .showup !optional;
   border-radius: .75rem;
   color: black;
   z-index: 3;
@@ -217,8 +221,13 @@ section {
   }
 }
 
+
 .showup {
   opacity: 0;
+}
+
+.appear {
+  animation: appear 1s ease 0s forwards;
 }
 
 .height-showup {
@@ -250,14 +259,15 @@ section {
 }
 
 .corner-borders {
-  --color: black;
-  --s: 30px; /* the size on the corner */
-  --t: 3px;  /* the thickness of the border */
-  --g: 0px; /* the gap between the border and image */
+  --color: #293241;
+  --s: 20px; /* the size on the corner */
+  --t: 5px;  /* the thickness of the border */
+  --g: 1.5rem; /* the gap between the border and image */
   
   padding: calc(var(--g) + var(--t));
   outline: var(--t) solid var(--color); /* the color here */
   outline-offset: calc(-1*var(--t));
+  border-radius: .75rem;
   mask:
     conic-gradient(at var(--s) var(--s),#0000 75%,#000 0) 0 0/calc(100% - var(--s)) calc(100% - var(--s)),
     linear-gradient(#000 0 0) content-box;
@@ -330,6 +340,10 @@ section {
 body {
   font-family: 'Inter', sans-serif !important;
   overflow-x: hidden;
+
+  &:has(.fullscreen) {
+    overflow: hidden !important;
+  }
 }
 
 header {
@@ -373,7 +387,7 @@ header {
   }
   &__content {
     display: flex;
-    @extend .gap-4;
+    @extend .gap-4 !optional;
     align-items: center;
     position: relative;
   }
@@ -600,7 +614,11 @@ footer {
     }
   }
 
-  h1, h2, h3 {
+  .corner-borders {
+    --t: 3px;
+  }
+
+  h1, h2{
     letter-spacing: .4rem !important;
   }
 }
@@ -632,7 +650,7 @@ footer {
     word-wrap: break-word;
   }
 
-  h1, h2, h3 {
+  h1, h2{
     letter-spacing: .4rem !important;
     word-wrap: break-word;
   }
@@ -661,5 +679,14 @@ footer {
   100% {
     opacity: 1;
     max-height: 100%;
+  }
+}
+
+@keyframes appear {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
   }
 }

@@ -1,5 +1,6 @@
 
 <link rel="icon" href="{{env('APP_URL')}}/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="{{ mix('/build/css/index.css') }}">
 @if (env('APP_ENV')=='production')
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-35B0QZ2260"></script>
   <script type="text/javascript" >

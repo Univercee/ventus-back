@@ -1,14 +1,12 @@
 import Header from '@layout/header'
 import Footer from '@layout/footer'
 import Section from '@layout/section'
-import './index.scss'
 import ReactDOM from 'react-dom/client';
-import SetTitle from '@components/lib/setTitle'
+import './index.scss'
 
 function About(){
   return (
     <>
-      <SetTitle title={"О компании | VENTUS OK 400"}></SetTitle>
       <Header></Header>
       <main>
         <Section id="about" sectionClassName="about">

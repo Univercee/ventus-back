@@ -12,7 +12,6 @@ import { useSelector, useDispatch, Provider } from 'react-redux'
 import { useEffect, useState } from 'react'
 import { BrowserRouter, useSearchParams } from 'react-router-dom'
 import store from '@libs/store'
-import './index.scss'
 
 function Page(){
   const news = useSelector(state => state.news.data)

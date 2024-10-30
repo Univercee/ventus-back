@@ -26,6 +26,7 @@ mix.setPublicPath('public/')
   .sass('resources/js/pages/policy/index.scss', 'build/js/policy')
   .js('resources/js/pages/videos/index.jsx', 'build/js/videos').react()
   .sass('resources/js/pages/videos/index.scss', 'build/js/videos')
+  .sass('resources/css/index.scss', 'build/css/')
   .alias({
     '~bootstrap': path.resolve(__dirname, 'node_modules/bootstrap'),
     '~fonts': path.resolve(__dirname, 'resources/fonts'),

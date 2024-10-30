@@ -60,7 +60,7 @@ function Component({id, title, text, created_at, images, categories}){
         </div>
         {/* <div className='news-preview__separator'></div> */}
         <div className='news-preview__text'>{htmlParser.parse(text)}</div>
-        <a className='news-preview__link' href={`/blog/${id}`}>Читать далее →</a>
+        <a className='link link_light mt-2' href={`/blog/${id}`}>Читать далее →</a>
       </div>
     </div>
   )

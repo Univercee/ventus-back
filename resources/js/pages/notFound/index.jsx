@@ -1,7 +1,7 @@
 import Header from '@layout/header'
 import Footer from '@layout/footer'
-import './index.scss'
 import ReactDOM from 'react-dom/client';
+import './index.scss'
 
 function Page(){
   return (

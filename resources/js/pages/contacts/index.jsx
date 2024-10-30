@@ -6,12 +6,11 @@ import Check from '@components/lib/check';
 import distributors from '@data/distributors.json'
 import agents from '@data/agents.json'
 import { useEffect, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
 import axios from 'axios'
 import PhoneInput from 'react-phone-input-2'
 import 'react-phone-input-2/lib/style.css'
-import './index.scss'
 import ReactDOM from 'react-dom/client';
+import './index.scss'
 
 function Page(){
   const ya_map = useRef()
