@@ -1,4 +1,4 @@
-import { createAsyncThunk, createSelector, createSlice, current } from '@reduxjs/toolkit'
+import { createAsyncThunk, createSlice } from '@reduxjs/toolkit'
 import axios from 'axios'
 
 const fetchNews = createAsyncThunk('data/fetchNews', async () => {

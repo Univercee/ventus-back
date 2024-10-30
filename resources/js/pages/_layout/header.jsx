@@ -2,7 +2,6 @@ import { useEffect, useState } from "react"
 import BarsToggler from "@components/lib/bars-toggler"
 import links from '@data/links.json'
 import markets from '@data/markets.json'
-import { a } from "react-router-dom";
 
 function Header({className=''}){
   const [isOpen, setIsOpen] = useState(false)

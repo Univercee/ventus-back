@@ -4,10 +4,12 @@
 		"version":"2.0"
 	},
 	"extensionsUsed":[
-		"KHR_texture_transform"
+		"KHR_texture_transform",
+		"EXT_texture_webp"
 	],
 	"extensionsRequired":[
-		"KHR_texture_transform"
+		"KHR_texture_transform",
+		"EXT_texture_webp"
 	],
 	"scene":0,
 	"scenes":[
@@ -708,24 +710,27 @@
 	],
 	"textures":[
 		{
-			"sampler":0,
-			"source":0
+			"extensions":{
+				"EXT_texture_webp":{
+					"source":0
+				}
+			},
+			"sampler":0
 		},
 		{
-			"sampler":0,
-			"source":1
+			"extensions":{
+				"EXT_texture_webp":{
+					"source":0
+				}
+			},
+			"sampler":0
 		}
 	],
 	"images":[
 		{
-			"mimeType":"image/png",
+			"mimeType":"image/webp",
 			"name":"black_Rose",
-			"uri":"black_Rose.png"
-		},
-		{
-			"mimeType":"image/png",
-			"name":"black_Rose.png",
-			"uri":"black_Rose_png.png"
+			"uri":"black_Rose.webp"
 		}
 	],
 	"accessors":[
