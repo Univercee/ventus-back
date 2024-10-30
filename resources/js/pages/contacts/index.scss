@@ -7,7 +7,6 @@
   margin-bottom: 3rem;
 
   &__ticket {
-    @extend .shadow !optional;
     width: 100%;
     background-color: white;
     border-radius: .75rem;

@@ -13,21 +13,21 @@ function Advantages() {
     <Section id="advantages" sectionClassName="advantages">
       <div className='d-flex justify-content-center gap-4 flex-wrap mb-4 w-100'>
         <Card
-          img='/images/medal_1996137.png'
+          img='/images/medal_1996137.webp'
           title='Соответствует ГОСТу'
           text={<p>Наш клапан изготовлен согласно требованиям <a href="https://docs.cntd.ru/document/1200179605" className='link text-decoration-underline'>ГОСТ 23166-2021</a> и <a href="https://docs.cntd.ru/document/573697256" className='link text-decoration-underline'>СП 60.13330.2020</a></p>}
           animationDelay={.2}
           className='advantages__item my-card-100'
         ></Card>
         <Card
-          img='/images/best-price_5619121.png'
+          img='/images/best-price_5619121.webp'
           title='Лучшая цена на рынке'
           text='Мы предлагаем лучшую цену на рынке приточных клапанов'
           animationDelay={.4}
           className='advantages__item my-card-100'
         ></Card>
         <Card
-          img='/images/coat-arms_1846152.png'
+          img='/images/coat-arms_1846152.webp'
           title='Произведено в России'
           text='Клапан VENTUS OK 400 производится в России'
           animationDelay={.6}

@@ -74,7 +74,7 @@ function Page(){
       <Header></Header>
       <main>
         <Section id="contacts" sectionClassName="contacts">
-          <div className='contacts__ticket section-content'>
+          <div className='contacts__ticket shadow section-content'>
             <div className='d-flex flex-column align-self-start gap-4 w-50 p-4'>
               <div className='d-flex flex-column'>
                 <h4>Адрес</h4>

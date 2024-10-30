@@ -30,7 +30,7 @@ function Partners() {
       <h2 className='mb-4 text-center'>Наши партнеры</h2>
       <div className='section-content flex-column align-items-center gap-5'>
         <div className='section-content'>
-          <img className='w-50 align-self-center mb-3' src="/images/partnership.jpg" alt="" />
+          <img className='w-50 align-self-center mb-3' src="/images/partnership.webp" alt="" />
           <div className='d-flex flex-column align-items-center'>
             <p>
               Мы уверены, что благодаря нашим партнерам, мы сможем продолжать предоставлять высококачественные услуги и решения, которые соответствуют самым высоким стандартам качества. Мы высоко ценим их поддержку и надеемся на дальнейшее совместное развитие!
