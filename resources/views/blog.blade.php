@@ -16,6 +16,7 @@
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/blog" />
         @include('shared.scripts')
+        <link rel="stylesheet" href="{{ mix('/build/js/blog/index.css') }}">
     </head>
     <body>
         <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
@@ -24,5 +25,6 @@
             <span itemprop="description">Здесь вы можете найти полезную информацию о вентиляции помещений, вентиляционном клапане Ventus OK 400 и новости компании Ventus Fresh</span>
         </div>
         @include('shared.body')
+        <script src="{{ mix('/build/js/blog/index.js') }}"></script>
     </body>
 </html>

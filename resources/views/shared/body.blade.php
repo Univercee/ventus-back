@@ -16,5 +16,3 @@
         });
     </script>
 @endif
-@viteReactRefresh
-@vite(['resources/js/index.jsx'])

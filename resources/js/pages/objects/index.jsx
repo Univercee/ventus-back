@@ -4,13 +4,12 @@ import Section from '@layout/section'
 import objects from '@data/objects.json'
 import ObjectCard from '@components/objects/card'
 import './index.scss'
-import SetTitle from '@components/lib/setTitle'
+import ReactDOM from 'react-dom/client';
 
 function Page(){
 
   return (
     <>
-      <SetTitle title={"Завершенные объекты | VENTUS OK 400"}></SetTitle>
       <Header></Header>
       <main>
       <h2>Наши объекты</h2>
@@ -24,5 +23,10 @@ function Page(){
     </>
   )
 }
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+    <Page></Page>
+);
 
 export default Page

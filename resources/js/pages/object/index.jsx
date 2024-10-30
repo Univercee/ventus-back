@@ -3,22 +3,21 @@ import Footer from '@layout/footer'
 import Section from '@layout/section'
 import objects from '@data/objects.json'
 import './index.scss'
-import { Link, useNavigate, useParams } from 'react-router-dom'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { useEffect, useState } from 'react'
 import { faBox, faBuilding, faLocationDot } from '@fortawesome/free-solid-svg-icons'
+import ReactDOM from 'react-dom/client';
+
+const splitPath = window.location.pathname.split('/')
+
 
 function Page(){
-  const { id } = useParams() 
-  const navigate = useNavigate();
   const [data, setData] = useState({}) 
   useEffect(()=>{
+    const id = splitPath[splitPath.length-1]
     const _data = objects.filter(el=>{ return el.id == id })
     if(_data.length>0){
       setData(_data[0])
-      document.title = `${_data[0].name} | VENTUS OK 400`
-    } else { 
-      navigate('/not-found')
     }
   }, [])
 
@@ -27,10 +26,10 @@ function Page(){
       <Header></Header>
       <main>
         <Section id="object" sectionClassName="object">
-          <Link to={'/objects'} className='news__link'>← К списку объектов</Link>
+          <a href={'/objects'} className='link link_light mb-3'>← К списку объектов</a>
           <div className='d-flex flex-wrap gap-3'>
             <div className="object-card">
-              <img className="object-card__image" src={`${import.meta.env.VITE_APP_URL}/${data.image}`} alt={data.address} />
+              <img className="object-card__image" src={`${window.location.origin}/${data.image}`} alt={data.address} />
             </div>
             <div className='d-flex flex-column object-card__body'>
               <h5 className="object-card__title">{data.name}</h5>
@@ -57,5 +56,10 @@ function Page(){
     </>
   )
 }
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <Page></Page>
+);
 
 export default Page

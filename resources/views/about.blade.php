@@ -15,6 +15,7 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/about" />
+        <link rel="stylesheet" href="{{ mix('/build/js/about/index.css') }}">
         @include('shared.scripts')
     </head>
     <body>
@@ -24,5 +25,6 @@
             <span itemprop="description">Компания Ventus Fresh основана в 2023 году. Контактный телефон +7 (495) 363-77-76. Электронная почта info@ventus-fresh.ru</span>
         </div>
         @include('shared.body')
+        <script src="{{ mix('/build/js/about/index.js') }}"></script>
     </body>
 </html>

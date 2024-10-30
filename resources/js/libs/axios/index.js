@@ -1,4 +1,4 @@
 import axios from "axios";
 
-axios.defaults.baseURL = import.meta.env.VITE_APP_URL;
+axios.defaults.baseURL = process.env.APP_URL;
 export default axios

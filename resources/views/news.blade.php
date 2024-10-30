@@ -1,6 +1,12 @@
 <?php
 use App\Models\News;
+use Illuminate\Support\Facades\URL;
+
     $item = News::with('categories')->where('id', $id)->first();
+    if(!$item){
+        header("Location: " . URL::to('/not-found'), true);
+        exit();
+    }
 ?>
 
 <!DOCTYPE html>
@@ -20,6 +26,7 @@ use App\Models\News;
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/blog/<?php echo $id; ?>" />
         @include('shared.scripts')
+        <link rel="stylesheet" href="{{ mix('/build/js/news/index.css') }}">
     </head>
     <body>
         <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
@@ -28,5 +35,6 @@ use App\Models\News;
             <span itemprop="description">Новость Ventus Fresh от <?php echo date("d/m/Y", strtotime($item["created_at"])); ?> - <?php echo str_replace("\"", "'", $item["title"]); ?></span>
         </div>
         @include('shared.body')
+        <script src="{{ mix('/build/js/news/index.js') }}"></script>
     </body>
 </html>

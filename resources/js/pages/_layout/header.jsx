@@ -2,13 +2,11 @@ import { useEffect, useState } from "react"
 import BarsToggler from "@components/lib/bars-toggler"
 import links from '@data/links.json'
 import markets from '@data/markets.json'
-import { useLocation } from 'react-router-dom'
-import { Link } from "react-router-dom";
+import { a } from "react-router-dom";
 
-function Header(){
+function Header({className=''}){
   const [isOpen, setIsOpen] = useState(false)
   const [scrollPosition, setScrollPosition] = useState(0)
-  const location = useLocation()
 
   useEffect(()=>{
     document.body.style.overflow = isOpen&&window.innerWidth<=576?'hidden':'auto'
@@ -19,6 +17,7 @@ function Header(){
     window.addEventListener('scroll', (e)=>{
       setScrollPosition(window.scrollY)
     })
+    
   }, [])
 
   function onLinkClick(){
@@ -35,22 +34,22 @@ function Header(){
 
   return (
     <>
-      <header className="header">
+      <header className={`header ${className}`}>
         <div  className={`header__wrapper bg-white ${scrollPosition>0?'shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
           <div className="px-4">
             <div className='header__content'>
               <div className="d-flex flex-column">
-                <Link to={"/"}><img style={{height: '2.5rem'}} src="/images/logo-dark.webp" alt="Логотип VentusFresh" /></Link>
+                <a href={"/"}><img style={{height: '2.5rem'}} src="/images/logo-dark.webp" alt="Логотип VentusFresh" /></a>
                 <div className="header__logo-text">Приточная вентиляция</div>
               </div>
               <div className="d-flex w-100 justify-content-between align-items-center desktop-only">
                 <div className={`d-flex link-group`}>
-                  <Link className={`link-group__item ${location.pathname=='/'?'active':''}`} to={'/'}>Главная</Link>
-                  <Link className={`link-group__item ${location.pathname=='/about'?'active':''}`} to={'/about'}>О компании</Link>
-                  <Link className={`link-group__item ${location.pathname=='/blog'?'active':''}`} to={'/blog'}>Блог</Link>
-                  <Link className={`link-group__item ${location.pathname=='/videos'?'active':''}`} to={'/videos'}>Видео</Link>
-                  <Link className={`link-group__item ${location.pathname=='/objects'?'active':''}`} to={'/objects'}>Завершенные объекты</Link>
-                  <Link className={`link-group__item ${location.pathname=='/contacts'?'active':''}`} to={'/contacts'}>Контакты</Link>
+                  <a className={`link-group__item ${window.location.pathname=='/'?'active':''}`} href={'/'}>Главная</a>
+                  <a className={`link-group__item ${window.location.pathname=='/about'?'active':''}`} href={'/about'}>О компании</a>
+                  <a className={`link-group__item ${window.location.pathname=='/blog'?'active':''}`} href={'/blog'}>Блог</a>
+                  <a className={`link-group__item ${window.location.pathname=='/videos'?'active':''}`} href={'/videos'}>Видео</a>
+                  <a className={`link-group__item ${window.location.pathname=='/objects'?'active':''}`} href={'/objects'}>Завершенные объекты</a>
+                  <a className={`link-group__item ${window.location.pathname=='/contacts'?'active':''}`} href={'/contacts'}>Контакты</a>
                 </div>
                 <div className="d-flex gap-5">
                   <div className='gap-3 align-items-center d-none d-xxl-flex'>
@@ -80,12 +79,12 @@ function Header(){
           <nav className={isOpen?'open':''}>
             <div>
               <div className={`d-flex gap-4 flex-column`}>
-                <Link className="header__link" onClick={onLinkClick} to={'/'}>Главная</Link>
-                <Link className="header__link" onClick={onLinkClick} to={'/about'}>О компании</Link>
-                <Link className="header__link" onClick={onLinkClick} to={'/blog'}>Блог</Link>
-                <Link className="header__link" onClick={onLinkClick} to={'/videos'}>Видео</Link>
-                <Link className="header__link" onClick={onLinkClick} to={'/objects'}>Завершенные объекты</Link>
-                <Link className="header__link" onClick={onLinkClick} to={'/contacts'}>Контакты</Link>
+                <a className="header__link" onClick={onLinkClick} href={'/'}>Главная</a>
+                <a className="header__link" onClick={onLinkClick} href={'/about'}>О компании</a>
+                <a className="header__link" onClick={onLinkClick} href={'/blog'}>Блог</a>
+                <a className="header__link" onClick={onLinkClick} href={'/videos'}>Видео</a>
+                <a className="header__link" onClick={onLinkClick} href={'/objects'}>Завершенные объекты</a>
+                <a className="header__link" onClick={onLinkClick} href={'/contacts'}>Контакты</a>
               </div>
             </div>
             <div className="d-flex flex-column align-items-center justify-content-between gap-3">

@@ -4,14 +4,12 @@ import Footer from '@layout/footer'
 import stories from '@data/mediaStories.json'
 import videos from '@data/mediaVideos.json'
 import './index.scss'
-import SetTitle from '@components/lib/setTitle'
+import ReactDOM from 'react-dom/client';
 
 
 function Page() {
-
   return (
   <>
-    <SetTitle title={"Видео | VENTUS OK 400"}></SetTitle>
     <Header></Header>
     <main>
       <Section id="videos" sectionClassName="videos">
@@ -49,5 +47,10 @@ function Page() {
   </>
   );
 }
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <Page></Page>
+);
 
 export default Page

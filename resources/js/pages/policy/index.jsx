@@ -1,12 +1,11 @@
 import Footer from '@layout/footer'
 import Section from '@layout/section'
 import './index.scss'
-import SetTitle from '@components/lib/setTitle'
+import ReactDOM from 'react-dom/client';
 
-function Home(){
+function Page(){
   return (
     <>
-      <SetTitle title={"Политика обработки данных | VENTUS OK 400"}></SetTitle>
       <main>
         <Section id="">
         <a className="link" href="/">На главную</a>
@@ -214,4 +213,9 @@ function Home(){
   )
 }
 
-export default Home
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <Page></Page>
+);
+
+export default Page

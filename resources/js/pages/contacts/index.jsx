@@ -11,9 +11,9 @@ import axios from 'axios'
 import PhoneInput from 'react-phone-input-2'
 import 'react-phone-input-2/lib/style.css'
 import './index.scss'
-import SetTitle from '@components/lib/setTitle';
+import ReactDOM from 'react-dom/client';
 
-function Contacts(){
+function Page(){
   const ya_map = useRef()
   const [map_added, setMapAdded] = useState(false)
   const script = document.createElement("script")
@@ -72,7 +72,6 @@ function Contacts(){
   }
   return (
     <>
-      <SetTitle title={"Контакты | Ventus OK 400"}></SetTitle>
       <Header></Header>
       <main>
         <Section id="contacts" sectionClassName="contacts">
@@ -102,7 +101,7 @@ function Contacts(){
                     </div>
                     <div className='d-flex justify-content-between'>
                       <a className='link' href={`tel:${el.phone}`} style={{textTransform: 'uppercase'}}>{el.phone_formatted}</a>
-                      <Link to={`/contacts/distributors/${el.id}`} className='link' style={{marginRight: '5%'}}>Подробнее →</Link>
+                      <a href={`/contacts/distributors/${el.id}`} className='link' style={{marginRight: '5%'}}>Подробнее →</a>
                     </div>
                   </div>
                 ))}
@@ -120,7 +119,7 @@ function Contacts(){
                     </div>
                     <div className='d-flex justify-content-between'>
                       <a className='link' href={`tel:${el.phone}`} style={{textTransform: 'uppercase'}}>{el.phone_formatted}</a>
-                      <Link to={`/contacts/agents/${el.id}`} className='link' style={{marginRight: '5%'}}>Подробнее →</Link>
+                      <a href={`/contacts/agents/${el.id}`} className='link' style={{marginRight: '5%'}}>Подробнее →</a>
                     </div>
                   </div>
                 ))}
@@ -197,4 +196,9 @@ function Contacts(){
   )
 }
 
-export default Contacts
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <Page></Page>
+);
+
+export default Page

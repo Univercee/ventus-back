@@ -1,3 +1,12 @@
+@import '~styles/variables.scss';
+@import '~bootstrap/scss/bootstrap';
+@import '~styles/fonts.scss';
+@import '~styles/reset.scss';
+@import '~styles/global.scss';
+
+@import '~styles/libs/amocrm.scss';
+@import '~styles/libs/swiper.scss';
+
 .shine {
   background: #eee;
   background: linear-gradient(110deg, #ececec 8%, #f5f5f5 18%, #ececec 33%);

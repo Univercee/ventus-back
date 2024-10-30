@@ -15,6 +15,7 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/videos" />
+        <link rel="stylesheet" href="{{ mix('/build/js/videos/index.css') }}">
         @include('shared.scripts')
     </head>
     <body>
@@ -24,5 +25,6 @@
             <span itemprop="description">Здесь вы сможете найти видео о клапане Ventus OK 400 и о компании Ventus Fresh</span>
         </div>
         @include('shared.body')
+        <script src="{{ mix('/build/js/videos/index.js') }}"></script>
     </body>
 </html>

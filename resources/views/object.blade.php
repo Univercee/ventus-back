@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Redirect;
+use Illuminate\Support\Facades\URL;
 
     $json = file_get_contents(resource_path('data')."/objects.json"); 
     if ($json === false) {
@@ -14,7 +15,8 @@ use Illuminate\Support\Facades\Redirect;
 
     $found_key = array_search($id, array_column($data, 'id'));
     if($found_key === false) {
-        Redirect::to('/not-found');
+        header("Location: " . URL::to('/not-found'), true);
+        exit();
     }
     else {
         $item = $data[$found_key];
@@ -41,6 +43,7 @@ use Illuminate\Support\Facades\Redirect;
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/objects/<?php echo $id; ?>" />
         @include('shared.scripts')
+        <link rel="stylesheet" href="{{ mix('/build/js/object/index.css') }}">
     </head>
     <body>
         <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
@@ -49,5 +52,6 @@ use Illuminate\Support\Facades\Redirect;
             <span itemprop="description"><?php echo $item["name"]; ?> - компания Ventus Fresh установила в здании вентиляционные клапаны в <?php echo $item["year"]; ?> году</span>
         </div>
         @include('shared.body')
+        <script src="{{ mix('/build/js/object/index.js') }}"></script>
     </body>
 </html>

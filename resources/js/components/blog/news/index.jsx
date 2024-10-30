@@ -5,7 +5,6 @@ import { Navigation, Pagination } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
-import { Link } from 'react-router-dom';
 import { Parser } from 'html-to-react';
 
 function Component({id, title, text, created_at, images, categories}){
@@ -26,7 +25,7 @@ function Component({id, title, text, created_at, images, categories}){
 
   return(
     <div className='news'>
-      <Link className='news__link' to={`/blog`}>← К списку новостей</Link>
+      <a className='link link_light w-100 mb-3' href={`/blog`}>← К списку новостей</a>
       <div className='news__image-wrapper'>
         <div className='news__date'>
           <p className='news__date__day'>{formatDate().day}</p>
@@ -42,19 +41,19 @@ function Component({id, title, text, created_at, images, categories}){
           }}
         >
           {images.map((el, i) => (
-            <SwiperSlide key={i} className='w-100 h-100'><img src={import.meta.env.VITE_APP_URL+'/storage/'+el} alt={`Изображиние ${i}`} /></SwiperSlide>  
+            <SwiperSlide key={i} className='w-100 h-100'><img src={'/storage/'+el} alt={`Изображиние ${i}`} /></SwiperSlide>  
           ))}
         </Swiper>
       </div>
       <div className='news__body'>
         <div className='news__body__header'>
-          <h5 className='news__title'>{title}</h5>
+          <h3 className='news__title'>{title}</h3>
           <div className='news__categories'>
             {categories.map((el, i)=>(
              <Fragment key={i}>
-                <Link key={i} className='news__categories__link' to={{pathname: '/blog', search: `?category=${el.name}`}}>
+                <a key={i} className='news__categories__link' href={`/blog?category=${el.name}`}>
                   {el.name}
-                </Link>
+                </a>
                 <span style={{margin: '0 .4rem'}}>{i<categories.length-1 && '/'}</span>
              </Fragment>
             ))}

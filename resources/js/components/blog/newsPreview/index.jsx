@@ -40,19 +40,19 @@ function Component({id, title, text, created_at, images, categories}){
           }}
         >
           {images.map((el, i) => (
-            <SwiperSlide key={i} className='w-100 h-100'><img src={import.meta.env.VITE_APP_URL+'/storage/'+el} alt={`Изображиние ${i}`} /></SwiperSlide>  
+            <SwiperSlide key={i} className='w-100 h-100'><img src={'/storage/'+el} alt={`Изображиние ${i}`} /></SwiperSlide>  
           ))}
         </Swiper>
       </div>
       <div className='news-preview__body'>
         <div className='news-preview__body__header'>
-          <h5 className='news-preview__title'>{title}</h5>
+          <h3 className='news-preview__title'>{title}</h3>
           <div className='news-preview__categories'>
             {categories.map((el, i)=>(
               <span key={i}>
-                <Link className='news-preview__categories__link' to={{pathname: '/blog', search: `?category=${el.name}`}}>
+                <a className='news-preview__categories__link' href={`/blog?category=${el.name}`}>
                   {el.name}
-                </Link>
+                </a>
                 <span style={{margin: '0 .4rem'}}>{i<categories.length-1 && '/'}</span>
               </span>
             ))}
@@ -60,7 +60,7 @@ function Component({id, title, text, created_at, images, categories}){
         </div>
         {/* <div className='news-preview__separator'></div> */}
         <div className='news-preview__text'>{htmlParser.parse(text)}</div>
-        <Link className='news-preview__link' to={`/blog/${id}`}>Читать далее →</Link>
+        <a className='news-preview__link' href={`/blog/${id}`}>Читать далее →</a>
       </div>
     </div>
   )

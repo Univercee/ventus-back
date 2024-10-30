@@ -33,14 +33,14 @@ function Component({setter, noactive=false}){
 
   return(
     <div className='news-categories'>
-      <h5>Рубрики</h5>
+      <h3>Рубрики</h3>
       <div className='news-categories__wrapper'>
         {categoriesStatus==='idle' || categoriesStatus==='pending' && <CategoriesSkeleton></CategoriesSkeleton>}
         {categoriesStatus==='fulfilled' &&
           <>
-            <Link key={0} className={`news-category ${!noactive&&!category?'active':''}`} to={{pathname: '/blog', search: getSearchParams(null)}}>Все новости</Link>
+            <a key={0} className={`news-category ${!noactive&&!category?'active':''}`} href={'/blog'}>Все новости</a>
             {categories.map(el=>(
-              <Link key={el.id} className={`news-category ${!noactive&&category==el.name?'active':''}`} to={{pathname: '/blog', search: getSearchParams(el.name)}}>{el.name}</Link>
+              <a key={el.id} className={`news-category ${!noactive&&category==el.name?'active':''}`} href={`/blog?category=${el.name}`}>{el.name}</a>
             ))}
           </>
         }

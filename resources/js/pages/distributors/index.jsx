@@ -5,21 +5,19 @@ import Record from '@components/lib/row'
 import Copy from '@components/lib/copy'
 import distributors from '@data/distributors.json'
 import { useEffect, useState } from 'react'
-import { useParams } from 'react-router'
-import { useNavigate } from "react-router-dom"
 import './index.scss'
+import ReactDOM from 'react-dom/client';
 
-function Distributors(){
-  const { id } = useParams() 
-  const navigate = useNavigate();
+const splitPath = window.location.pathname.split('/')
+const id = splitPath[splitPath.length-1]
+
+function Page(){
   const [data, setData] = useState({}) 
   useEffect(()=>{
     const _data = distributors.filter(el=>{ return el.id == id })
     if(_data.length>0){
       setData(_data[0])
       document.title = _data[0].name
-    } else { 
-      navigate('/not-found')
     }
   }, [])
 
@@ -52,5 +50,9 @@ function Distributors(){
     </>
   )
 }
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <Page></Page>
+);
 
-export default Distributors
+export default Page

@@ -6,14 +6,15 @@ import NewsSkeleton from '@components/blog/skeletons/news'
 import Categories from '@components/blog/categories'
 import Search from '@components/blog/search'
 import Pagination from '@components/lib/pagination'
+import ReactDOM from 'react-dom/client';
 import { fetchNews } from '@libs/store/features/news'
-import { useSelector, useDispatch } from 'react-redux'
+import { useSelector, useDispatch, Provider } from 'react-redux'
 import { useEffect, useState } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { BrowserRouter, useSearchParams } from 'react-router-dom'
+import store from '@libs/store'
 import './index.scss'
-import SetTitle from '@components/lib/setTitle'
 
-function Blog(){
+function Page(){
   const news = useSelector(state => state.news.data)
   const pagesCount = useSelector(state => state.news.pagesCount)
   const newsStatus = useSelector(state => state.news.status)
@@ -32,7 +33,6 @@ function Blog(){
 
   return (
     <>
-      <SetTitle title={"Новости | VENTUS OK 400"}></SetTitle>
       <Header></Header>
       <main>
         <Section sectionClassName={'blog'}>
@@ -62,7 +62,7 @@ function Blog(){
                 { news.length <= 0 &&
                   <div className='d-flex flex-column align-items-center'>
                     <p className='text-center'>По вашему запросу ничего не найдено</p>
-                    {category && <Link to={'/blog'} className='link link_light text-center'>Смотреть все новости</Link>}
+                    {category && <a href={'/blog'} className='link link_light text-center'>Смотреть все новости</a>}
                   </div>
                 }
               </div>
@@ -74,7 +74,7 @@ function Blog(){
             }
             {newsStatus==='error'|| newsStatus==='rejected' && <div className='d-flex flex-column align-items-center'>
               <p className='text-center'>Произошла ошибка, попробуйте позже</p>
-              <Link to={'/'} className='link link_light text-center'>На главную</Link>
+              <a href={'/'} className='link link_light text-center'>На главную</a>
             </div>}
           </div>
           <nav className='blog__nav'>
@@ -88,4 +88,13 @@ function Blog(){
   )
 }
 
-export default Blog
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <Provider store={store}>
+    <BrowserRouter>
+      <Page></Page>
+    </BrowserRouter>
+  </Provider>
+);
+
+export default Page

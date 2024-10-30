@@ -15,6 +15,7 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/objects" />
+        <link rel="stylesheet" href="{{ mix('/build/js/objects/index.css') }}">
         @include('shared.scripts')
     </head>
     <body>
@@ -24,5 +25,6 @@
             <span itemprop="description">Узнайте о зданиях, в которых эффективно установлены клапаны приточной вентиляции Ventus OK 400. Исследуйте преимущества улучшенной вентиляции, оптимизации микроклимата и энергоэффективности. Подробная информация о разных типах зданий и их вентиляционных решениях.</span>
         </div>
         @include('shared.body')
+        <script src="{{ mix('/build/js/objects/index.js') }}"></script>
     </body>
 </html>

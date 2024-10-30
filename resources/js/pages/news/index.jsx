@@ -4,16 +4,20 @@ import Section from '@layout/section'
 import Categories from '@components/blog/categories'
 import News from '@components/blog/news'
 import { useEffect } from 'react'
-import { useParams } from 'react-router-dom'
+import { BrowserRouter } from 'react-router-dom'
+import store from '@libs/store'
 import './index.scss'
-import { useDispatch, useSelector } from 'react-redux'
+import { Provider, useDispatch, useSelector } from 'react-redux'
 import { fetchNewsById } from '@libs/store/features/news'
+import ReactDOM from 'react-dom/client';
+
+const splitPath = window.location.pathname.split('/')
+const id = splitPath[splitPath.length-1]
 
 function Page(){
   const dispatch = useDispatch()
   const data = useSelector(state => state.news.current)
   const status = useSelector(state => state.news.status)
-  const { id } = useParams()
 
   useEffect(()=>{
     dispatch(fetchNewsById(id))
@@ -24,10 +28,6 @@ function Page(){
       document.title = data.title
     }
   }, [status])
-
-  function formatDate(date){
-    return new Date(date).toUTCString()
-  }
 
   return (
     <>
@@ -44,7 +44,7 @@ function Page(){
               id={data.id}
             ></News>
           </div>
-          <div className='blog__nav'>
+          <div className='blog__nav mt-4'>
             <Categories setter={()=>{}} noactive></Categories>
           </div>
         </Section>}
@@ -53,5 +53,14 @@ function Page(){
     </>
   )
 }
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <Provider store={store}>
+    <BrowserRouter>
+      <Page></Page>
+    </BrowserRouter>
+  </Provider>
+);
 
 export default Page

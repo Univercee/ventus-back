@@ -16,6 +16,7 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}" />
+        <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
         @include('shared.scripts')
     </head>
     <body>
@@ -25,5 +26,6 @@
             <span itemprop="description">Оконный приточный клапан с наружной решеткой Ventus OK 400 - это эффективное решение для притока свежего воздуха в жилые и коммерческие помещения. Обеспечивает высокую пропускную способность, надежность и простоту монтажа. Клапан можно устанавливать как в пластиковые, так и в алюминиевые окна</span>
         </div>
         @include('shared.body')
+        <script src="{{ mix('/build/js/home/index.js') }}"></script>
     </body>
 </html>

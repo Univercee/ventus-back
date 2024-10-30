@@ -2,6 +2,7 @@ import Header from '@layout/header'
 import Footer from '@layout/footer'
 import Section from '@layout/section'
 import './index.scss'
+import ReactDOM from 'react-dom/client';
 import SetTitle from '@components/lib/setTitle'
 
 function About(){
@@ -21,7 +22,7 @@ function About(){
               <div className='about__content'>
                 <div className='p-5 pb-0'>
                   <div className='about__image_mobile w-100 mb-4'>
-                    <img className='w-100' src="/images/image_380.png" alt="Оконный приточный клапан Ventus OK 400" itemprop="contentUrl"/>
+                    <img className='w-100' src="/images/image_380.png" alt="Оконный приточный клапан Ventus OK 400" itemProp="contentUrl"/>
                   </div>
                   <div className='d-flex flex-column gap-3'>
                     <p>
@@ -31,7 +32,7 @@ function About(){
                       Наше производство и склады размещены в Москве. Клапан «Ventus OK 400» выпускается на оборудовании «HAITIAN MARS» и «PIOVAN» с использованием качественного сырья. Мы обеспечиваем бесперебойные поставки на дилерские склады и объекты заказчиков.
                     </p>
                     <p>
-                      На приточный вентиляционный клапан «Ventus OK 400» получен сертификат <a target='_blank' href="/files/Sertifikat.pdf" className='news__link'>РОСС RU.32623.OC10.05074</a> на основании протокола испытаний <a target='_blank' href="/files/Protokol ispytanij.pdf" className='news__link'>N°ИЛ10-32568</a>. Протоколом подтверждается эффективность воздухопроницаемости и шумопоглощении.
+                      На приточный вентиляционный клапан «Ventus OK 400» получен сертификат <a target='_blank' href="/files/Sertifikat.pdf" className='link link_light'>РОСС RU.32623.OC10.05074</a> на основании протокола испытаний <a target='_blank' href="/files/Protokol ispytanij.pdf" className='link link_light'>N°ИЛ10-32568</a>. Протоколом подтверждается эффективность воздухопроницаемости и шумопоглощении.
                     </p>
                     <p>
                       Цель нашей компании - обеспечить каждый дом свежим воздухом и сохранить здоровье наших клиентов.
@@ -77,5 +78,10 @@ function About(){
     </>
   )
 }
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <About></About>
+);
 
 export default About
