@@ -34,7 +34,7 @@ function Header({className=''}){
   return (
     <>
       <header className={`header ${className}`}>
-        <div  className={`header__wrapper bg-white ${scrollPosition>0?'shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
+        <div  className={`header__wrapper ${scrollPosition>0?'bg-white shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
           <div className="px-4">
             <div className='header__content'>
               <div className="d-flex flex-column">
@@ -75,7 +75,7 @@ function Header({className=''}){
           <div className="nav-toggler">
             <BarsToggler isOpen={isOpen} toggle={toggle}></BarsToggler>
           </div>
-          <nav className={isOpen?'open':''}>
+          <nav className={isOpen?'open shadow':''}>
             <div>
               <div className={`d-flex gap-4 flex-column`}>
                 <a className="header__link" onClick={onLinkClick} href={'/'}>Главная</a>
@@ -102,7 +102,6 @@ function Header({className=''}){
               </div>
               <ul className="header__contacts">
                 <a className="link" href="tel:+74953637776"><li>+7 (495) 363-77-76</li></a>
-                <a className="link" href="tel:+79686443717"><li>+7 (968) 644-37-17</li></a>
               </ul>
               <a href="https://ventus-fresh.ru/"><img loading="lazy" src="/images/logo-dark.webp" alt="logo" className="header__logo"/></a>
             </div>

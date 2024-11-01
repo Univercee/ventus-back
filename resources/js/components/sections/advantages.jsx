@@ -15,7 +15,7 @@ function Advantages() {
         <Card
           img='/images/medal_1996137.webp'
           title='Соответствует ГОСТу'
-          text={<p>Наш клапан изготовлен согласно требованиям <a href="https://docs.cntd.ru/document/1200179605" className='link text-decoration-underline'>ГОСТ 23166-2021</a> и <a href="https://docs.cntd.ru/document/573697256" className='link text-decoration-underline'>СП 60.13330.2020</a></p>}
+          text={<span>Наш клапан изготовлен согласно требованиям <a href="https://docs.cntd.ru/document/1200179605" className='link text-decoration-underline'>ГОСТ 23166-2021</a> и <a href="https://docs.cntd.ru/document/573697256" className='link text-decoration-underline'>СП 60.13330.2020</a></span>}
           animationDelay={.2}
           className='advantages__item my-card-100'
         ></Card>
@@ -48,9 +48,9 @@ function Advantages() {
         <div className='flex-grow-1 d-flex flex-column gap-2' style={{flex: '1 1 50%'}}>
           <div className='d-flex flex-column gap-2 mb-4'>
             <Row name={"Воздухообмен (при 10Па)"} value={"до 40м.куб/ч"}></Row>
-            <Row name={"Шумоизоляция"} value={"28дБа"}></Row>
+            <Row name={"Шумоизоляция"} value={"до 40дБа"}></Row>
             <Row name={"Габариты (мм)"} value={"25x20x400"}></Row>
-            <Row name={"Тип установки"} value={"Фрезеровочный"}></Row>
+            <Row name={"Тип установки"} value={"фрезеровочный"}></Row>
             <Row name={"Страна производства"} value={"Россия"}></Row>
           </div>
           <button className='my-button' onClick={scrollToForm}>Заказать бесплатный <span className='text-nowrap'>образец <span className='text-danger'>*</span></span></button>

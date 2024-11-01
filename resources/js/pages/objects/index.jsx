@@ -11,7 +11,6 @@ function Page(){
     <>
       <Header></Header>
       <main>
-      <h2>Наши объекты</h2>
         <Section id="objects" sectionClassName="objects">
           {objects.map(el => (
             <ObjectCard key={el.id} data={el}></ObjectCard>
