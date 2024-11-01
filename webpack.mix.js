@@ -38,7 +38,18 @@ mix.setPublicPath('public/')
     '@libs': path.resolve(__dirname, 'resources/js/libs'),
     '@': path.resolve(__dirname, 'resources/js/src')
   })
+  .options({
+    hmrOptions: {
+      host: '172.16.153.162',
+      port: 8000
+    }
+  })
   .webpackConfig({
+    devServer: {
+      proxy: {
+          '*': 'http://localhost:8000'
+      }
+    },
     stats: {
       children: true
     }
