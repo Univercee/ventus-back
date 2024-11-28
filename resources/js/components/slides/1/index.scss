@@ -1,0 +1,45 @@
+@import '~styles/variables.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
+
+.slide1 {
+  width: 40%;
+  opacity: var(--progress);
+
+  &__info {
+    width: 17px;
+    margin: 0 0 5px 0px;
+  }
+
+  &__swiper__slide {
+    border-radius: .75rem;
+    backdrop-filter: blur(10px);
+  }
+
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    &__item {
+      width: 100%;
+
+      h5 {
+        font-family: 'Uncage';
+        color: $color-blue-dark !important;
+      }
+
+      p {
+        color: black;
+        filter: invert(5%);
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .slide1 {
+    width: 100%;
+  }
+}

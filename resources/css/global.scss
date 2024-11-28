@@ -17,7 +17,7 @@ h3 {
 }
 
 h1 {
-  font-size: min(3vw, 10rem);
+  font-size: 3rem;
   text-transform: uppercase !important;
   letter-spacing: .3rem !important;
 }
@@ -230,6 +230,10 @@ section {
   animation: appear 1s ease 0s forwards;
 }
 
+.dissolve {
+  animation: appear 1.5s ease .5s forwards reverse;
+}
+
 .height-showup {
   animation: showup .1s ease-out 0s forwards;
 }
@@ -259,7 +263,7 @@ section {
 }
 
 .corner-borders {
-  --color: #293241;
+  --color: black;
   --s: 20px; /* the size on the corner */
   --t: 5px;  /* the thickness of the border */
   --g: 1.5rem; /* the gap between the border and image */
@@ -357,7 +361,6 @@ header {
     top: 0;
     right: calc(min(400px, 100vw) * -1);
     width: 25rem;
-    box-shadow: -8px 0px 14px -3px rgba(34, 60, 80, 0.2);
     font-size: 2rem;
     display: flex;
     flex-direction: column;
@@ -383,7 +386,7 @@ header {
     padding-top: 1rem;
     padding-bottom: 1rem;
     position: relative;
-    transition: background .3s, top .3s;
+    transition: background .1s, top .3s;
   }
   &__content {
     display: flex;

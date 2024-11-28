@@ -1,172 +1,140 @@
+@import '~styles/variables.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
+
 .img-vector {
   width: min(20rem, 100%);
 }
 
+.load-screen {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .preview {
   padding: 0 !important;
+  margin-top: 0 !important;
   overflow: hidden;
-  background-image: url('/images/background.avif');
   background-position: 50%;
   background-size: cover;
-  min-height: calc(100svh - 6rem);
+  height: 100dvh;
+  position: sticky;
+  top: 0;
+  left: 0;
 
   &__container {
     background-color: rgba($color: #000000, $alpha: .35);
     width: 100vw !important;
     max-width: 100vw !important;
-    padding: 0 0 25px 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
   }
 
   &__wrapper {
     display: flex;
-    justify-content: space-around;
+    justify-content: start;
     flex-direction: column;
     align-items: center;
+    position: relative;
     width: 100%;
     min-height: 100%;
   }
 
-  &__title-wrapper {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem 1rem;
-  }
-
-  &__title {
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    font-family: 'Uncage';
-
-    span {
-      font-family: 'Uncage';
-    }
-  }
-
-    
-  &__image-wrapper {
-    width: 70%;
-    padding: 1rem;
-    display: flex;
-    flex-shrink: 1;
-    flex-direction: column;
-    gap: 2rem;
-    align-items: center;
-    position: relative;
-  }
-
-  &__main-image {
-    width: 60%;
-    z-index: 2;
-  }
-
-  &__description {
-    color: whitesmoke;
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    .road {
-      position: absolute;
-      box-sizing: content-box;
-      margin-left: -1px;
-      z-index: 1;
-    }
-
-    p {
-      padding: 1.5rem 2rem !important;
-      font-size: min(2.5vw, 1rem);
-    }
-
-    &_1 {
-      background-image: linear-gradient(whitesmoke, whitesmoke),
-        linear-gradient(whitesmoke, whitesmoke),
-        linear-gradient(to left, transparent 2vw, whitesmoke 2vw),
-        linear-gradient(to bottom, whitesmoke 30%, transparent 30%);
-      background-repeat: no-repeat;
-      background-size: 2px 100%, 100% 2px, 100% 2px, 2px 100%;
-      background-position: left bottom, left top, left bottom, right top;
-      max-width: 52%;
-      .road {
-        border-left: solid whitesmoke 2px;
-        width: 2vw;
-        height: 2rem;
-        right: 0;
-        bottom: -2rem;
-      }
-    }
-    &_2 {
-      background-image: linear-gradient(to bottom, whitesmoke 30%, transparent 30%),
-        linear-gradient(whitesmoke, whitesmoke),
-        linear-gradient(to right, transparent 2rem, whitesmoke 2rem),
-        linear-gradient(whitesmoke, whitesmoke);
-      background-repeat: no-repeat;
-      background-size: 2px 100%, 100% 2px, 100% 2px, 2px 100%;
-      background-position: left bottom, left top, left bottom, right top;
-      max-width: 43%;
-      width: 43%;
-      .road {
-        border-right: solid whitesmoke 2px;
-        width: 2rem;
-        height: calc(2rem + 5vw);
-        left: 0;
-        bottom: calc(-2rem - 5vw);
-      }
-    }
-    &_3 {
-      background-image: linear-gradient(whitesmoke, whitesmoke),
-        linear-gradient(to right, transparent 2rem, whitesmoke 2rem),
-        linear-gradient(whitesmoke, whitesmoke),
-        linear-gradient(whitesmoke, whitesmoke);
-      background-repeat: no-repeat;
-      background-size: 2px 100%, 100% 2px, 100% 2px, 2px 100%;
-      background-position: left bottom, left top, left calc(100% + 1px), right top;
-      max-width: 47.5%;
-      .road {
-        border-left: solid whitesmoke 2px;
-        border-top: solid whitesmoke 2px;
-        width: 30vw;
-        height: calc((14.4vw * .5) + 2rem);
-        left: 1px;
-        top: calc((-14.4vw * .5) - 2rem);
-      }
-    }
-    &_4 {
-      background-image: linear-gradient(to top, whitesmoke 30%, transparent 30%),
-        linear-gradient(to right, transparent 2rem, whitesmoke 2rem),
-        linear-gradient(whitesmoke, whitesmoke),
-        linear-gradient(whitesmoke, whitesmoke);
-      background-repeat: no-repeat;
-      background-size: 2px 100%, 100% 2px, 100% 2px, 2px 100%;
-      background-position: left bottom, left top, left calc(100% + 1px), right top;
-      max-width: 47.5%;
-      .road {
-        border-right: solid whitesmoke 2px;
-        width: 2rem;
-        height: 5vh;
-        left: 0;
-        top: -5vh;
-      }
-    }
-  }
-
-
-  &__text {
-    font-size: 24px;
-    color: $color-dark;
-    font-weight: 200;
+  &__slider {
+    position: absolute;
+    width: 100%;
+    z-index: 13;
+    margin-top: 6rem;
+    left: 0;
+    padding: 0 3rem;
   }
 }
 
-@keyframes show {
-  0% {
-    opacity: 0;
+.model {
+  &__mask {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba($color: #000000, $alpha: 0) !important;
+    anchor-name: --viewport-mask;
+    z-index: 12 !important;
   }
-  100% {
-    opacity: 1;
+
+  &__container {
+    width: 100% !important;
+    max-width: 100% !important;
+    background-color: #555;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  &__wrapper {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+  }
+
+  &__viewport {
+    z-index: 12;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    anchor-name: --viewport;
+
+    &.fullscreen {
+      z-index: 101;
+      position: fixed;
+      top: 0;
+      left: 0;
+    }
+  }
+
+  &__viewport-model {
+    anchor-name: --viewport-model;
+  }
+
+  &__ui {
+    position: absolute;
+    display: flex;
+    gap: .5rem;
+    position-anchor: --viewport-model;
+    right: 1.5rem;
+    top: 5.5rem;
+    width: max-content;
+    height: 42px;
+    z-index: 13;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+
+    &.fullscreen {
+      position-anchor: --viewport !important;
+      top: .5rem;
+      right: .5rem;
+      z-index: 103;
+      // width: 126px;
+      position: fixed;
+    }
+
+    &__btn {
+      cursor: pointer;
+      
+      path {
+        stroke: black;
+      }
+    }
   }
 }
 
@@ -178,9 +146,17 @@
     align-items: center;
   }
 
+  .record__name {
+    font-size: 1rem !important;
+  }
+
+  .record__value {
+    font-size: 1rem !important;
+  }
+
   &__item {
-    width: 20%;
-    min-width: 16rem;
+    flex: 1 1 30%;
+    min-width: min(16rem, 100%);
   }
 }
 
@@ -189,7 +165,7 @@
   color: white;
 
   &__wrapper{
-    @extend .d-flex;
+    display: flex;
     flex-direction: column;
   }
   h2 {
@@ -223,7 +199,7 @@
 .partners {
   &__table {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(max(25%), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(max(20%), 1fr));
 
     &__logo {
       aspect-ratio: 1/1;
@@ -231,7 +207,7 @@
       align-items: center;
       justify-content: center;
       align-self: flex-start;
-      border: solid rgba(41, 50, 65, .2) 1px;
+      border: solid $color-muted 1px;
       transition: all .3s;
       cursor: pointer;
       overflow: hidden;
@@ -257,7 +233,7 @@
 
       &.last-row {
         border-bottom: none;
-        border-top: none;
+        // border-top: none;
       }
 
       &.first-column {
@@ -278,77 +254,50 @@
         }
       }
 
-      &:not(.first-column) {
-        margin-left: -1px;
-      }
-
       &:not(.first-row) {
         margin-top: -1px;
+        margin-left: -1px;
+      }
+      
+      &:not(.first-column) {
+        margin-top: -1px;
+        margin-left: -1px;
       }
     }
+  }
+}
+
+@include media-breakpoint-down(xl) {
+  .preview h1 {
+    font-size: 3vw;
   }
 }
 
 //=====================BREAKPOINTS
-
-@include media-breakpoint-down(xl){
-  .preview {
-
-    &__image-wrapper {
-      width: 100%;
-    }
-
-    &__description {
-      p {
-        padding: .75rem 1rem !important;
-      }
-
-      &_3{
-        .road {
-          height: calc(10.5vw + 2rem);
-          top: calc(-10.5vw - 2rem);
-        }
-      }
-    }
-  }
-}
-
 @include media-breakpoint-down(md) {
-  .preview{
-
-    h1 {
-      font-size: 4vw;
-
-      span {
-        font-size: 6vw;
-      }
+  .advantages {
+    .record__name {
+      font-size: 1rem !important;
     }
 
-    &__title-wrapper {
-      padding: 1rem 3rem;
+    .record__value {
+      font-size: 1rem !important;
     }
 
-    &__main-image {
-      width: 75%;
-    }
-    
-    &__description {
-      padding: 0;
+    &__preview {
+      align-items: center;
+      gap: 3rem;
+     }
+  }
 
-      &_3{
-        .road {
-          height: calc(17vw + 2rem);
-          top: calc(-17vw - 2rem);
-        }
-      }
-
-      p {
-        padding: .75rem !important;
-      }
-    }
+  .preview__slider {
+    padding: 0 1rem;
   }
 
   .partners {
+    &__table {
+      grid-template-columns: repeat(auto-fill, minmax(max(33%), 1fr));
+    }
     &__table__logo {
       img{
         filter: grayscale(0);
@@ -358,12 +307,22 @@
   .colors__separator {
     width: 100%;
     height: 1px;
-    margin: 2rem 0 !important;
+    margin: 1rem 0 !important;
   }
 }
 
 @include media-breakpoint-down(sm){
   .preview {
-    height: calc(100svh - 6rem);
-  };
+    height: 100dvh;
+
+    h1 {
+      font-size: 4vw;
+    }
+
+    &__title-wrapper {
+      width: calc(100vw - 3rem);
+      text-align: center;
+      left: auto;
+    }
+  }
 }
