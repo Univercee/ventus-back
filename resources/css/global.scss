@@ -348,6 +348,7 @@ section {
 body {
   font-family: 'Inter', sans-serif !important;
   overflow-x: hidden;
+  anchor-name: --body;
 
   &:has(.no-scroll) {
     overflow: hidden !important;

@@ -6,15 +6,23 @@
 .slide1 {
   width: 40%;
   opacity: var(--progress);
+  overflow: visible;
 
   &__info {
     width: 17px;
     margin: 0 0 5px 0px;
   }
 
-  &__swiper__slide {
-    border-radius: .75rem;
-    backdrop-filter: blur(10px);
+  &__swiper {
+    padding-bottom: 1rem;
+    overflow: visible;
+    &__slide {
+      border-radius: .75rem;
+      backdrop-filter: blur(10px);
+      padding: 1rem;
+      margin-bottom: 1rem;
+      height: auto;
+    }
   }
 
   &__grid {
@@ -32,9 +40,13 @@
 
       p {
         color: black;
-        filter: invert(5%);
       }
     }
+  }
+
+  .info-link {
+    text-decoration: underline;
+    cursor: help;
   }
 }
 

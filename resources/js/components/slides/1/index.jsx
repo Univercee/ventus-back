@@ -1,70 +1,116 @@
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
+import InfoLink from '@components/lib/info-link'
 import './index.scss'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from 'swiper/modules';
+import { useState } from 'react';
 
 const isMobile = window.innerWidth < 768
 
+const INFO = [
+  {
+    text: "«открыто максимум»",
+    src: "/images/preview/_max.png"
+  },
+  {
+    text: "«открыто вниз»",
+    src: "/images/preview/_down.png"
+  },
+  {
+    text: "«открыто вверх»",
+    src: "/images/preview/_up.png"
+  },
+  {
+    text: "«закрыто»",
+    src: "/images/preview/_close.png"
+  }
+]
+
 function Component({progress}){
+  const [activeInfoImage, setActiveInfoImage] = useState(-1)
   return (
     <div className='slide1' style={{'--progress': progress}}>
-      {!isMobile && <div className='slide1__grid corner-borders' style={{'--color': '#bbb'}}>
+      {!isMobile && <div className='slide1__grid' style={{'--color': '#bbb'}}>
         <div className='slide1__grid__item'>
-          <h5>Внутренняя решетка <img src="images/preview/info.svg" className='slide1__info' alt="info" /></h5>
+          <h5>Внутренняя решетка</h5>
           <p>Служит для направления воздушного потока в помещении. Позволяет избежать попадания посторонних предметов и равномерно распределить свежий воздух.</p>
         </div>
         <div className='slide1__grid__item'>
-          <h5>Регулятор подачи воздуха <img src="images/preview/info.svg" className='slide1__info' alt="info" /></h5>
-          <p>Имеет четыре режимами работы — «открыто максимум», «открыто вниз», «открыто вверх» и «закрыто».</p>
+          <h5>Регулятор подачи воздуха</h5>
+          <p>Имеет четыре режимами работы —&nbsp;
+            {INFO.map((el, i) => (
+              <InfoLink
+                key={i}
+                id={i}
+                text={el.text}
+                imageSrc={el.src}
+                isActive={activeInfoImage==i}
+                setIsActive={setActiveInfoImage}
+                isLast={i == INFO.length-1}
+              ></InfoLink>
+            ))}
+          </p>
         </div>
         <div className='slide1__grid__item'>
-          <h5>Фильтр из пенополиуретана <img src="images/preview/info.svg" className='slide1__info' alt="info" /></h5>
+          <h5>Фильтр из пенополиуретана</h5>
           <p>Очищает поступающий воздух от мелких загрязнений, таких как пыль, грязь и пыльца. Обеспечивает высокую степень фильтрации, что особенно важно для людей, страдающих аллергиями.</p>
         </div>
         <div className='slide1__grid__item'>
-          <h5>Наружная решетка <img src="images/preview/info.svg" className='slide1__info' alt="info" /></h5>
+          <h5>Наружная решетка</h5>
           <p>Разбивает и отражает звуковые волны, уменьшая шум от улицы, а также оберегает от попадания дождя, снега и насекомых в помещение. </p>
         </div>
       </div>}
 
       {isMobile && <Swiper
-          
+          className='slide1__swiper'
           slidesPerView={1}
+          spaceBetween={30}
           modules={[Pagination]}
           pagination={{
             dynamicBullets: true,
           }}
         >
           <SwiperSlide className=' slide1__swiper__slide'>
-            <div className='corner-borders' style={{'--color': '#bbb'}}>
+            <div className='' style={{'--color': '#bbb'}}>
               <div className='slide1__grid__item'>
-                <h5>Внутренняя решетка <img src="images/preview/info.svg" className='slide1__info' alt="info" /></h5>
+                <h5>Внутренняя решетка</h5>
                 <p>Служит для направления воздушного потока в помещении. Позволяет избежать попадания посторонних предметов и равномерно распределить свежий воздух.</p>
               </div>
             </div>
           </SwiperSlide>  
           <SwiperSlide className=' slide1__swiper__slide'>
-            <div className='corner-borders' style={{'--color': '#bbb'}}>
+            <div className='' style={{'--color': '#bbb'}}>
               <div className='slide1__grid__item'>
-                <h5>Регулятор подачи воздуха <img src="images/preview/info.svg" className='slide1__info' alt="info" /></h5>
-                <p>Имеет четыре режимами работы — «открыто максимум», «открыто вниз», «открыто вверх» и «закрыто».</p>
+                <h5>Регулятор подачи воздуха</h5>
+                <p>Имеет четыре режимами работы —&nbsp;
+                  {INFO.map((el, i) => (
+                    <InfoLink
+                      key={i}
+                      id={i}
+                      text={el.text}
+                      imageSrc={el.src}
+                      isActive={activeInfoImage==i}
+                      setIsActive={setActiveInfoImage}
+                    ></InfoLink>
+                  ))}
+                </p>
               </div>
             </div>
           </SwiperSlide>
           <SwiperSlide className=' slide1__swiper__slide'>
-            <div className='corner-borders' style={{'--color': '#bbb'}}>
+            <div className='' style={{'--color': '#bbb'}}>
               <div className='slide1__grid__item'>
-                <h5>Фильтр из пенополиуретана <img src="images/preview/info.svg" className='slide1__info' alt="info" /></h5>
+                <h5>Фильтр из пенополиуретана</h5>
                 <p>Очищает поступающий воздух от мелких загрязнений, таких как пыль, грязь и пыльца. Обеспечивает высокую степень фильтрации, что особенно важно для людей, страдающих аллергиями.</p>
               </div>
             </div>
           </SwiperSlide>
           <SwiperSlide className=' slide1__swiper__slide'>
-            <div className='corner-borders' style={{'--color': '#bbb'}}>
+            <div className='' style={{'--color': '#bbb'}}>
               <div className='slide1__grid__item'>
-                <h5>Наружная решетка <img src="images/preview/info.svg" className='slide1__info' alt="info" /></h5>
+                <h5>Наружная решетка</h5>
                 <p>Разбивает и отражает звуковые волны, уменьшая шум от улицы, а также оберегает от попадания дождя, снега и насекомых в помещение. </p>
               </div>
             </div>
