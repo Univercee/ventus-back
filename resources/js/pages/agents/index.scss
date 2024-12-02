@@ -28,12 +28,10 @@
   &__body {
     position: relative;
     flex-basis: 100%;
-    @extend .shadow, .p-5 !optional;
     background-color: white;
     border-radius: .75rem;
 
     &__name {
-      @extend .shadow !optional;
       padding: 1rem;
       padding-bottom: 4rem;
       position: absolute;

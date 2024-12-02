@@ -26,22 +26,24 @@ function Page(){
       <Header></Header>
       <main>
         <Section id='agents' sectionClassName='agents'>
-          <div className='agents__image'>
-            <img src={data.image} alt={data["name"]} />
-          </div>
-          <div className='agents__body'>
-            <h5 className='agents__body__name'>{data.name}</h5>
-            <div className='d-flex flex-column gap-5 h-100 justify-content-between'>
-              <p className='agents__body__title'>Торговый агент Ventus Fresh.</p>
-              <div className='d-flex flex-column gap-2'>
-                {data.records && data.records.map((el, i)=>(
-                  <div key={i} className='d-flex'>
-                    <Record name={el.name} value={el.value}></Record>
-                    <Copy text={el.value}></Copy>
-                  </div>
-                ))}
+          <div className='section-content gap-5 mt-4 d-flex w-100'>
+            <div className='agents__image'>
+              <img src={data.image} alt={data["name"]} />
+            </div>
+            <div className='agents__body shadow p-5 w-100'>
+              <h5 className='agents__body__name shadow'>{data.name}</h5>
+              <div className='d-flex flex-column gap-5 h-100 justify-content-between'>
+                <p className='agents__body__title'>Торговый агент Ventus Fresh.</p>
+                <div className='d-flex flex-column gap-2'>
+                  {data.records && data.records.map((el, i)=>(
+                    <div key={i} className='d-flex'>
+                      <Record name={el.name} value={el.value}></Record>
+                      <Copy text={el.value}></Copy>
+                    </div>
+                  ))}
+                </div>
+                <a className='agents__body__phone my-button' href={`tel:${data.phone}`}>{data.phone_formatted}</a>
               </div>
-              <a className='agents__body__phone my-button' href={`tel:${data.phone}`}>{data.phone_formatted}</a>
             </div>
           </div>
         </Section>
