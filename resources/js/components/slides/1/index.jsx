@@ -32,7 +32,7 @@ function Component({progress}){
   const [activeInfoImage, setActiveInfoImage] = useState(-1)
   return (
     <div className='slide1' style={{'--progress': progress}}>
-      {!isMobile && <div className='slide1__grid' style={{'--color': '#bbb'}}>
+      {!isMobile && <div className='slide1__grid'>
         <div className='slide1__grid__item'>
           <h5>Внутренняя решетка</h5>
           <p>Служит для направления воздушного потока в помещении. Позволяет избежать попадания посторонних предметов и равномерно распределить свежий воздух.</p>
