@@ -4,20 +4,21 @@ import FormModal from '@components/lib/form-modal'
 import ColorPicker from '@components/lib/color-picker';
 
 function Colors() {
-  const [color, setColor] = useState('#3572EF')
+  const [color, setColor] = useState(0)
   const [showForm, setShowForm] = useState(false)
 
   function closeForm(){
     setShowForm(false)
   }
 
-  function openForm(){
+  function openForm(_color){
+    setColor(_color)
     setShowForm(true)
   }
 
   return (
     <Section id="colors" sectionClassName="colors">
-      {showForm && <FormModal close={closeForm} _clientType={0} _subject={2}></FormModal>}
+      {showForm && <FormModal close={closeForm} _clientType={0} _subject={2} _color={color}></FormModal>}
       <h2>Цветовая палитра</h2>
       <div className='d-flex gap-3 section-content'>
         <div className='d-flex flex-wrap gap-5 justify-content-center'>
@@ -26,14 +27,14 @@ function Colors() {
             <div style={{backgroundColor: 'black', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
               <div><h6>Черный</h6></div>
-              <a onClick={openForm}><button className='my-button my-button_medium'>Заказать</button></a>
+              <a onClick={()=>{openForm(1)}}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
           <div className='my-card shadow colors__color-card p-0' style={{'--delay': `.2s`}}>
             <div style={{backgroundColor: 'whitesmoke', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
               <div><h6>Белый</h6></div>
-              <a onClick={openForm}><button className='my-button my-button_medium'>Заказать</button></a>
+              <a onClick={()=>{openForm(0)}}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
         </div>
@@ -41,10 +42,10 @@ function Colors() {
         <div className='d-flex flex-column justify-content-start flex-grow-1'>
           <p className='mb-3 text-center'>Или любой цвет на ваш выбор, и мы выполним ваш заказ в течении 45 дней</p>
           <div className='my-card shadow align-self-center colors__color-card p-0' style={{'--delay': `.8s`}}>
-            <div style={{backgroundColor: color, height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
+            <div style={{backgroundColor: '#3572EF', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
-              <ColorPicker color={color} setColor={setColor}></ColorPicker>
-              <a onClick={openForm}><button className='my-button my-button_medium'>Заказать</button></a>
+              <ColorPicker></ColorPicker>
+              <a onClick={()=>{openForm(2)}}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
           <p className='note mt-2 text-center'>Доступны любые цвета. Для получения подробной информации <span className='link'onClick={openForm}>свяжитесь</span> с нашим специалистом</p>

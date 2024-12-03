@@ -5,7 +5,7 @@ import PhoneInput from 'react-phone-input-2'
 import axios from 'axios';
 import 'react-phone-input-2/lib/style.css'
 
-function Form({close, _clientType=0, _subject=0}) {
+function Form({close, _clientType=0, _subject=0, _color=0}) {
   const [isValid, setIsValid] = useState(false)
   const [status, setStatus] = useState('input')
   const [phone, setPhone] = useState(null);
@@ -14,12 +14,19 @@ function Form({close, _clientType=0, _subject=0}) {
   const [count, setCount] = useState(null)
   const [description, setDescription] = useState(null)
   const [clientType, setClientType] = useState(_clientType)
+  const [color, setColor] = useState(_color)
+
+  useEffect(()=>{
+    console.log(_color);
+    
+  }, [])
 
   useEffect(()=>{
     validate()
   }, [name, phone, count, description])
 
   useEffect(()=>{
+    subject==2?setColor(0):setColor(null)
     subject==2?setCount(1):setCount(null)
     subject==4??setDescription(null)
   }, [subject])
@@ -57,7 +64,8 @@ function Form({close, _clientType=0, _subject=0}) {
       phone: phone,
       subject: subject,
       description: description,
-      count: count
+      count: count,
+      color: color
     })
   }
 
@@ -124,6 +132,14 @@ function Form({close, _clientType=0, _subject=0}) {
             defaultValue={count}
             className={`my-input ${count>0?'':'invalid'}`}
           />
+        </div>}
+        {subject=='2' && <div className='d-flex flex-column gap-2 height-showup'>
+          <label htmlFor="color">Цвет</label>
+          <select className="my-input" style={{cursor: 'pointer'}} onChange={e=>setColor(e.target.value)} defaultValue={color} required name="color" id="color">
+            <option style={{cursor: 'pointer'}} value="0">Белый</option>
+            <option style={{cursor: 'pointer'}} value="1">Черный</option>
+            <option style={{cursor: 'pointer'}} value="2">На заказ</option>
+          </select>
         </div>}
         {subject=='4' && <div className='d-flex flex-column gap-2 height-showup'>
           <label htmlFor="description">Описание</label>
