@@ -17,16 +17,11 @@ function Form({close, _clientType=0, _subject=0, _color=0}) {
   const [color, setColor] = useState(_color)
 
   useEffect(()=>{
-    console.log(_color);
-    
-  }, [])
-
-  useEffect(()=>{
     validate()
   }, [name, phone, count, description])
 
   useEffect(()=>{
-    subject==2?setColor(0):setColor(null)
+    subject==2?setColor(_color):setColor(null)
     subject==2?setCount(1):setCount(null)
     subject==4??setDescription(null)
   }, [subject])
@@ -135,7 +130,7 @@ function Form({close, _clientType=0, _subject=0, _color=0}) {
         </div>}
         {subject=='2' && <div className='d-flex flex-column gap-2 height-showup'>
           <label htmlFor="color">Цвет</label>
-          <select className="my-input" style={{cursor: 'pointer'}} onChange={e=>setColor(e.target.value)} defaultValue={color} required name="color" id="color">
+          <select className="my-input" style={{cursor: 'pointer'}} onChange={e=>setColor(e.target.value)} value={color} required name="color" id="color">
             <option style={{cursor: 'pointer'}} value="0">Белый</option>
             <option style={{cursor: 'pointer'}} value="1">Черный</option>
             <option style={{cursor: 'pointer'}} value="2">На заказ</option>
