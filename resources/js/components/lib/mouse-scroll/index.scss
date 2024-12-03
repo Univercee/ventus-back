@@ -5,7 +5,7 @@
 
 #mouse-scroll {
   style: block;
-  transform: scale(1.4);
+  transform: scale(1.6);
 }
 #mouse-scroll span{
   display: block;
@@ -33,8 +33,8 @@
   margin-top: 6px;
 }
 #mouse-scroll .down-arrow-1, #mouse-scroll .down-arrow-2, #mouse-scroll .down-arrow-3 {
-  -webkit-animation: mouse-scroll 1s infinite; 
-    -moz-animation: mouse-scroll 1s infinite; 
+  -webkit-animation: mouse-scroll 2s infinite; 
+    -moz-animation: mouse-scroll 2s infinite; 
 }
 #mouse-croll .down-arrow-1 {
    -webkit-animation-delay: .1s; 
@@ -91,7 +91,7 @@
 }
 @keyframes mouse-scroll {
   0% {
-    opacity: 0;
+    opacity: 1;
   }
   50% {
     opacity: 0.5;

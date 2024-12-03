@@ -3,9 +3,9 @@ import './index.scss'
 function Component(){
   return (
     <div id="mouse-scroll">
-      <div className="mouse">
+      {/* <div className="mouse">
         <div className="mouse-in"></div>
-      </div>
+      </div> */}
       <div>
           <span className="down-arrow-1"></span>
           <span className="down-arrow-2"></span>
