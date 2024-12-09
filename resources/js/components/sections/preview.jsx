@@ -28,6 +28,7 @@ function Preview({gltf, setShowHeaderBgPosition}) {
               isLast={i==SLIDES.length-1}
               Slide={slide}
               slideHeight={SLIDE_HEIGHT}
+              gltf={gltf}
             ></ScrollAnimation>
           ))}
         </div>

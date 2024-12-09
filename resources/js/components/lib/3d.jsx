@@ -1,6 +1,5 @@
 import * as THREE from 'three';
 import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
-import { GUI } from 'three/examples/jsm/libs/lil-gui.module.min';
 import { useEffect, useRef, useState } from 'react';
 
 //consts
@@ -31,36 +30,6 @@ hemiLight.groundColor.setHSL( 0.095, 0.5, 0.5 );
 hemiLight.position.set( 0, 500, 0 );
 scene.add( hemiLight );
 
-const dirLight = new THREE.DirectionalLight( 0xffffff, 1 );
-dirLight.position.set( -1, 0.75, 1 );
-dirLight.position.multiplyScalar( 50);
-// scene.add( dirLight );
-
-dirLight.castShadow = true;
-dirLight.shadowMapWidth = dirLight.shadowMapHeight = 1024*2;
-
-// const loader = new THREE.TextureLoader();
-// const texture = loader.load(
-//   '3d/hdri.jpg',
-//   () => {
-//     texture.ex
-//     texture.mapping = THREE.EquirectangularReflectionMapping;
-//     texture.colorSpace = THREE.SRGBColorSpace;
-//     scene.background = texture;
-//   });
-
-// const texture = new THREE.CubeTextureLoader()
-//   .setPath( '3d/cubemap_1/' )
-//   .load( [
-//     'px.png',
-//     'nx.png',
-//     'py.png',
-//     'ny.png',
-//     'pz.png',
-//     'nz.png'
-//   ] );
-
-// scene.background = texture
 
 const hdriLoader = new RGBELoader()
 hdriLoader.load( '3d/hdri.hdr', function ( texture ) {
@@ -116,6 +85,7 @@ function Component({gltf, animationContainerHeight}){
           child.material = calizStella_mat
         }
       }
+      child.userData.originalMaterial = child.material 
     })
 
     const _mixer = new THREE.AnimationMixer(gltf.scene)

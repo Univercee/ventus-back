@@ -1,7 +1,7 @@
 import MouseScroll from '@components/lib/mouse-scroll'
 import './index.scss'
 
-function Component({progress}){
+function Component({progress, gltf}){
   return (
     <div className='slide0' style={{'--progress': progress}}>
       <div>
