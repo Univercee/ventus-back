@@ -355,12 +355,6 @@ body {
   }
 }
 
-.no-scroll {
-  &::-webkit-scrollbar { 
-    display: none;  /* Safari and Chrome */
-  }
-}
-
 header {
   nav {
     overflow: scroll;
