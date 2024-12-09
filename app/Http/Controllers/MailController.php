@@ -36,7 +36,7 @@ class MailController extends Controller
             'color' => ''
         ]);
         $name = $validated['name'];
-        $color = EmailManager::getColor($validated['color']);
+        $color = EmailManager::getColor($validated['color']??null);
         $subject = EmailManager::getSubject($validated['subject']);
         $phone = $validated['phone'];
         $client_type = EmailManager::getClientType($validated["client_type"]);

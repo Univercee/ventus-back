@@ -50,7 +50,7 @@ function Form({close, _clientType=0, _subject=0, _color=0}) {
       setStatus('loaded')
     }, 1500)
     setTimeout(()=>{
-      setStatus('input')
+      close()
     }, 3000) 
     
     axios.post('/api/send', {
