@@ -26,22 +26,24 @@ function Page(){
       <Header></Header>
       <main>
         <Section id='distributor' sectionClassName='distributor'>
-          <div className='distributor__image'>
-            <img src={data.image} alt={data["name"]} />
-          </div>
-          <div className='distributor__body'>
-            <h5 className='distributor__body__name'>{data.name}</h5>
-            <div className='d-flex flex-column gap-5 h-100 justify-content-between'>
-              <p className='distributor__body__title'>Официальный дистрибьютор Ventus Fresh.</p>
-              <div className='d-flex flex-column gap-2'>
-                {data.records && data.records.map((el, i)=>(
-                  <div key={i} className='d-flex'>
-                    <Record name={el.name} value={el.value}></Record>
-                    <Copy text={el.value}></Copy>
-                  </div>
-                ))}
+          <div className='section-content gap-5 mt-4 d-flex w-100'>
+            <div className='distributor__image'>
+              <img src={data.image} alt={data["name"]} />
+            </div>
+            <div className='distributor__body shadow p-5'>
+              <h5 className='distributor__body__name shadow'>{data.name}</h5>
+              <div className='d-flex flex-column gap-5 h-100 justify-content-between'>
+                <p className='distributor__body__title'>Официальный дистрибьютор Ventus Fresh.</p>
+                <div className='d-flex flex-column gap-2'>
+                  {data.records && data.records.map((el, i)=>(
+                    <div key={i} className='d-flex'>
+                      <Record name={el.name} value={el.value}></Record>
+                      <Copy text={el.value}></Copy>
+                    </div>
+                  ))}
+                </div>
+                <a className='distributor__body__phone my-button' href={`tel:${data.phone}`}>{data.phone_formatted}</a>
               </div>
-              <a className='distributor__body__phone my-button' href={`tel:${data.phone}`}>{data.phone_formatted}</a>
             </div>
           </div>
         </Section>

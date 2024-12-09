@@ -2,15 +2,23 @@ import Section from '@layout/section'
 import Card from '@components/lib/card';
 import Row from '@components/lib/row'
 import markets from '@data/markets.json'
+import FormModal from '@components/lib/form-modal'
+import { useState } from 'react';
 
 function Advantages() {
+  const [showForm, setShowForm] = useState(false)
 
-  function scrollToForm(){
-    document.getElementById('form-element').scrollIntoView()
+  function closeForm(){
+    setShowForm(false)
+  }
+
+  function openForm(){
+    setShowForm(true)
   }
 
   return (
     <Section id="advantages" sectionClassName="advantages">
+      {showForm && <FormModal close={closeForm} _clientType={1} _subject={1}></FormModal>}
       <div className='d-flex justify-content-center gap-4 flex-wrap mb-4 w-100'>
         <Card
           img='/images/medal_1996137.webp'
@@ -53,7 +61,7 @@ function Advantages() {
             <Row name={"Тип установки"} value={"фрезеровочный"}></Row>
             <Row name={"Страна производства"} value={"Россия"}></Row>
           </div>
-          <button className='my-button' onClick={scrollToForm}>Заказать бесплатный <span className='text-nowrap'>образец <span className='text-danger'>*</span></span></button>
+          <button className='my-button' onClick={openForm}>Заказать бесплатный <span className='text-nowrap'>образец <span className='text-danger'>*</span></span></button>
           <div className='text-danger'>*Только для юридических лиц</div>
         </div>
       </div>

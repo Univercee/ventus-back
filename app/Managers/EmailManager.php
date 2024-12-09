@@ -6,6 +6,7 @@ use Illuminate\Http\Request;
 use PHPMailer\PHPMailer\PHPMailer;
 use Throwable;
 
+use function PHPUnit\Framework\isNull;
 use function PHPUnit\Framework\returnSelf;
 
 class EmailManager
@@ -64,6 +65,20 @@ class EmailManager
         return 'Другое';
       default:
         return 'Не указано';
+    }
+  }
+
+  public static function getColor($color){
+    if(is_null($color)) return null;
+    switch ($color) {
+      case 0:
+        return 'Белый';
+      case 1:
+        return 'Черный';
+      case 2:
+        return 'На заказ';
+      default:
+        return false;
     }
   }
 }

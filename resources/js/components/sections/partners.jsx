@@ -1,10 +1,17 @@
 import Section from '@layout/section'
 import partners from '@data/partners.json'
+import FormModal from '@components/lib/form-modal'
+import { useState } from 'react'
 
 function Partners() {
+  const [showForm, setShowForm] = useState(false)
 
-  function scrollToForm(){
-    document.getElementById('form-element').scrollIntoView()
+  function closeForm(){
+    setShowForm(false)
+  }
+
+  function openForm(){
+    setShowForm(true)
   }
 
   function createTable(rows, columns){
@@ -27,6 +34,7 @@ function Partners() {
 
   return (
     <Section id="partners" sectionClassName="partners">
+      {showForm && <FormModal close={closeForm} _clientType={1} _subject={3}></FormModal>}
       <h2 className='mb-4 text-center'>Наши партнеры</h2>
       <div className='section-content flex-column align-items-center gap-5'>
         <div className='section-content'>
@@ -41,7 +49,7 @@ function Partners() {
             <div className='flex-grow-1 d-flex align-items-center my-4'>
               <div className='d-flex flex-column align-items-center gap-3'>
                 <div>
-                  <a onClick={scrollToForm}><button className='my-button'>Оставить заявку на сотрудничество</button></a>
+                  <a onClick={openForm}><button className='my-button'>Оставить заявку на сотрудничество</button></a>
                   <p className='note text-center mt-1'>Наш специалист свяжется с вами течении часа</p>
                 </div>
               </div>

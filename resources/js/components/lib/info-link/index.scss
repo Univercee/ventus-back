@@ -1,0 +1,30 @@
+@import '~styles/variables.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
+
+.info-link {
+  display: inline;
+  position: relative;
+
+  &__content {
+    position: absolute;
+    left: 3rem;
+    top: 2rem;
+    width: 13rem;
+    z-index: 14;
+    opacity: 1;
+    padding: 0 !important;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .info-link {
+    &__content {
+      position: fixed;
+      left: 12.5%;
+      top: 20vh;
+      width: calc(75%);
+    }
+  }
+}

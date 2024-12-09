@@ -3,7 +3,7 @@ import BarsToggler from "@components/lib/bars-toggler"
 import links from '@data/links.json'
 import markets from '@data/markets.json'
 
-function Header({className=''}){
+function Header({className='', showHeaderBgPosition = 0}){
   const [isOpen, setIsOpen] = useState(false)
   const [scrollPosition, setScrollPosition] = useState(0)
 
@@ -34,7 +34,7 @@ function Header({className=''}){
   return (
     <>
       <header className={`header ${className}`}>
-        <div  className={`header__wrapper ${scrollPosition>0?'bg-white shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
+        <div  className={`header__wrapper ${scrollPosition>showHeaderBgPosition?'bg-white shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
           <div className="px-4">
             <div className='header__content'>
               <div className="d-flex flex-column">

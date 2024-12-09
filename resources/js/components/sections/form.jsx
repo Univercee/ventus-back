@@ -15,12 +15,14 @@ function Form() {
   const [count, setCount] = useState(null)
   const [description, setDescription] = useState(null)
   const [clientType, setClientType] = useState(0)
+  const [color, setColor] = useState(0)
 
   useEffect(()=>{
     validate()
   }, [name, phone, count, description])
 
   useEffect(()=>{
+    subject==2?setColor(0):setColor(null)
     subject==2?setCount(1):setCount(null)
     subject==4??setDescription(null)
   }, [subject])
@@ -58,7 +60,8 @@ function Form() {
       phone: phone,
       subject: subject,
       description: description,
-      count: count
+      count: count,
+      color: color
     })
   }
 
@@ -127,6 +130,14 @@ function Form() {
               defaultValue={count}
               className={`my-input ${count>0?'':'invalid'}`}
             />
+          </div>}
+          {subject=='2' && <div className='d-flex flex-column gap-2 height-showup'>
+            <label htmlFor="color">Цвет</label>
+            <select className="my-input" style={{cursor: 'pointer'}} onChange={e=>setColor(e.target.value)} value={color} required name="color" id="color">
+              <option style={{cursor: 'pointer'}} value="0">Белый</option>
+              <option style={{cursor: 'pointer'}} value="1">Черный</option>
+              <option style={{cursor: 'pointer'}} value="2">На заказ</option>
+            </select>
           </div>}
           {subject=='4' && <div className='d-flex flex-column gap-2 height-showup'>
             <label htmlFor="description">Описание</label>

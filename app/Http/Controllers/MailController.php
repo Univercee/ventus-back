@@ -8,6 +8,8 @@ use Illuminate\Http\Request;
 use WeStacks\TeleBot\Laravel\Notifications\TelegramNotification;
 use WeStacks\TeleBot\Laravel\TeleBot;
 
+use function PHPUnit\Framework\isNull;
+
 class MailController extends Controller
 {
     //
@@ -30,14 +32,15 @@ class MailController extends Controller
             'phone' => 'required',
             'subject' => 'required',
             'description' => '',
-            'count' => ''
+            'count' => '',
+            'color' => ''
         ]);
         $name = $validated['name'];
+        $color = EmailManager::getColor($validated['color']??null);
         $subject = EmailManager::getSubject($validated['subject']);
         $phone = $validated['phone'];
         $client_type = EmailManager::getClientType($validated["client_type"]);
         $date = date("Y-m-d H:i:s");
-
         $text = "Имя: $name\n";
         $text .= "Номер телефона: +$phone\n";
         $text .= "Тип клиента: ".$client_type."\n";
@@ -45,7 +48,11 @@ class MailController extends Controller
         $date .= "Дата: $date\n";
 
         if(isset($validated["count"]) && $validated["count"] > 0){
-            $text .= "Количество продукции: ".$validated["count"];
+            $text .= "Количество продукции: ".$validated["count"]."\n";
+        }
+
+        if(!is_null($color)){
+            $text .= "Цвет: $color";
         }
 
         if(isset($validated["description"]) && $validated["description"] > 0){

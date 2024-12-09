@@ -86,14 +86,5 @@
     "phone": "+79109978883",
     "phone_formatted": "+7 910 997-88-83",
     "records": []
-  },
-  {
-    "id": 8,
-    "image": "/images/agents/no-avatar.png",
-    "area": "Ростовская область",
-    "name": "Айданцев Роман Николаевич",
-    "phone": "+79282708306",
-    "phone_formatted": "+7 928 270-83-06",
-    "records": []
   }
 ]
