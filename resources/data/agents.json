@@ -1,14 +1,5 @@
 [
   {
-    "id": 1,
-    "image": "/images/agents/no-avatar.png",
-    "area": "",
-    "name": "Маринина Ольга Юрьевна",
-    "phone": "+79677387777",
-    "phone_formatted": "+7 967 738-77-77",
-    "records": []
-  },
-  {
     "id": 2,
     "image": "/images/agents/no-avatar.png",
     "area": "",
