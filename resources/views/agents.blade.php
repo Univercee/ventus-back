@@ -45,6 +45,11 @@ use Illuminate\Support\Facades\URL;
         <link rel="stylesheet" href="{{ mix('/build/js/agents/index.css') }}">
     </head>
     <body>
+        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
+            <h1 itemprop="name"><?php echo $item["name"]; ?></h1>
+            <img src="{{env('APP_URL')}}<?php echo $item["image"]; ?>" itemprop="contentUrl" />
+            <span itemprop="description"><?php echo $item["name"]; ?> - торговый агент Ventus Fresh. Контактный номер <?php echo $item["phone"]; ?></span>
+        </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/agents/index.js') }}"></script>
     </body>
