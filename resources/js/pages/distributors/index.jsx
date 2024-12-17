@@ -1,5 +1,4 @@
 import Header from '@layout/header'
-import Footer from '@layout/footer'
 import Section from '@layout/section'
 import Record from '@components/lib/row'
 import Copy from '@components/lib/copy'
@@ -48,7 +47,6 @@ function Page(){
           </div>
         </Section>
       </main>
-      <Footer></Footer>
     </>
   )
 }

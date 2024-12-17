@@ -1,5 +1,4 @@
 import Header from '@layout/header'
-import Footer from '@layout/footer'
 import Section from '@layout/section'
 import Categories from '@components/blog/categories'
 import News from '@components/blog/news'
@@ -49,7 +48,6 @@ function Page(){
           </div>
         </Section>}
       </main>
-      <Footer></Footer>
     </>
   )
 }

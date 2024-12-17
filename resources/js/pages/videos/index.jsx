@@ -1,6 +1,5 @@
 import Section from '@layout/section'
 import Header from '@layout/header'
-import Footer from '@layout/footer'
 import stories from '@data/mediaStories.json'
 import videos from '@data/mediaVideos.json'
 import ReactDOM from 'react-dom/client';
@@ -42,7 +41,6 @@ function Page() {
         </div>
       </Section>
     </main>
-    <Footer></Footer>
   </>
   );
 }

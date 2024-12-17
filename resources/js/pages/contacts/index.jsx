@@ -1,5 +1,4 @@
 import Header from '@layout/header'
-import Footer from '@layout/footer'
 import Section from '@layout/section'
 import Loader from '@components/lib/loader'
 import Check from '@components/lib/check';
@@ -190,7 +189,6 @@ function Page(){
           </div>
         </Section>
       </main>
-      <Footer></Footer>
     </>
   )
 }

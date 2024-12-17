@@ -1,7 +1,7 @@
 import docs from '@data/docs.json'
 
-docs = docs.filter(el => (el.name != 'Рекомендационное письмо от ГК САМОЛЕТ.pdf'))
-docs.forEach(el => {el.name = el.name.split('.')[0]})
+const _docs = Object.assign(docs, {}).filter(el => (el.name != 'Рекомендационное письмо от ГК САМОЛЕТ.pdf'))
+_docs.forEach(el => {el.linkName = el.name.split('.')[0]})
 
 function Footer(){
   return (
@@ -20,8 +20,8 @@ function Footer(){
             </ul>
             <ul className="d-flex flex-column">
               <h2 className="footer__title">Документы</h2>
-              {docs.map((el, i)=>(
-                <a target="_blank" href={el.link} className="footer__link"><li>{el.name}</li></a>
+              {_docs.map((el, i)=>(
+                <a key={i} target="_blank" href={el.link} className="footer__link"><li>{el.linkName}</li></a>
               ))}
             </ul>
             <ul className="d-flex flex-column">

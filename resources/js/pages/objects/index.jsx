@@ -1,5 +1,4 @@
 import Header from '@layout/header'
-import Footer from '@layout/footer'
 import Section from '@layout/section'
 import objects from '@data/objects.json'
 import ObjectCard from '@components/objects/card'
@@ -17,7 +16,6 @@ function Page(){
           ))}
         </Section>
       </main>
-      <Footer></Footer>
     </>
   )
 }

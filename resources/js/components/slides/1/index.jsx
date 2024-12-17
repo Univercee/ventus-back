@@ -67,8 +67,6 @@ function Component({progress, gltf}){
   }
 
   function onSlideChange(e){
-    console.log(e);
-    
     const slideIndex = e.activeIndex
     const prevIndex = e.previousIndex
     if(prevIndex >= 0) deselectDetail(SILDES_DETAILS[prevIndex])

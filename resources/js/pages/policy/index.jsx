@@ -1,4 +1,3 @@
-import Footer from '@layout/footer'
 import Section from '@layout/section'
 import ReactDOM from 'react-dom/client';
 import './index.scss'
@@ -208,7 +207,6 @@ function Page(){
         </p>
         </Section>
       </main>
-      <Footer></Footer>
     </>
   )
 }
