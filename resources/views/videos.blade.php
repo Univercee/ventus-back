@@ -19,7 +19,7 @@
         @include('shared.scripts')
     </head>
     <body>
-        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
+        <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
             <h1 itemprop="name">Видео - VENTUS OK 400</h1>
             <img src="{{env('APP_URL')}}/og.webp" itemprop="contentUrl" />
             <span itemprop="description">Здесь вы сможете найти видео о клапане Ventus OK 400 и о компании Ventus Fresh</span>

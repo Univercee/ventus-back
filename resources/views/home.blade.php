@@ -20,7 +20,7 @@
         @include('shared.scripts')
     </head>
     <body>
-        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
+        <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
             <h1 itemprop="name">VENTUS OK 400 - Оконный клапан приточной вентиляции</h1>
             <img src="{{env('APP_URL')}}/og.webp" itemprop="contentUrl" />
             <span itemprop="description">Вентус-Фреш - ведущая компания на рынке приточной вентиляции в Москве и Московской области. Доставка и монтаж  по всей России.</span>

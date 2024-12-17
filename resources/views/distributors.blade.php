@@ -45,7 +45,7 @@ use Illuminate\Support\Facades\URL;
         <link rel="stylesheet" href="{{ mix('/build/js/distributors/index.css') }}">
     </head>
     <body>
-        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
+        <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
             <h1 itemprop="name"><?php echo $item["name"]; ?></h1>
             <img src="{{env('APP_URL')}}<?php echo $item["image"]; ?>" itemprop="contentUrl" />
             <span itemprop="description"><?php echo $item["name"]; ?> - дистрибьютор Ventus Fresh по региону <?php echo $item["area"]; ?></span>
