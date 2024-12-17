@@ -527,10 +527,19 @@ footer {
     }
   }
 
+  &__title {
+    font-size: 16px;
+    margin-bottom: 1rem !important;
+    text-transform: uppercase;
+    letter-spacing: normal !important;
+    text-align: start !important;
+  }
+
   &__link {
     color:  #b3bfe6 !important;
     white-space: nowrap;
-    font-size: 16px;
+    font-size: 12px;
+    text-transform: uppercase;
 
     &:hover {
       text-decoration: underline !important;
@@ -644,6 +653,10 @@ footer {
     &-100 {
       width: 100% !important;
     }
+  }
+
+  .footer__title {
+    text-align: center !important;
   }
 
   .footer__wrapper{

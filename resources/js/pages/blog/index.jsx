@@ -1,5 +1,4 @@
 import Header from '@layout/header'
-import Footer from '@layout/footer'
 import Section from '@layout/section'
 import NewsPreview from '@components/blog/newsPreview'
 import NewsSkeleton from '@components/blog/skeletons/news'
@@ -82,7 +81,6 @@ function Page(){
           </nav>
         </Section>
       </main>
-      <Footer></Footer>
     </>
   )
 }

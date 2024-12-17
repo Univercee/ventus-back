@@ -1,3 +1,8 @@
+import docs from '@data/docs.json'
+
+const _docs = Object.assign(docs, {}).filter(el => (el.name != 'Рекомендационное письмо от ГК САМОЛЕТ.pdf'))
+_docs.forEach(el => {el.linkName = el.name.split('.')[0]})
+
 function Footer(){
   return (
     <footer>
@@ -6,7 +11,21 @@ function Footer(){
 
           <div className="d-flex gap-4 footer__links justify-content-center">
             <ul className="d-flex flex-column">
-              <h4>Контакты</h4>
+              <h2 className="footer__title">Компания</h2>
+              <a href="/about" className="footer__link"><li>О компании</li></a>
+              <a href="/contacts" className="footer__link"><li>Контакты</li></a>
+              <a href="/objects" className="footer__link"><li>Завершенные объекты</li></a>
+              <a href="/news" className="footer__link"><li>Новости</li></a>
+              <a href="/videos" className="footer__link"><li>Видео</li></a>
+            </ul>
+            <ul className="d-flex flex-column">
+              <h2 className="footer__title">Документы</h2>
+              {_docs.map((el, i)=>(
+                <a key={i} target="_blank" href={el.link} className="footer__link"><li>{el.linkName}</li></a>
+              ))}
+            </ul>
+            <ul className="d-flex flex-column">
+              <h2 className="footer__title">Контакты</h2>
               <a href="tel:+74953637776" className="footer__link"><li>+7 (495) 363-77-76</li></a>
               <a href="mailto:info@ventus-fresh.ru" className="footer__link"><li>info@ventus-fresh.ru</li></a>
             </ul>

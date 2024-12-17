@@ -5,12 +5,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="google-site-verification" content="mdsVd-cx2KDiSOoc9NFdzrxXkBVJ-Nqw1koLZTkBd44" />
         <title>VENTUS OK 400 - Вентиляционный клапан</title>
-        <meta name="description" content="Вентус-Фреш - ведущая компания на рынке приточной вентиляции в Москве и Московской области. Мы осуществляем доставку и монтаж вентиляционного клапана с решеткой Ventus OK 400 по всей России">
+        <meta name="description" content="Вентус-Фреш - ведущая компания на рынке приточной вентиляции в Москве и Московской области. Доставка и монтаж  по всей России.">
         <meta name="keywords" content="оконный вентиляционный клапан, клапан в пластиковые окна, клапан в ПВХ окна, клапан в алюминиевые окна, вентиляционный клапан с решеткой, вентиляция помещений, вентиляционные системы, вентиляция, ventus fresh, вентус фреш, проветривание, оконный клапан с фильтром" />
         <meta property="og:type" content="website">
         <meta property="og:url" content="{{env('APP_URL')}}" />
         <meta property="og:title" content="VENTUS OK 400 - Вентиляционный клапан">
-        <meta property="og:description" content="Вентус-Фреш - ведущая компания на рынке приточной вентиляции в Москве и Московской области. Мы осуществляем доставку и монтаж вентиляционного клапана с решеткой Ventus OK 400 по всей России">
+        <meta property="og:description" content="Вентус-Фреш - ведущая компания на рынке приточной вентиляции в Москве и Московской области. Доставка и монтаж  по всей России.">
         <meta property="og:image" content="{{env('APP_URL')}}/og.webp">
         <meta property="og:image:type" content="image/webp" /> 
         <meta property="og:image:width" content="1200">
@@ -20,6 +20,11 @@
         @include('shared.scripts')
     </head>
     <body>
+        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
+            <h1 itemprop="name">VENTUS OK 400 - Оконный клапан приточной вентиляции</h1>
+            <img src="{{env('APP_URL')}}/og.webp" itemprop="contentUrl" />
+            <span itemprop="description">Вентус-Фреш - ведущая компания на рынке приточной вентиляции в Москве и Московской области. Доставка и монтаж  по всей России.</span>
+        </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/home/index.js') }}"></script>
     </body>

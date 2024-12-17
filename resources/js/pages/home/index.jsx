@@ -1,8 +1,6 @@
 import Header from '@layout/header'
-import Footer from '@layout/footer'
 import Preview from '@components/sections/preview'
 import Advantages from '@components/sections/advantages'
-import Complectation from '@components/sections/complectation'
 import Colors from '@components/sections/colors'
 import Service from '@components/sections/service'
 import Partners from '@components/sections/partners'
@@ -50,14 +48,12 @@ function Page(){
         <main style={{paddingTop: 0}}>
           <Preview gltf={gltf} setShowHeaderBgPosition={setShowHeaderBgPosition}></Preview>
           <Advantages></Advantages>
-          {/* <Complectation></Complectation> */}
           <Colors></Colors>
           <Service></Service>
           <Partners></Partners>
           <Documents></Documents>
           <Form></Form>
         </main>
-        <Footer></Footer>
       </>}
     </>
   )

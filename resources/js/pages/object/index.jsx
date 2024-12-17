@@ -1,5 +1,4 @@
 import Header from '@layout/header'
-import Footer from '@layout/footer'
 import Section from '@layout/section'
 import objects from '@data/objects.json'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
@@ -51,7 +50,6 @@ function Page(){
           </div>
         </Section>
       </main>
-      <Footer></Footer>
     </>
   )
 }

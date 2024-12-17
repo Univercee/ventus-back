@@ -1,5 +1,4 @@
 import Header from '@layout/header'
-import Footer from '@layout/footer'
 import ReactDOM from 'react-dom/client';
 import './index.scss'
 
@@ -10,7 +9,6 @@ function Page(){
       <main className='d-flex align-items-center justify-content-center'>
         Страница не найдена
       </main>
-      <Footer></Footer>
     </>
   )
 }

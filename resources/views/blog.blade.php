@@ -19,6 +19,11 @@
         <link rel="stylesheet" href="{{ mix('/build/js/blog/index.css') }}">
     </head>
     <body>
+        <div itemscope itemtype="http://schema.org/ImageObject" style="width: 0; height: 0; visibility: hidden; position: absolute; display: inline-flex;">
+            <h1 itemprop="name">Новости - VENTUS OK 400</h1>
+            <img src="{{env('APP_URL')}}/images/logo-dark.webp" itemprop="contentUrl" />
+            <span itemprop="description">Здесь вы можете найти полезную информацию о вентиляции помещений, вентиляционном клапане Ventus OK 400 и новости компании Ventus Fresh</span>
+        </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/blog/index.js') }}"></script>
     </body>
