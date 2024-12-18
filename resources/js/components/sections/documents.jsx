@@ -4,7 +4,7 @@ import docs from '@data/docs.json'
 function Documents() {
   return (
     <Section id="documents" sectionClassName="documents">
-      <h2>Документация</h2>
+      <h2 id="fast-link-documents">Документация</h2>
       <div className='d-flex flex-column gap-3'>
         {docs.map((el, i)=>(
           <div className='d-flex gap-1' key={i}>

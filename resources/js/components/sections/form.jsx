@@ -67,7 +67,7 @@ function Form() {
 
   return (
     <Section id="form" sectionClassName="form">
-      <h2>Оставить заявку</h2>
+      <h2 id='fast-link-form'>Оставить заявку</h2>
       <p className='text-center desktop mb-3'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
       <div className='w-100 section-content flex-row-reverse align-items-start'>
         <div className='w-50 mb-4 d-flex flex-column justify-content-center align-items-center'>

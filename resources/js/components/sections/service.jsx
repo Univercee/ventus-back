@@ -7,7 +7,7 @@ const link = docs.find(el => el.name == docName).link
 function Service() {
   return (
     <Section id="service" sectionClassName="service">
-      <h2>Сервисный центр</h2>
+      <h2 id='fast-link-service'>Сервисный центр</h2>
       <div className='d-flex align-items-center section-content flex-row-reverse'>
         <div className='w-50 p-3 d-flex justify-content-center align-items-center'>
           <img loading="lazy" className='w-100' src="/images/windows-doors-services-abstract-concept.webp" alt="" />

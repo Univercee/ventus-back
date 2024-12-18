@@ -35,7 +35,7 @@ function Partners() {
   return (
     <Section id="partners" sectionClassName="partners">
       {showForm && <FormModal close={closeForm} _clientType={1} _subject={3}></FormModal>}
-      <h2 className='mb-4 text-center'>Наши партнеры</h2>
+      <h2 className='mb-4 text-center' id='fast-link-partners'>Наши партнеры</h2>
       <div className='section-content flex-column align-items-center gap-5'>
         <div className='section-content'>
           <img className='w-50 align-self-center mb-3' src="/images/partnership.webp" alt="" />

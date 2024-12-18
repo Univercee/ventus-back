@@ -53,7 +53,7 @@ function Advantages() {
               <img src="/images/product.webp" className='w-100'/>
             </div>
         </div>
-        <div className='flex-grow-1 d-flex flex-column gap-2' style={{flex: '1 1 50%'}}>
+        <div className='flex-grow-1 d-flex flex-column gap-2' style={{flex: '1 1 50%'}} id='fast-link-advantages'>
           <div className='d-flex flex-column gap-2 mb-4'>
             <Row name={"Воздухообмен (при 10Па)"} value={"до 40м.куб/ч"}></Row>
             <Row name={"Шумоизоляция"} value={"до 40дБа"}></Row>
