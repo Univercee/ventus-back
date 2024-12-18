@@ -52,16 +52,16 @@ function Header({className='', showHeaderBgPosition = 0}){
                 </div>
                 <div className="d-flex gap-5">
                   <div className='gap-3 align-items-center d-none d-xxl-flex'>
-                    <a href={links.instagram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.instagram.image} alt="instagram" /></a>
-                    <a href={links.telegram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.telegram.image} alt="telegram" /></a>
-                    <a href={links.vk.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.vk.image} alt="vk" /></a>
-                    <a href={links.youtube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.youtube.image} alt="youtube" /></a>
-                    <a href={links.rutube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.rutube.image} alt="rubute" /></a>
+                    <a href={links.instagram.link}><img  style={{height: '1.7rem'}} src={links.instagram.image} alt="instagram" /></a>
+                    <a href={links.telegram.link}><img  style={{height: '1.7rem'}} src={links.telegram.image} alt="telegram" /></a>
+                    <a href={links.vk.link}><img  style={{height: '1.7rem'}} src={links.vk.image} alt="vk" /></a>
+                    <a href={links.youtube.link}><img  style={{height: '1.7rem'}} src={links.youtube.image} alt="youtube" /></a>
+                    <a href={links.rutube.link}><img  style={{height: '1.7rem'}} src={links.rutube.image} alt="rubute" /></a>
                   </div>
                   <div className='d-flex gap-3 align-items-center header__markets mx-2'>
-                    <a href={markets.wb.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.wb.imageSm} alt="wildberries" /></a>
-                    <a href={markets.ozon.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
-                    <a href={markets.yaMarket.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
+                    <a href={markets.wb.link}><img  style={{height: '1.7rem'}} src={markets.wb.imageSm} alt="wildberries" /></a>
+                    <a href={markets.ozon.link}><img  style={{height: '1.7rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
+                    <a href={markets.yaMarket.link}><img  style={{height: '1.7rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
                   </div>
                   <div className='d-flex flex-column justify-content-center desktop'>
                     <a className='link' href="tel:+74953637776">+7 (495) 363-77-76</a>
@@ -89,11 +89,11 @@ function Header({className='', showHeaderBgPosition = 0}){
             <div className="d-flex flex-column align-items-center justify-content-between gap-3">
               <a onClick={scrollToForm}><button onClick={onLinkClick} className="my-button w-100">Оставить заявку</button></a>
               <div className='d-flex gap-3'>
-                <a href={links.instagram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.instagram.image} alt="" /></a>
-                <a href={links.telegram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.telegram.image} alt="" /></a>
-                <a href={links.vk.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.vk.image} alt="" /></a>
-                <a href={links.youtube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.youtube.image} alt="" /></a>
-                <a href={links.rutube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.rutube.image} alt="" /></a>
+                <a href={links.instagram.link}><img  style={{height: '1.7rem'}} src={links.instagram.image} alt="" /></a>
+                <a href={links.telegram.link}><img  style={{height: '1.7rem'}} src={links.telegram.image} alt="" /></a>
+                <a href={links.vk.link}><img  style={{height: '1.7rem'}} src={links.vk.image} alt="" /></a>
+                <a href={links.youtube.link}><img  style={{height: '1.7rem'}} src={links.youtube.image} alt="" /></a>
+                <a href={links.rutube.link}><img  style={{height: '1.7rem'}} src={links.rutube.image} alt="" /></a>
               </div>
               <div className="header__markets">
                 <a href={markets.yaMarket.link} className="header__icon"><img src={markets.yaMarket.image} alt={markets.yaMarket.alt}/></a>
@@ -103,7 +103,7 @@ function Header({className='', showHeaderBgPosition = 0}){
               <ul className="header__contacts">
                 <a className="link" href="tel:+74953637776"><li>+7 (495) 363-77-76</li></a>
               </ul>
-              <a href="https://ventus-fresh.ru/"><img loading="lazy" src="/images/logo-dark.webp" alt="logo" className="header__logo"/></a>
+              <a href="https://ventus-fresh.ru/"><img  src="/images/logo-dark.webp" alt="logo" className="header__logo"/></a>
             </div>
           </nav>
         </div>
