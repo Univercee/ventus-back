@@ -45,9 +45,9 @@ function Advantages() {
       <div className='ticket showup w-100 mb-4 d-flex gap-4 section-content' style={{'--delay': '0.8s'}}>
         <div className='d-flex flex-column advantages__preview' style={{flex: '1 1 50%'}}>
             <div className='d-flex gap-3 align-items-center'>
-              <a href={markets.wb.link}><img loading="lazy" style={{height: '2.5rem'}} src={markets.wb.imageSm} alt="wildberries" /></a>
-              <a href={markets.ozon.link}><img loading="lazy" style={{height: '2.5rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
-              <a href={markets.yaMarket.link}><img loading="lazy" style={{height: '2.5rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
+              <a href={markets.wb.link}><img  style={{height: '2.5rem'}} src={markets.wb.imageSm} alt="wildberries" /></a>
+              <a href={markets.ozon.link}><img  style={{height: '2.5rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
+              <a href={markets.yaMarket.link}><img  style={{height: '2.5rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
             </div>
             <div className='flex-grow-1 d-flex align-items-center'>
               <img src="/images/product.webp" className='w-100'/>
