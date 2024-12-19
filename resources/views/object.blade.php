@@ -49,7 +49,7 @@ use Illuminate\Support\Facades\URL;
         <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
             <h1 itemprop="name"><?php echo $item["name"]; ?> - VENTUS OK 400</h1>
             <img src="{{env('APP_URL')}}/$item['image']" itemprop="contentUrl" />
-            <span itemprop="description"><?php echo $item["name"]; ?> - компания Ventus Fresh установила в здании вентиляционные клапаны в <?php echo $item["year"]; ?> году</span>
+            <p itemprop="description"><?php echo $item["name"]; ?> - компания Ventus Fresh установила в здании вентиляционные клапаны в <?php echo $item["year"]; ?> году</p>
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/object/index.js') }}"></script>

@@ -22,7 +22,7 @@
         <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
             <h1 itemprop="name">Новости - VENTUS OK 400</h1>
             <img src="{{env('APP_URL')}}/images/logo-dark.webp" itemprop="contentUrl" />
-            <span itemprop="description">Здесь вы можете найти полезную информацию о вентиляции помещений, вентиляционном клапане Ventus OK 400 и новости компании Ventus Fresh</span>
+            <p itemprop="description">Здесь вы можете найти полезную информацию о вентиляции помещений, вентиляционном клапане Ventus OK 400 и новости компании Ventus Fresh</p>
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/blog/index.js') }}"></script>

@@ -22,7 +22,7 @@
         <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
             <h1 itemprop="name">Контакты - Ventus OK 400</h1>
             <img src="{{env('APP_URL')}}/images/logo-dark.webp" itemprop="contentUrl" />
-            <span itemprop="description">Вы можете позвонить нам в рабочее время с 9:00 до 17:00 по телефону +74953637776, отправить письмо на почту info@ventus-fresh.ru или оставить заявку на сайте</span>
+            <p itemprop="description">Вы можете позвонить нам в рабочее время с 9:00 до 17:00 по телефону +74953637776, отправить письмо на почту info@ventus-fresh.ru или оставить заявку на сайте</p>
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/contacts/index.js') }}"></script>

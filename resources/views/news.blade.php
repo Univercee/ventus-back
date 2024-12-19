@@ -32,7 +32,7 @@ use Illuminate\Support\Facades\URL;
         <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
             <h1 itemprop="name"><?php echo $item["title"]; ?></h1>
             <img src="{{env('APP_URL')}}/storage/<?php echo $item["images"][0]; ?>" itemprop="contentUrl" />
-            <span itemprop="description">Новость Ventus Fresh от <?php echo date("d/m/Y", strtotime($item["created_at"])); ?> - <?php echo str_replace("\"", "'", $item["title"]); ?></span>
+            <p itemprop="description">Новость Ventus Fresh от <?php echo date("d/m/Y", strtotime($item["created_at"])); ?> - <?php echo str_replace("\"", "'", $item["title"]); ?></p>
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/news/index.js') }}"></script>
