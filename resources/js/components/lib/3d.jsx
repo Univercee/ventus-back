@@ -32,7 +32,7 @@ scene.add( hemiLight );
 
 
 const hdriLoader = new RGBELoader()
-hdriLoader.load( '3d/hdri.hdr', function ( texture ) {
+hdriLoader.load( '3d/background.hdr', function ( texture ) {
   envMap = pmremGenerator.fromEquirectangular( texture ).texture;
   texture.dispose(); 
   scene.environment = envMap

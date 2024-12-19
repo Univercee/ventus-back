@@ -4,27 +4,27 @@
 
       <div class="d-flex gap-4 footer__links justify-content-center">
         <ul class="d-flex flex-column">
-          <h2 class="footer__title">Компания</h2>
-          <a href="/about" class="footer__link"><li>О компании</li></a>
-          <a href="/contacts" class="footer__link"><li>Контакты</li></a>
-          <a href="/objects" class="footer__link"><li>Завершенные объекты</li></a>
-          <a href="/news" class="footer__link"><li>Новости</li></a>
-          <a href="/videos" class="footer__link"><li>Видео</li></a>
+          <li><h2 class="footer__title">Компания</h2></li>
+          <li><a href="/about" class="footer__link">О компании</a></li>
+          <li><a href="/contacts" class="footer__link">Контакты</a></li>
+          <li><a href="/objects" class="footer__link">Завершенные объекты</a></li>
+          <li><a href="/news" class="footer__link">Новости</a></li>
+          <li><a href="/videos" class="footer__link">Видео</a></li>
         </ul>
         <ul class="d-flex flex-column">
-          <h2 class="footer__title">Документы</h2>
-          <a target="_blank" href="/files/Instrukciya.pdf" class="footer__link"><li>Инструкция по установке</li></a>
-          <a target="_blank" href="/files/Pasport001-2024.pdf" class="footer__link"><li>Паспорт продукта</li></a>
-          <a target="_blank" href="/files/Patent.pdf" class="footer__link"><li>Евразийский патент</li></a>
-          <a target="_blank" href="/files/Primenenie pritochnogo okonnogo klapana Ventus OK-400.pdf" class="footer__link"><li>Отчет о применении</li></a>
-          <a target="_blank" href="/files/Protokol ispytanij.pdf" class="footer__link"><li>Протокол испытаний</li></a>
-          <a target="_blank" href="/files/Sertifikat.pdf" class="footer__link"><li>Сертификат</li></a>
-          <a target="_blank" href="/files/Buklet.pdf" class="footer__link"><li>Буклет</li></a>
+          <li><h2 class="footer__title">Документы</h2></li>
+          <li><a target="_blank" href="/files/Instrukciya.pdf" class="footer__link">Инструкция по установке</a></li>
+          <li><a target="_blank" href="/files/Pasport001-2024.pdf" class="footer__link">Паспорт продукта</a></li>
+          <li><a target="_blank" href="/files/Patent.pdf" class="footer__link">Евразийский патент</a></li>
+          <li><a target="_blank" href="/files/Primenenie pritochnogo okonnogo klapana Ventus OK-400.pdf" class="footer__link">Отчет о применении</a></li>
+          <li><a target="_blank" href="/files/Protokol ispytanij.pdf" class="footer__link">Протокол испытаний</a></li>
+          <li><a target="_blank" href="/files/Sertifikat.pdf" class="footer__link">Сертификат</a></li>
+          <li><a target="_blank" href="/files/Buklet.pdf" class="footer__link">Буклет</a></li>
         </ul>
         <ul class="d-flex flex-column">
-          <h2 class="footer__title">Контакты</h2>
-          <a href="tel:+74953637776" class="footer__link"><li>+7 (495) 363-77-76</li></a>
-          <a href="mailto:info@ventus-fresh.ru" class="footer__link"><li>info@ventus-fresh.ru</li></a>
+          <li><h2 class="footer__title">Контакты</h2></li>
+          <li><a href="tel:+74953637776" class="footer__link">+7 (495) 363-77-76</a></li>
+          <li><a href="mailto:info@ventus-fresh.ru" class="footer__link">info@ventus-fresh.ru</a></li>
         </ul>
       </div>
 
