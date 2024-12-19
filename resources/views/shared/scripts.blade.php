@@ -3,10 +3,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <link rel="icon" href="{{env('APP_URL')}}/favicon.ico" type="image/x-icon">
-<link href="{{ mix('/build/css/index.css') }}" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<link rel="stylesheet" href="{{ mix('/build/css/index.css') }}">
 
 <noscript><link rel="stylesheet" href="styles.css"></noscript>
-<noscript><link rel="stylesheet" href="{{ mix('/build/css/index.css') }}"></noscript>
 
 @if (env('APP_ENV')=='production')
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-35B0QZ2260"></script>
