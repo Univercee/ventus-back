@@ -65,7 +65,11 @@ function Component({number, isFirst = false, isLast = false, Slide, slideHeight,
     <>
       <div ref={ref} className='position-relative'>
         {animationProgress>0 && <div style={{top: 0, height: 'calc(100dvh - 8rem)'}}>
-          <Slide progress={animationProgress} gltf={gltf}></Slide>
+          <Slide
+            progress={animationProgress}
+            gltf={gltf}
+            slideHeight={slideHeight}
+          ></Slide>
         </div>}
       </div>
     </>

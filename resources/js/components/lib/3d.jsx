@@ -60,6 +60,7 @@ function Component({gltf, animationContainerHeight}){
   }, [])
 
   useEffect(()=>{
+    if(!gltf) return
     const _model = gltf.scene;
     const calizStella_mat = new THREE.MeshPhysicalMaterial({
       metalness: .99,
@@ -96,7 +97,7 @@ function Component({gltf, animationContainerHeight}){
     setAction(_action)
     setMixer(_mixer)
     setCamera(gltf.cameras[0])
-  }, [])
+  }, [gltf])
 
   useEffect(()=>{
     onResize()

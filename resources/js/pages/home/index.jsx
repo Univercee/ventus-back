@@ -25,7 +25,6 @@ gltfLoader.setDRACOLoader(dracoLoader)
 
 function Page(){
   const [gltf, setGltf] = useState(null)
-  const [showHeader, setShowHeader] = useState(true)
   const [showHeaderBgPosition, setShowHeaderBgPosition] = useState(0)
   
   useEffect(()=>{
@@ -42,19 +41,17 @@ function Page(){
   }
 
   return (
-    <>
-      {gltf && <>    
-        {showHeader && <Header className='appear' showHeaderBgPosition={showHeaderBgPosition}></Header>}
-        <main style={{paddingTop: 0}}>
-          <Preview gltf={gltf} setShowHeaderBgPosition={setShowHeaderBgPosition}></Preview>
-          <Advantages></Advantages>
-          <Colors></Colors>
-          <Service></Service>
-          <Partners></Partners>
-          <Documents></Documents>
-          <Form></Form>
-        </main>
-      </>}
+    <> 
+      <Header className='appear' showHeaderBgPosition={showHeaderBgPosition}></Header>
+      <main style={{paddingTop: 0}}>
+        <Preview gltf={gltf} setShowHeaderBgPosition={setShowHeaderBgPosition}></Preview>
+        <Advantages></Advantages>
+        <Colors></Colors>
+        <Service></Service>
+        <Partners></Partners>
+        <Documents></Documents>
+        <Form></Form>
+      </main>
     </>
   )
 }
