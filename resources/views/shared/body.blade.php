@@ -1,4 +1,4 @@
-<div id="root"></div>
+<div id="root" style="min-height: 100dvh;">Идет загрузка...</div>
 @include('shared.footer')
 @if (env('APP_ENV')=='production')
     <noscript><div><img src="https://mc.yandex.ru/watch/97650487" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
