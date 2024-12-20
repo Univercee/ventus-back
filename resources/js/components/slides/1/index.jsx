@@ -6,7 +6,6 @@ import './index.scss'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from 'swiper/modules';
 import { useEffect, useState } from 'react';
-import { MeshPhysicalMaterial } from 'three';
 
 const isMobile = window.innerWidth < 768
 
@@ -28,16 +27,6 @@ const INFO = [
     src: "/images/preview/_close.png"
   }
 ]
-
-const SILDES_DETAILS = ['', 'Inner', 'Controller', 'Filter', 'Outer']
-
-const material = new MeshPhysicalMaterial({
-  metalness: .99,
-  roughness: .1,
-  envMapIntensity: .1,
-  transparent: true,
-  opacity: .1,
-})
 
 
 function Component({progress, gltf}){
