@@ -23,7 +23,11 @@
         @include('shared.scripts')
     </head>
     <body>
+        <div style="position: absolute; width: 100%; height: 500vh;">
+            <div id="model-container" style="position: sticky; top:0; width: 100%; height: 100vh;"></div>
+        </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/home/index.js') }}"></script>
+        <script src="{{ mix('/build/js/home/model.js') }}"></script>
     </body>
 </html>

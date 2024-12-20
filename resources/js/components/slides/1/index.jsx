@@ -45,33 +45,8 @@ function Component({progress, gltf}){
   const [swiper, setSwiper] = useState(null);
 
   useEffect(()=>{
-    if(progress <=0.3){
-      if(swiper) slideTo(0)
-      else {
-        deselectDetail('not_existing_detail_name')
-      }
-    }
-    
+    if(progress <=0.3 && swiper) slideTo(0)
   }, [progress])
-
-  function selectDetail(name){
-    gltf.scene.traverse(child => {
-      if(!child.name.includes(name) && child.isMesh) child.material = material
-    })
-  }
-
-  function deselectDetail(name){
-    gltf.scene.traverse(child => {
-      if(!child.name.includes(name) && child.isMesh) child.material = child.userData.originalMaterial
-    })
-  }
-
-  function onSlideChange(e){
-    const slideIndex = e.activeIndex
-    const prevIndex = e.previousIndex
-    if(prevIndex >= 0) deselectDetail(SILDES_DETAILS[prevIndex])
-    selectDetail(SILDES_DETAILS[slideIndex])
-  }
 
   function slideTo(index){
     if(swiper) swiper.slideTo(index)
@@ -80,11 +55,11 @@ function Component({progress, gltf}){
   return (
     <div className='slide1' style={{'--progress': progress}}>
       {!isMobile && <div className='slide1__grid'>
-        <div className='slide1__grid__item' onMouseEnter={()=>{selectDetail('Inner')}} onMouseLeave={()=>{deselectDetail('Inner')}}>
+        <div className='slide1__grid__item'>
           <h5>Внутренняя решетка</h5>
           <p>Служит для направления воздушного потока в помещении. Позволяет избежать попадания посторонних предметов и равномерно распределить свежий воздух.</p>
         </div>
-        <div className='slide1__grid__item' onMouseEnter={()=>{selectDetail('Controller')}} onMouseLeave={()=>{deselectDetail('Controller')}}>
+        <div className='slide1__grid__item'>
           <h5>Регулятор подачи воздуха</h5>
           <p>Имеет четыре режимами работы —&nbsp;
             {INFO.map((el, i) => (
@@ -100,11 +75,11 @@ function Component({progress, gltf}){
             ))}
           </p>
         </div>
-        <div className='slide1__grid__item' onMouseEnter={()=>{selectDetail('Filter')}} onMouseLeave={()=>{deselectDetail('Filter')}}>
+        <div className='slide1__grid__item'>
           <h5>Фильтр из пенополиуретана</h5>
           <p>Очищает поступающий воздух от мелких загрязнений, таких как пыль, грязь и пыльца. Обеспечивает высокую степень фильтрации, что особенно важно для людей, страдающих аллергиями.</p>
         </div>
-        <div className='slide1__grid__item' onMouseEnter={()=>{selectDetail('Outer')}} onMouseLeave={()=>{deselectDetail('Outer')}}>
+        <div className='slide1__grid__item'>
           <h5>Наружный козырек</h5>
           <p>Разбивает и отражает звуковые волны, уменьшая шум от улицы, а также оберегает от попадания дождя, снега и насекомых в помещение. </p>
         </div>
@@ -113,7 +88,6 @@ function Component({progress, gltf}){
       {isMobile && <Swiper
           className='slide1__swiper'
           onSwiper={setSwiper}
-          onSlideChange={onSlideChange}
           slidesPerView={1}
           spaceBetween={30}
           modules={[Pagination]}

@@ -7,46 +7,17 @@ import Partners from '@components/sections/partners'
 import Documents from '@components/sections/documents'
 import Form from '@components/sections/form'
 import ReactDOM from 'react-dom/client';
-import { useEffect, useState } from 'react'
-import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader'
-import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader'
-
-//path
-const isMobile = window.innerWidth < 768
-const modelPath = isMobile?'3d/model_mobile.glb':'3d/model.glb'
-
-//loaders
-const dracoLoader = new DRACOLoader();
-const gltfLoader = new GLTFLoader();
-dracoLoader.setDecoderConfig({ type: 'js' });
-dracoLoader.setDecoderPath('3d/');
-gltfLoader.setDRACOLoader(dracoLoader)
+import { useState } from 'react'
 
 
 function Page(){
-  const [gltf, setGltf] = useState(null)
   const [showHeaderBgPosition, setShowHeaderBgPosition] = useState(0)
-  
-  useEffect(()=>{
-    loadModel()
-    const rootSSR = document.getElementById('root-ssr')
-    document.body.removeChild(rootSSR)
-  }, [])
-
-  function loadModel(){
-    gltfLoader.load(
-      modelPath,
-      (_gltf)=>{
-        setGltf(_gltf)
-      },
-    )
-  }
 
   return (
     <> 
       <Header className='appear' showHeaderBgPosition={showHeaderBgPosition}></Header>
       <main style={{paddingTop: 0}}>
-        <Preview gltf={gltf} setShowHeaderBgPosition={setShowHeaderBgPosition}></Preview>
+        <Preview setShowHeaderBgPosition={setShowHeaderBgPosition}></Preview>
         <Advantages></Advantages>
         <Colors></Colors>
         <Service></Service>

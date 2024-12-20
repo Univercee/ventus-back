@@ -140,10 +140,7 @@ function Component({gltf, animationContainerHeight}){
 
   return <>
     {!error && <>
-      <div className={`model__viewport`}>
-        <div ref={ref} className='model__viewport-model' style={{'--color': 'white'}}></div>
-      </div>
-      <div className={`mask model__mask`}></div>
+      <div ref={ref} className='model__viewport' style={{'--color': 'white'}}></div>
     </>}
   </>
 }
