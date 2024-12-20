@@ -29,6 +29,8 @@ function Page(){
   
   useEffect(()=>{
     loadModel()
+    const rootSSR = document.getElementById('root-ssr')
+    document.body.removeChild(rootSSR)
   }, [])
 
   function loadModel(){
