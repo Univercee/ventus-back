@@ -16,7 +16,7 @@
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/private-policy" />
         <link rel="stylesheet" href="{{ mix('/build/js/policy/index.css') }}">
-        @include('shared.scripts')
+        @include('shared.styles')
     </head>
     <body>
         @include('shared.body')

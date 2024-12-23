@@ -15,8 +15,8 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/contacts" />
-        @include('shared.scripts')
         <link rel="stylesheet" href="{{ mix('/build/js/contacts/index.css') }}">
+        @include('shared.styles')
     </head>
     <body>
         <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
