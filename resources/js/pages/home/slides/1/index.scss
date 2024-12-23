@@ -22,7 +22,10 @@
 
   &__swiper {
     overflow: visible;
+    border-radius: .75rem;
     &__slide {
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+      background: whitesmoke;
       border-radius: .75rem;
       backdrop-filter: blur(10px);
       padding: 1rem;
