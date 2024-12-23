@@ -1,6 +1,6 @@
 import Section from '@layout/section'
 import partners from '@data/partners.json'
-import FormModal from '@components/lib/form-modal'
+import FormModal from '@components/form-modal'
 import { useState } from 'react'
 
 function Partners() {

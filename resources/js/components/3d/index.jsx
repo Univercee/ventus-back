@@ -1,5 +1,5 @@
 import ReactDOM from 'react-dom/client';
-import Scene from '@components/lib/3d/scene.jsx'
+import Scene from '@components/3d/scene.jsx'
 import { DRACOLoader } from '@three/loaders/DRACOLoader'
 import { GLTFLoader } from '@three/loaders/GLTFLoader'
 import { useEffect, useState } from 'react';

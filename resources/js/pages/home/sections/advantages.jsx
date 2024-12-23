@@ -1,8 +1,8 @@
 import Section from '@layout/section'
-import Card from '@components/lib/card';
-import Row from '@components/lib/row'
+import Card from '@components/card';
+import Row from '@components/row'
 import markets from '@data/markets.json'
-import FormModal from '@components/lib/form-modal'
+import FormModal from '@components/form-modal'
 import { useState } from 'react';
 
 function Advantages() {

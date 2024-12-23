@@ -1,5 +1,5 @@
 import Section from '@layout/section'
-import Modal from '@components/lib/modal';
+import Modal from '@components/modal';
 
 function Complectation() {
   return (

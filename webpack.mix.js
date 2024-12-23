@@ -29,7 +29,7 @@ mix.setPublicPath('public/')
   .sass('resources/js/pages/videos/index.scss', 'build/js/videos')
   .sass('resources/css/index.scss', 'build/css/')
   .sass('resources/css/fonts.scss', 'build/css/')
-  .js('resources/js/components/lib/3d/index.jsx', 'build/js/home/model.js')
+  .js('resources/js/components/3d/index.jsx', 'build/js/home/model.js')
   .alias({
     '~bootstrap': path.resolve(__dirname, 'node_modules/bootstrap'),
     '~fonts': path.resolve(__dirname, 'resources/fonts'),

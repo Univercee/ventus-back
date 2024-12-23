@@ -1,6 +1,6 @@
 import Section from '@layout/section'
-import Loader from '@components/lib/loader'
-import Check from '@components/lib/check';
+import Loader from '@components/loader'
+import Check from '@components/check';
 import { useEffect, useState } from 'react';
 import PhoneInput from 'react-phone-input-2'
 import axios from 'axios';

@@ -1,7 +1,7 @@
 import Section from '@layout/section';
-import ScrollAnimation from '@components/lib/scroll-animation'
-import Slide0 from '@components/slides/0'
-import Slide1 from '@components/slides/1'
+import ScrollAnimation from '@components/scroll-animation'
+import Slide0 from '@pages/home/slides/0'
+import Slide1 from '@pages/home/slides/1'
 import { useEffect } from 'react';
 
 const SLIDES = [Slide0, Slide1]

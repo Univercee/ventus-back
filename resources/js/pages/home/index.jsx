@@ -1,11 +1,11 @@
 import Header from '@layout/header'
-import Preview from '@components/sections/preview'
-import Advantages from '@components/sections/advantages'
-import Colors from '@components/sections/colors'
-import Service from '@components/sections/service'
-import Partners from '@components/sections/partners'
-import Documents from '@components/sections/documents'
-import Form from '@components/sections/form'
+import Preview from '@pages/home/sections/preview'
+import Advantages from '@pages/home/sections/advantages'
+import Colors from '@pages/home/sections/colors'
+import Service from '@pages/home/sections/service'
+import Partners from '@pages/home/sections/partners'
+import Documents from '@pages/home/sections/documents'
+import Form from '@pages/home/sections/form'
 import ReactDOM from 'react-dom/client';
 import { useState } from 'react'
 
