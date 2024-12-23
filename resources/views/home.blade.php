@@ -20,7 +20,7 @@
         <noscript>
             <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
         </noscript>
-        @include('shared.scripts')
+        @include('shared.styles')
     </head>
     <body>
         <div style="position: absolute; width: 100%; height: 500svh;">
@@ -28,6 +28,6 @@
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/home/index.js') }}"></script>
-        <script src="{{ mix('/build/js/home/model.js') }}"></script>
+        <script defer src="{{ mix('/build/js/home/model.js') }}"></script>
     </body>
 </html>

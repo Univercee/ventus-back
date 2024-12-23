@@ -25,8 +25,8 @@ use Illuminate\Support\Facades\URL;
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/blog/<?php echo $id; ?>" />
-        @include('shared.scripts')
         <link rel="stylesheet" href="{{ mix('/build/js/news/index.css') }}">
+        @include('shared.styles')
     </head>
     <body>
         <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">

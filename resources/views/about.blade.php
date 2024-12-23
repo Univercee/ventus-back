@@ -16,7 +16,7 @@
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/about" />
         <link rel="stylesheet" href="{{ mix('/build/js/about/index.css') }}">
-        @include('shared.scripts')
+        @include('shared.styles')
     </head>
     <body>
         <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
