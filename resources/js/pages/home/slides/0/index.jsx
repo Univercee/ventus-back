@@ -1,10 +1,9 @@
 import './index.scss'
 
 function Component({progress, gltf}){
-  function scrollToSection(id, offset){
+  function scrollToSection(id){
     const el = document.getElementById(id)
-    const y = el.getBoundingClientRect().top + window.scrollY - offset;
-    window.scrollTo(0, y)
+    el.scrollIntoView()
   }
 
   return (
@@ -22,12 +21,12 @@ function Component({progress, gltf}){
           <span className='color-blue-dark'>Ventus OK 400</span>
         </h1>
         <ul className='fast-link-wrapper'>
-          <li><a onClick={()=>{scrollToSection('fast-link-documents', 120)}} className='fast-link'>Документация</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-service', 120)}} className='fast-link'>Установка</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-advantages', 350)}} className='fast-link'>Характеристики</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-colors', 120)}} className='fast-link'>Цвета</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-partners', 120)}} className='fast-link'>Партнеры</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-form', 120)}} className='fast-link'>Оставить заявку</a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-documents')}} className='fast-link'>Документация</a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-service')}} className='fast-link'>Установка</a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-advantages')}} className='fast-link'>Характеристики</a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-colors')}} className='fast-link'>Цвета</a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-partners')}} className='fast-link'>Партнеры</a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-form')}} className='fast-link'>Оставить заявку</a></li>
         </ul>
         <div className='slide0__grid'>
           <div className='slide0__grid__item'>

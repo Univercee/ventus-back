@@ -38,7 +38,9 @@ function Partners() {
       <h2 className='mb-4 text-center' id='fast-link-partners'>Наши партнеры</h2>
       <div className='section-content flex-column align-items-center gap-5'>
         <div className='section-content'>
-          <img loading="lazy" className='w-50 align-self-center mb-3' src="/images/partnership.webp" alt="" />
+          <div style={{aspectRatio: '1.4/1', flexShrink: 0}} className='w-50 align-self-center mb-3'>
+            <img loading="lazy"  src="/images/partnership.webp" className='w-100' alt="Партнерство" />
+          </div>          
           <div className='d-flex flex-column align-items-center'>
             <p>
               Мы уверены, что благодаря нашим партнерам, мы сможем продолжать предоставлять высококачественные услуги и решения, которые соответствуют самым высоким стандартам качества. Мы высоко ценим их поддержку и надеемся на дальнейшее совместное развитие!
