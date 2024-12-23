@@ -1,12 +1,10 @@
-import { RGBELoader } from '@three/loaders/RGBELoader.js';
 import { useEffect, useRef, useState } from 'react';
-import { ACESFilmicToneMapping, AnimationMixer, Clock, DoubleSide, HemisphereLight, MeshPhysicalMaterial, PCFSoftShadowMap, PMREMGenerator, Scene, WebGLRenderer } from '@three/src/Three';
+import { CubeTextureLoader, AnimationMixer, Clock, DoubleSide, HemisphereLight, MeshPhysicalMaterial, PCFSoftShadowMap, Scene, WebGLRenderer } from '@three/src/Three';
 
 //consts
 const clock = new Clock();
 
 //
-let envMap;
 let error = false
 
 //renderer
@@ -16,13 +14,10 @@ renderer.setClearColor(0xdddddd)
 renderer.setSize( window.innerWidth, window.outerHeight );
 renderer.shadowMap.enabled = true
 renderer.shadowMap.type = PCFSoftShadowMap
-renderer.toneMapping = ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.1
 renderer.outputColorSpace = "srgb"
 
 //scene
 const scene = new Scene();
-const pmremGenerator = new PMREMGenerator( renderer );
 
 const hemiLight = new HemisphereLight( 0xffffff, 0xffffff, 0.6 );
 hemiLight.color.setHSL( 0.6, 0.75, 0.5 );
@@ -30,14 +25,17 @@ hemiLight.groundColor.setHSL( 0.095, 0.5, 0.5 );
 hemiLight.position.set( 0, 500, 0 );
 scene.add( hemiLight );
 
-
-const hdriLoader = new RGBELoader()
-hdriLoader.load( '3d/background.hdr', function ( texture ) {
-  envMap = pmremGenerator.fromEquirectangular( texture ).texture;
-  texture.dispose(); 
-  scene.environment = envMap
-  scene.background = envMap
-} );
+const cubemap = new CubeTextureLoader()
+.setPath( '3d/cubemap/' )
+.load( [
+      'px.jpg',
+      'nx.jpg',
+      'py.jpg',
+      'ny.jpg',
+      'pz.jpg',
+      'nz.jpg'
+    ] );
+scene.background = cubemap
 
 
 
@@ -65,7 +63,7 @@ function Component({gltf, animationContainerHeight}){
     const calizStella_mat = new MeshPhysicalMaterial({
       metalness: .99,
       roughness: .1,
-      envMap: envMap,
+      envMap: cubemap,
       envMapIntensity: .1,
       transparent: true,
       opacity: .1,
@@ -81,6 +79,7 @@ function Component({gltf, animationContainerHeight}){
       }
       if(child.isMesh){
         child.receiveShadow = true;
+        child.material.envMap = cubemap
         if(!child.name.includes('Filter')) child.material.alphaTest = true
         if(child.name.includes('Glass')){
           child.material = calizStella_mat
