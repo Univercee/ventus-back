@@ -1,7 +1,7 @@
 import Header from '@layout/header'
 import Section from '@layout/section'
-import Loader from '@components/lib/loader'
-import Check from '@components/lib/check';
+import Loader from '@components/loader'
+import Check from '@components/check';
 import distributors from '@data/distributors.json'
 import agents from '@data/agents.json'
 import { useEffect, useRef, useState } from 'react'

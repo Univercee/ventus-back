@@ -2,7 +2,7 @@
 @import '~bootstrap/scss/mixins';
 @import '~bootstrap/scss/functions';
 @import '~bootstrap/scss/variables';
-@import '../../lib/row/index.scss';
+@import '@components/row/index.scss';
 
 .news {
   display: flex;

@@ -27,7 +27,6 @@
   left: 0;
 
   &__container {
-    background-color: rgba($color: #000000, $alpha: .35);
     width: 100vw !important;
     max-width: 100vw !important;
     margin: 0 !important;
@@ -56,85 +55,15 @@
 
 .model {
   &__mask {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: rgba($color: #000000, $alpha: 0) !important;
-    anchor-name: --viewport-mask;
-    z-index: 12 !important;
-  }
-
-  &__container {
-    width: 100% !important;
-    max-width: 100% !important;
-    background-color: #555;
-    padding: 0 !important;
-    margin: 0 !important;
-  }
-
-  &__wrapper {
-    padding: 0 !important;
-    margin: 0 !important;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    width: 100vw;
-    height: 100vh;
+    background-color: rgba($color: #ffffff, $alpha: 0) !important;
+    z-index: 13 !important;
   }
 
   &__viewport {
     z-index: 12;
-    display: flex;
-    align-items: center;
-    justify-content: center;
     width: 100%;
     height: 100%;
     overflow: hidden;
-    anchor-name: --viewport;
-
-    &.fullscreen {
-      z-index: 101;
-      position: fixed;
-      top: 0;
-      left: 0;
-    }
-  }
-
-  &__viewport-model {
-    anchor-name: --viewport-model;
-  }
-
-  &__ui {
-    position: absolute;
-    display: flex;
-    gap: .5rem;
-    position-anchor: --viewport-model;
-    right: 1.5rem;
-    top: 5.5rem;
-    width: max-content;
-    height: 42px;
-    z-index: 13;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-
-
-    &.fullscreen {
-      position-anchor: --viewport !important;
-      top: .5rem;
-      right: .5rem;
-      z-index: 103;
-      // width: 126px;
-      position: fixed;
-    }
-
-    &__btn {
-      cursor: pointer;
-      
-      path {
-        stroke: black;
-      }
-    }
   }
 }
 

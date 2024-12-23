@@ -1,6 +1,6 @@
 import Section from '@layout/section'
-import Loader from '@components/lib/loader'
-import Check from '@components/lib/check';
+import Loader from '@components/loader'
+import Check from '@components/check';
 import { useEffect, useState } from 'react';
 import PhoneInput from 'react-phone-input-2'
 import axios from 'axios';
@@ -71,7 +71,7 @@ function Form() {
       <p className='text-center desktop mb-3'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
       <div className='w-100 section-content flex-row-reverse align-items-start'>
         <div className='w-50 mb-4 d-flex flex-column justify-content-center align-items-center'>
-          <img style={{maxWidth: 'min(100%, 35rem)', aspectRatio: '1/1'}} src="/images/20943659.webp" alt="" />
+          <img loading="lazy" style={{maxWidth: 'min(100%, 35rem)', aspectRatio: '1/1'}} src="/images/20943659.webp" alt="" />
           <p className='text-center mobile tablet'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
         </div>
         <form className='my-form w-50' action="" id='form-element'>

@@ -1,6 +1,6 @@
 import Section from '@layout/section'
 import partners from '@data/partners.json'
-import FormModal from '@components/lib/form-modal'
+import FormModal from '@components/form-modal'
 import { useState } from 'react'
 
 function Partners() {
@@ -21,7 +21,7 @@ function Partners() {
         let img = <img src="" alt="" />
         
         if(i*columns+j < partners.length){
-          img = <img src={partners[i*columns+j]["image"]} style={{transform: `scale(${partners[i*columns+j]["scale"]})`}} alt={partners[i*columns+j]["link"]} />
+          img = <img loading="lazy" src={partners[i*columns+j]["image"]} style={{transform: `scale(${partners[i*columns+j]["scale"]})`}} alt={partners[i*columns+j]["link"]} />
         }
         else return grid
         grid.push(<a href={partners[i*columns+j]["link"]} target='_blank' key={i*columns+j} className={`partners__table__logo ${j==0?'first-column':''} ${j==columns-1?'last-column':''} ${i==0?'first-row':''} ${i==rows-1?'last-row':''}`}>
@@ -38,7 +38,7 @@ function Partners() {
       <h2 className='mb-4 text-center' id='fast-link-partners'>Наши партнеры</h2>
       <div className='section-content flex-column align-items-center gap-5'>
         <div className='section-content'>
-          <img className='w-50 align-self-center mb-3' src="/images/partnership.webp" alt="" />
+          <img loading="lazy" className='w-50 align-self-center mb-3' src="/images/partnership.webp" alt="" />
           <div className='d-flex flex-column align-items-center'>
             <p>
               Мы уверены, что благодаря нашим партнерам, мы сможем продолжать предоставлять высококачественные услуги и решения, которые соответствуют самым высоким стандартам качества. Мы высоко ценим их поддержку и надеемся на дальнейшее совместное развитие!

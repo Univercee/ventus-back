@@ -3,7 +3,7 @@ import './index.scss'
 import { useEffect, useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { fetchCategories } from '@libs/store/features/categories'
-import CategoriesSkeleton from '@components/blog/skeletons/categories'
+import CategoriesSkeleton from '@pages/blog/skeletons/categories'
 
 function Component({setter, noactive=false}){
   const categories = useSelector(state => state.categories.data)

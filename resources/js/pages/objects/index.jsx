@@ -1,7 +1,7 @@
 import Header from '@layout/header'
 import Section from '@layout/section'
 import objects from '@data/objects.json'
-import ObjectCard from '@components/objects/card'
+import ObjectCard from '@pages/objects/card'
 import ReactDOM from 'react-dom/client';
 import './index.scss'
 

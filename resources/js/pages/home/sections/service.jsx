@@ -10,7 +10,7 @@ function Service() {
       <h2 id='fast-link-service'>Сервисный центр</h2>
       <div className='d-flex align-items-center section-content flex-row-reverse'>
         <div className='w-50 p-3 d-flex justify-content-center align-items-center'>
-          <img  className='w-100' src="/images/windows-doors-services-abstract-concept.webp" alt="" />
+          <img loading="lazy" className='w-100' src="/images/windows-doors-services-abstract-concept.webp" alt="" />
         </div>
         <div className='w-50 d-flex gap-4 justify-content-center flex-column'>
           <div className='d-flex gap-3 flex-column'>
@@ -22,7 +22,7 @@ function Service() {
                   <a className='link' href='tel:+74957891134' style={{textTransform: 'uppercase', width: 'max-content'}}>+7 (495) 789-11-34</a>
                 </div>
                 <a style={{width: 'max-content'}} href='https://remontokonmoscow.ru/' target='_blank'>
-                  <img  className='mt-2' style={{width: '10rem'}} src="/images/partners/moskowsky_service.svg" alt="Московский оконный сервис" />
+                  <img loading="lazy" className='mt-2' style={{width: '10rem'}} src="/images/partners/moskowsky_service.svg" alt="Московский оконный сервис" />
                 </a>
               </div>
             </div>

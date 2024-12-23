@@ -1,30 +1,30 @@
-import * as THREE from 'three';
-import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
+import { RGBELoader } from '@three/loaders/RGBELoader.js';
 import { useEffect, useRef, useState } from 'react';
+import { ACESFilmicToneMapping, AnimationMixer, Clock, DoubleSide, HemisphereLight, MeshPhysicalMaterial, PCFSoftShadowMap, PMREMGenerator, Scene, WebGLRenderer } from '@three/src/Three';
 
 //consts
-const clock = new THREE.Clock();
+const clock = new Clock();
 
 //
 let envMap;
 let error = false
 
 //renderer
-const renderer = new THREE.WebGLRenderer( { antialias: true, alpha: true } );
+const renderer = new WebGLRenderer( { antialias: true, alpha: true } );
 renderer.setPixelRatio( 1 );
 renderer.setClearColor(0xdddddd)
 renderer.setSize( window.innerWidth, window.outerHeight );
 renderer.shadowMap.enabled = true
-renderer.shadowMap.type = THREE.PCFSoftShadowMap
-renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.shadowMap.type = PCFSoftShadowMap
+renderer.toneMapping = ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.1
 renderer.outputColorSpace = "srgb"
 
 //scene
-const scene = new THREE.Scene();
-const pmremGenerator = new THREE.PMREMGenerator( renderer );
+const scene = new Scene();
+const pmremGenerator = new PMREMGenerator( renderer );
 
-const hemiLight = new THREE.HemisphereLight( 0xffffff, 0xffffff, 0.6 );
+const hemiLight = new HemisphereLight( 0xffffff, 0xffffff, 0.6 );
 hemiLight.color.setHSL( 0.6, 0.75, 0.5 );
 hemiLight.groundColor.setHSL( 0.095, 0.5, 0.5 );
 hemiLight.position.set( 0, 500, 0 );
@@ -62,14 +62,14 @@ function Component({gltf, animationContainerHeight}){
   useEffect(()=>{
     if(!gltf) return
     const _model = gltf.scene;
-    const calizStella_mat = new THREE.MeshPhysicalMaterial({
+    const calizStella_mat = new MeshPhysicalMaterial({
       metalness: .99,
       roughness: .1,
       envMap: envMap,
       envMapIntensity: .1,
       transparent: true,
       opacity: .1,
-      side: THREE.DoubleSide,
+      side: DoubleSide,
     })
     _model.traverse(child => {
       child.castShadow = true
@@ -89,7 +89,7 @@ function Component({gltf, animationContainerHeight}){
       child.userData.originalMaterial = child.material 
     })
 
-    const _mixer = new THREE.AnimationMixer(gltf.scene)
+    const _mixer = new AnimationMixer(gltf.scene)
     const _action = _mixer.clipAction(gltf.animations[0])
     _action.play()
     _action.paused = true
@@ -140,10 +140,7 @@ function Component({gltf, animationContainerHeight}){
 
   return <>
     {!error && <>
-      <div className={`model__viewport`}>
-        <div ref={ref} className='model__viewport-model' style={{'--color': 'white'}}></div>
-      </div>
-      <div className={`mask model__mask`}></div>
+      <div ref={ref} className='model__viewport' style={{'--color': 'white'}}></div>
     </>}
   </>
 }

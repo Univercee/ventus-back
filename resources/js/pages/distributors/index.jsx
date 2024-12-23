@@ -1,7 +1,7 @@
 import Header from '@layout/header'
 import Section from '@layout/section'
-import Record from '@components/lib/row'
-import Copy from '@components/lib/copy'
+import Record from '@components/row'
+import Copy from '@components/copy'
 import distributors from '@data/distributors.json'
 import { useEffect, useState } from 'react'
 import ReactDOM from 'react-dom/client';

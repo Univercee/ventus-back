@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Section from '@layout/section'
-import FormModal from '@components/lib/form-modal'
-import ColorPicker from '@components/lib/color-picker';
+import FormModal from '@components/form-modal'
+import ColorPicker from '@components/color-picker';
 
 function Colors() {
   const [color, setColor] = useState(0)

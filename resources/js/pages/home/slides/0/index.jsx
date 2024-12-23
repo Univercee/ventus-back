@@ -1,4 +1,3 @@
-import MouseScroll from '@components/lib/mouse-scroll'
 import './index.scss'
 
 function Component({progress, gltf}){
@@ -32,19 +31,19 @@ function Component({progress, gltf}){
         </ul>
         <div className='slide0__grid'>
           <div className='slide0__grid__item'>
-            <img src="/images/preview/1.webp" alt="" />
+            <img loading='lazy' src="/images/preview/1.webp" alt="" />
             <h5>Против<br /> духоты<br /> в помещении</h5>
           </div>
           <div className='slide0__grid__item'>
-            <img src="/images/preview/2.webp" alt="" />
+            <img loading='lazy' src="/images/preview/2.webp" alt="" />
             <h5>Против<br /> уличного<br /> шума</h5>
           </div>
           <div className='slide0__grid__item'>
-            <img src="/images/preview/3.webp" alt="" />
+            <img loading='lazy' src="/images/preview/3.webp" alt="" />
             <h5>Против<br /> открытых<br /> сквозняков</h5>
           </div>
           <div className='slide0__grid__item'>
-            <img src="/images/preview/4.webp" alt="" />
+            <img loading='lazy' src="/images/preview/4.webp" alt="" />
             <h5>Против<br /> аллергенов<br /> и пыльцы</h5>
           </div>
         </div>
