@@ -1,5 +1,6 @@
 let path = require('path')
 let mix = require('laravel-mix');
+const OptimizeThreeWebpackPlugin = require('@vxna/optimize-three-webpack-plugin');
 
 mix.setPublicPath('public/')
   .js('resources/js/pages/about/index.jsx', 'build/js/about').react()
@@ -27,6 +28,8 @@ mix.setPublicPath('public/')
   .js('resources/js/pages/videos/index.jsx', 'build/js/videos').react()
   .sass('resources/js/pages/videos/index.scss', 'build/js/videos')
   .sass('resources/css/index.scss', 'build/css/')
+  .sass('resources/css/fonts.scss', 'build/css/')
+  .js('resources/js/components/lib/3d/index.jsx', 'build/js/home/model.js')
   .alias({
     '~bootstrap': path.resolve(__dirname, 'node_modules/bootstrap'),
     '~fonts': path.resolve(__dirname, 'resources/fonts'),
@@ -40,11 +43,13 @@ mix.setPublicPath('public/')
   })
   .options({
     hmrOptions: {
-      host: '172.16.153.162',
+      host: '172.16.153.176',
       port: 8000
     }
   })
   .webpackConfig({
+    plugins: [new OptimizeThreeWebpackPlugin()],
+    // mode: 'production',
     devServer: {
       proxy: {
           '*': 'http://localhost:8000'

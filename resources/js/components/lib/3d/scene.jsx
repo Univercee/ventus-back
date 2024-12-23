@@ -1,6 +1,6 @@
-import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
+import { RGBELoader } from '@three/loaders/RGBELoader.js';
 import { useEffect, useRef, useState } from 'react';
-import { ACESFilmicToneMapping, AnimationMixer, Clock, DoubleSide, HemisphereLight, MeshPhysicalMaterial, PCFSoftShadowMap, PMREMGenerator, Scene, WebGLRenderer } from 'three';
+import { ACESFilmicToneMapping, AnimationMixer, Clock, DoubleSide, HemisphereLight, MeshPhysicalMaterial, PCFSoftShadowMap, PMREMGenerator, Scene, WebGLRenderer } from '@three/src/Three';
 
 //consts
 const clock = new Clock();
