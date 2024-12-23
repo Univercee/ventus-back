@@ -36,5 +36,6 @@ use Illuminate\Support\Facades\URL;
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/news/index.js') }}"></script>
+        @include('shared.scripts')
     </body>
 </html>

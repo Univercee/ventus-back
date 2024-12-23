@@ -28,6 +28,7 @@
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/home/index.js') }}"></script>
-        <script defer src="{{ mix('/build/js/home/model.js') }}"></script>
+        <script src="{{ mix('/build/js/home/model.js') }}"></script>
+        @include('shared.scripts')
     </body>
 </html>

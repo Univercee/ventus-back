@@ -26,5 +26,6 @@
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/about/index.js') }}"></script>
+        @include('shared.scripts')
     </body>
 </html>
