@@ -52,5 +52,6 @@ use Illuminate\Support\Facades\URL;
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/agents/index.js') }}"></script>
+        @include('shared.scripts')
     </body>
 </html>

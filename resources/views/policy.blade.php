@@ -21,5 +21,6 @@
     <body>
         @include('shared.body')
         <script src="{{ mix('/build/js/policy/index.js') }}"></script>
+        @include('shared.scripts')
     </body>
 </html>

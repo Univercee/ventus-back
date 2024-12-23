@@ -26,5 +26,6 @@
         </div>
         @include('shared.body')
         <script src="{{ mix('/build/js/videos/index.js') }}"></script>
+        @include('shared.scripts')
     </body>
 </html>
