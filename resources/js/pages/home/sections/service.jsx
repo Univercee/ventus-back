@@ -9,7 +9,7 @@ function Service() {
     <Section id="service" sectionClassName="service">
       <h2 id='fast-link-service'>Сервисный центр</h2>
       <div className='d-flex align-items-center section-content flex-row-reverse'>
-        <div className='w-50 p-3 d-flex justify-content-center align-items-center'>
+        <div className='w-50 p-3 d-flex justify-content-center align-items-center' style={{aspectRatio: '1/1'}}>
           <img loading="lazy" className='w-100' src="/images/windows-doors-services-abstract-concept.webp" alt="" />
         </div>
         <div className='w-50 d-flex gap-4 justify-content-center flex-column'>

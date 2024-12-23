@@ -3,6 +3,10 @@
 @import '~bootstrap/scss/functions';
 @import '~bootstrap/scss/variables';
 
+#fast-link-documents, #fast-link-service, #fast-link-advantages, #fast-link-colors, #fast-link-partners, #fast-link-form {
+  scroll-margin-top: 7rem;
+}
+
 .img-vector {
   width: min(20rem, 100%);
 }
@@ -127,6 +131,7 @@
 
 .partners {
   &__table {
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(max(20%), 1fr));
 

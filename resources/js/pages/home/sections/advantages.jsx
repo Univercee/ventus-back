@@ -49,8 +49,8 @@ function Advantages() {
               <a href={markets.ozon.link}><img  style={{height: '2.5rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
               <a href={markets.yaMarket.link}><img  style={{height: '2.5rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
             </div>
-            <div className='flex-grow-1 d-flex align-items-center'>
-              <img src="/images/product.webp" className='w-100'/>
+            <div className='flex-grow-1 d-flex align-items-center w-100' style={{aspectRatio: '3.75/1'}}>
+              <img loading='lazy' src="/images/product.webp" className='w-100'/>
             </div>
         </div>
         <div className='flex-grow-1 d-flex flex-column gap-2' style={{flex: '1 1 50%'}} id='fast-link-advantages'>
