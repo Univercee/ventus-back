@@ -58,7 +58,7 @@ function Component({number, isFirst = false, isLast = false, Slide, slideHeight,
 
   return (
     <>
-      <div ref={ref}>
+      <div ref={ref} className='position-relative'>
         {animationProgress>0 && <div>
           <Slide
             progress={animationProgress}
