@@ -31,8 +31,8 @@ const cubemap = new CubeTextureLoader()
       'px.jpg',
       'nx.jpg',
       'py.jpg',
-      'ny.jpg',
-      'pz.jpg',
+      'py.jpg',
+      'nz.jpg',
       'nz.jpg'
     ] );
 scene.background = cubemap
