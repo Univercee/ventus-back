@@ -10,7 +10,7 @@ const CONTAINER_HEIGHT = 2 * SLIDE_HEIGHT
 
 //path
 const isMobile = window.innerWidth < 768
-const modelPath = isMobile?'3d/model_mobile.glb':'3d/model.glb'
+const modelPath = isMobile?'3d/mobile.glb':'3d/desktop.glb'
 
 //loaders
 const dracoLoader = new DRACOLoader();

@@ -75,7 +75,7 @@ function Component({gltf, animationContainerHeight}){
         child.shadow.mapSize.width = 1024*4;
         child.shadow.mapSize.height = 1024*4;
         child.shadow.bias = -0.0001
-        child.intensity = .2
+        child.intensity = .4
       }
       if(child.isMesh){
         child.receiveShadow = true;
