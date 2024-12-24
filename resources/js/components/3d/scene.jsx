@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { CubeTextureLoader, AnimationMixer, Clock, DoubleSide, HemisphereLight, MeshPhysicalMaterial, PCFSoftShadowMap, Scene, WebGLRenderer } from '@three/src/Three';
-
+import './index.scss'
 //consts
 const clock = new Clock();
 
@@ -31,8 +31,8 @@ const cubemap = new CubeTextureLoader()
       'px.jpg',
       'nx.jpg',
       'py.jpg',
-      'ny.jpg',
-      'pz.jpg',
+      'py.jpg',
+      'nz.jpg',
       'nz.jpg'
     ] );
 scene.background = cubemap
@@ -75,7 +75,7 @@ function Component({gltf, animationContainerHeight}){
         child.shadow.mapSize.width = 1024*4;
         child.shadow.mapSize.height = 1024*4;
         child.shadow.bias = -0.0001
-        child.intensity = .2
+        child.intensity = .4
       }
       if(child.isMesh){
         child.receiveShadow = true;

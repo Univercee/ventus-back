@@ -10,6 +10,7 @@ import PhoneInput from 'react-phone-input-2'
 import 'react-phone-input-2/lib/style.css'
 import ReactDOM from 'react-dom/client';
 import './index.scss'
+import Footer from '@layout/footer';
 
 function Page(){
   const ya_map = useRef()
@@ -189,6 +190,7 @@ function Page(){
           </div>
         </Section>
       </main>
+      <Footer></Footer>
     </>
   )
 }

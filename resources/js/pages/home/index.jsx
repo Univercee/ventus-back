@@ -8,6 +8,7 @@ import Documents from '@pages/home/sections/documents'
 import Form from '@pages/home/sections/form'
 import ReactDOM from 'react-dom/client';
 import { useState } from 'react'
+import Footer from '@layout/footer'
 
 
 function Page(){
@@ -25,6 +26,7 @@ function Page(){
         <Documents></Documents>
         <Form></Form>
       </main>
+      <Footer></Footer>
     </>
   )
 }

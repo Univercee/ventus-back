@@ -6,6 +6,7 @@ import distributors from '@data/distributors.json'
 import { useEffect, useState } from 'react'
 import ReactDOM from 'react-dom/client';
 import './index.scss'
+import Footer from '@layout/footer'
 
 const splitPath = window.location.pathname.split('/')
 const id = splitPath[splitPath.length-1]
@@ -47,6 +48,7 @@ function Page(){
           </div>
         </Section>
       </main>
+      <Footer></Footer>
     </>
   )
 }

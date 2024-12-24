@@ -4,6 +4,7 @@ import stories from '@data/mediaStories.json'
 import videos from '@data/mediaVideos.json'
 import ReactDOM from 'react-dom/client';
 import './index.scss'
+import Footer from '@layout/footer';
 
 function Page() {
   return (
@@ -41,6 +42,7 @@ function Page() {
         </div>
       </Section>
     </main>
+    <Footer></Footer>
   </>
   );
 }
