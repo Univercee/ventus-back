@@ -2,6 +2,7 @@ import Header from '@layout/header'
 import Section from '@layout/section'
 import ReactDOM from 'react-dom/client';
 import './index.scss'
+import Footer from '@layout/footer';
 
 function About(){
   return (
@@ -71,6 +72,7 @@ function About(){
           </div>
         </Section>
       </main>
+      <Footer></Footer>
     </>
   )
 }

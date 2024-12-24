@@ -4,6 +4,7 @@ import objects from '@data/objects.json'
 import ObjectCard from '@pages/objects/card'
 import ReactDOM from 'react-dom/client';
 import './index.scss'
+import Footer from '@layout/footer';
 
 function Page(){
   return (
@@ -16,6 +17,7 @@ function Page(){
           ))}
         </Section>
       </main>
+      <Footer></Footer>
     </>
   )
 }

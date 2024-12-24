@@ -1,6 +1,9 @@
 let path = require('path')
+const glob = require("glob");
 let mix = require('laravel-mix');
 const OptimizeThreeWebpackPlugin = require('@vxna/optimize-three-webpack-plugin');
+const { PurgeCSSPlugin } = require("purgecss-webpack-plugin");
+
 
 mix.setPublicPath('public/')
   .js('resources/js/pages/about/index.jsx', 'build/js/about').react()
@@ -48,8 +51,12 @@ mix.setPublicPath('public/')
     }
   })
   .webpackConfig({
-    plugins: [new OptimizeThreeWebpackPlugin()],
-    // mode: 'production',
+    plugins: [
+      new OptimizeThreeWebpackPlugin(),
+      new PurgeCSSPlugin({
+        paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
+      }),
+    ],
     devServer: {
       proxy: {
           '*': 'http://localhost:8000'

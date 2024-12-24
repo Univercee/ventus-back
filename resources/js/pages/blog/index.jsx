@@ -11,6 +11,7 @@ import { useSelector, useDispatch, Provider } from 'react-redux'
 import { useEffect, useState } from 'react'
 import { BrowserRouter, useSearchParams } from 'react-router-dom'
 import store from '@libs/store'
+import Footer from '@layout/footer'
 
 function Page(){
   const news = useSelector(state => state.news.data)
@@ -81,6 +82,7 @@ function Page(){
           </nav>
         </Section>
       </main>
+      <Footer></Footer>
     </>
   )
 }

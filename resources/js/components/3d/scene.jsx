@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { CubeTextureLoader, AnimationMixer, Clock, DoubleSide, HemisphereLight, MeshPhysicalMaterial, PCFSoftShadowMap, Scene, WebGLRenderer } from '@three/src/Three';
-
+import './index.scss'
 //consts
 const clock = new Clock();
 
