@@ -23,7 +23,7 @@
         @include('shared.styles')
     </head>
     <body>
-        <div style="position: absolute; width: 100%; height: 500svh;">
+        <div style="position: absolute; width: 100%; height: 500vh;">
             <div id="model-container" style="position: sticky; top:0; width: 100%; height: 100vh;"></div>
         </div>
         @include('shared.body')

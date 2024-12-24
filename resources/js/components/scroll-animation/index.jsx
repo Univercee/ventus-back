@@ -48,11 +48,6 @@ function Component({number, isFirst = false, isLast = false, Slide, slideHeight,
     setAnimationProgress(calculateAnimationProgress(scrollProgress))
   }, [scrollProgress])
 
-  function onResize(){
-    setAnimStart(number * window.innerHeight)
-    setAnimLength(window.innerHeight)
-  }
-
   function onScroll(){
     setScrollProgress(calculateScrollProgress())
   }
@@ -63,8 +58,8 @@ function Component({number, isFirst = false, isLast = false, Slide, slideHeight,
 
   return (
     <>
-      <div ref={ref} className='position-relative'>
-        {animationProgress>0 && <div style={{top: 0, height: 'calc(100lvh - 8rem)'}}>
+      <div ref={ref}>
+        {animationProgress>0 && <div>
           <Slide
             progress={animationProgress}
             gltf={gltf}

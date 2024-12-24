@@ -2,22 +2,29 @@ import Section from '@layout/section';
 import ScrollAnimation from '@components/scroll-animation'
 import Slide0 from '@pages/home/slides/0'
 import Slide1 from '@pages/home/slides/1'
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 
 const SLIDES = [Slide0, Slide1]
-const SLIDE_HEIGHT = window.innerHeight*2.5
-const CONTAINER_HEIGHT = SLIDES.length * SLIDE_HEIGHT
-const SHOW_HEADER_BG_POSITION = CONTAINER_HEIGHT - window.innerHeight
+const SLIDE_LENGTH = 2.5
 
 function Preview({setShowHeaderBgPosition}) {
-
+  const [slideHeight, setSlideHeight] = useState(window.innerHeight)
   useEffect(()=>{
-    setShowHeaderBgPosition(SHOW_HEADER_BG_POSITION)
-    if(window.scrollY > 0) window.scrollTo(0,0)
+    onResize()
+    setShowHeaderBgPosition(slideHeight*SLIDE_LENGTH*SLIDES.length - window.innerHeight)
+    window.addEventListener('resize', onResize)
+    return ()=>{
+      window.removeEventListener('resize', onResize)
+    }
   }, [])
 
+  function onResize(){
+    setSlideHeight(window.innerHeight*SLIDE_LENGTH)
+    setShowHeaderBgPosition(window.innerHeight*SLIDE_LENGTH*SLIDES.length - window.innerHeight)
+  }
+
   return (
-    <div style={{height: `${CONTAINER_HEIGHT}px`}}>
+    <div style={{height: `${SLIDE_LENGTH*SLIDES.length*100}vh`}}>
       <Section id="preview" sectionClassName="preview">
         <div className='preview__slider'>
           {SLIDES.map((slide, i)=>(
@@ -27,7 +34,7 @@ function Preview({setShowHeaderBgPosition}) {
               isFirst={i==0}
               isLast={i==SLIDES.length-1}
               Slide={slide}
-              slideHeight={SLIDE_HEIGHT}
+              slideHeight={slideHeight}
             ></ScrollAnimation>
           ))}
         </div>
