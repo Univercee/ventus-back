@@ -24,7 +24,9 @@
             <img src="{{env('APP_URL')}}/images/logo-dark.webp" itemprop="contentUrl" />
             <p itemprop="description">Узнайте о зданиях, в которых эффективно установлены клапаны приточной вентиляции Ventus OK 400. Исследуйте преимущества улучшенной вентиляции, оптимизации микроклимата и энергоэффективности. Подробная информация о разных типах зданий и их вентиляционных решениях.</p>
         </div>
-        @include('shared.body')
+        <div id="root">
+            @include('ssr.objects')
+        </div>
         <script src="{{ mix('/build/js/objects/index.js') }}"></script>
         @include('shared.scripts')
     </body>

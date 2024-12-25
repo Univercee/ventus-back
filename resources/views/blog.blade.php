@@ -24,7 +24,9 @@
             <img src="{{env('APP_URL')}}/images/logo-dark.webp" itemprop="contentUrl" />
             <p itemprop="description">Здесь вы можете найти полезную информацию о вентиляции помещений, вентиляционном клапане Ventus OK 400 и новости компании Ventus Fresh</p>
         </div>
-        @include('shared.body')
+        <div id="root">
+            @include('ssr.blog')
+        </div>
         <script src="{{ mix('/build/js/blog/index.js') }}"></script>
         @include('shared.scripts')
     </body>

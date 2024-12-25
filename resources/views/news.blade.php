@@ -34,7 +34,9 @@ use Illuminate\Support\Facades\URL;
             <img src="{{env('APP_URL')}}/storage/<?php echo $item["images"][0]; ?>" itemprop="contentUrl" />
             <p itemprop="description">Новость Ventus Fresh от <?php echo date("d/m/Y", strtotime($item["created_at"])); ?> - <?php echo str_replace("\"", "'", $item["title"]); ?></p>
         </div>
-        @include('shared.body')
+        <div id="root">
+            @include('ssr.news')
+        </div>
         <script src="{{ mix('/build/js/news/index.js') }}"></script>
         @include('shared.scripts')
     </body>

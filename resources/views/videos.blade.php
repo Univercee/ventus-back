@@ -24,7 +24,9 @@
             <img src="{{env('APP_URL')}}/og.webp" itemprop="contentUrl" />
             <p itemprop="description">Здесь вы сможете найти видео о клапане Ventus OK 400 и о компании Ventus Fresh</p>
         </div>
-        @include('shared.body')
+        <div id="root">
+            @include('ssr.videos')
+        </div>
         <script src="{{ mix('/build/js/videos/index.js') }}"></script>
         @include('shared.scripts')
     </body>
