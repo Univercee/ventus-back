@@ -21,21 +21,21 @@ function Advantages() {
       {showForm && <FormModal close={closeForm} _clientType={1} _subject={1}></FormModal>}
       <div className='d-flex justify-content-center gap-4 flex-wrap mb-4 w-100'>
         <Card
-          img='/images/medal_1996137.webp'
+          img='/images/home/medal_1996137.webp'
           title='Соответствует ГОСТу'
           text={<span>Наш клапан изготовлен согласно требованиям <a href="https://docs.cntd.ru/document/1200179605" className='link text-decoration-underline'>ГОСТ 23166-2021</a> и <a href="https://docs.cntd.ru/document/573697256" className='link text-decoration-underline'>СП 60.13330.2020</a></span>}
           animationDelay={.2}
           className='advantages__item my-card-100'
         ></Card>
         <Card
-          img='/images/best-price_5619121.webp'
+          img='/images/home/best-price_5619121.webp'
           title='Лучшая цена на рынке'
           text='Мы предлагаем лучшую цену на рынке приточных клапанов'
           animationDelay={.4}
           className='advantages__item my-card-100'
         ></Card>
         <Card
-          img='/images/coat-arms_1846152.webp'
+          img='/images/home/coat-arms_1846152.webp'
           title='Произведено в России'
           text='Клапан VENTUS OK 400 производится в России'
           animationDelay={.6}
@@ -50,7 +50,7 @@ function Advantages() {
               <a href={markets.yaMarket.link}><img  style={{height: '2.5rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
             </div>
             <div className='flex-grow-1 d-flex align-items-center w-100' style={{aspectRatio: '3.75/1'}}>
-              <img loading='lazy' src="/images/product.webp" className='w-100'/>
+              <img loading='lazy' src="/images/home/product.webp" className='w-100'/>
             </div>
         </div>
         <div className='flex-grow-1 d-flex flex-column gap-2' style={{flex: '1 1 50%'}} id='fast-link-advantages'>

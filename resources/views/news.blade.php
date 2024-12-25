@@ -21,7 +21,7 @@ use Illuminate\Support\Facades\URL;
         <meta property="og:url" content="{{env('APP_URL')}}/blog/<?php echo $id; ?>" />
         <meta property="og:title" content="<?php echo str_replace("\"", "'", $item["title"]); ?>">
         <meta property="og:description" content="Новость Ventus Fresh от <?php echo date("d/m/Y", strtotime($item["created_at"])); ?> - <?php echo str_replace("\"", "'", $item["title"]); ?>">
-        <meta property="og:image" content="{{env('APP_URL')}}/storage/<?php echo $item["images"][0]; ?>">
+        <meta property="og:image" content="{{env('APP_URL')}}/storage/<?php echo $item["images"][0]??""; ?>">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/blog/<?php echo $id; ?>" />
@@ -31,7 +31,7 @@ use Illuminate\Support\Facades\URL;
     <body>
         <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
             <h1 itemprop="name"><?php echo $item["title"]; ?></h1>
-            <img src="{{env('APP_URL')}}/storage/<?php echo $item["images"][0]; ?>" itemprop="contentUrl" />
+            <img src="{{env('APP_URL')}}/storage/<?php echo $item["images"][0]??""; ?>" itemprop="contentUrl" />
             <p itemprop="description">Новость Ventus Fresh от <?php echo date("d/m/Y", strtotime($item["created_at"])); ?> - <?php echo str_replace("\"", "'", $item["title"]); ?></p>
         </div>
         <div id="root">

@@ -21,7 +21,7 @@
     <body>
         <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
             <h1 itemprop="name">О компании | VENTUS OK 400</h1>
-            <img src="{{env('APP_URL')}}/images/logo-dark.webp" itemprop="contentUrl" />
+            <img src="{{env('APP_URL')}}/images/shared/logo-dark.webp" itemprop="contentUrl" />
             <p itemprop="description">Компания Ventus Fresh основана в 2023 году. Контактный телефон +7 (495) 363-77-76. Электронная почта info@ventus-fresh.ru</p>
         </div>
         <div id="root">

@@ -8,7 +8,7 @@ function Documents() {
       <div className='d-flex flex-column gap-3'>
         {docs.map((el, i)=>(
           <div className='d-flex gap-1' key={i}>
-            <img loading="lazy" style={{width: '25px', height: '27px'}} src="/images/pdf_3997593.png" alt="pdf" />
+            <img loading="lazy" style={{width: '25px', height: '27px'}} src="/images/shared/pdf_3997593.png" alt="pdf" />
             <a target="_blank" className='link align-self-end' href={el.link}>{el.name}</a>
           </div>
         ))}

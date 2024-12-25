@@ -38,7 +38,7 @@ function Header({className='', showHeaderBgPosition = 0}){
           <div className="px-4">
             <div className='header__content'>
               <div className="d-flex flex-column">
-                <a href={"/"}><img style={{height: '2.5rem'}} src="/images/logo-dark.webp" alt="Логотип VentusFresh" /></a>
+                <a href={"/"}><img style={{height: '2.5rem'}} src="/images/shared/logo-dark.webp" alt="Логотип VentusFresh" /></a>
                 <div className="header__logo-text">Приточная вентиляция</div>
               </div>
               <div className="d-flex w-100 justify-content-between align-items-center desktop-only">
@@ -103,7 +103,7 @@ function Header({className='', showHeaderBgPosition = 0}){
               <ul className="header__contacts">
                 <a className="link" href="tel:+74953637776"><li>+7 (495) 363-77-76</li></a>
               </ul>
-              <a href="https://ventus-fresh.ru/"><img  src="/images/logo-dark.webp" alt="logo" className="header__logo"/></a>
+              <a href="https://ventus-fresh.ru/"><img  src="/images/shared/logo-dark.webp" alt="logo" className="header__logo"/></a>
             </div>
           </nav>
         </div>

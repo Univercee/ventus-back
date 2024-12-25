@@ -7,7 +7,7 @@ function Complectation() {
       <h2>Комплектация</h2>
       <div className='d-flex section-content'>
         <div className='w-50 d-flex align-items-center' style={{marginLeft:'-2.3%'}}>
-          <img loading="lazy" className='w-100' src="/images/product_2.webp"  alt="Вентиляционный клапан Ventus OK 400" />
+          <img loading="lazy" className='w-100' src="/images/home/product_2.webp"  alt="Вентиляционный клапан Ventus OK 400" />
         </div>
         <div className='w-50 mt-5'>
           <div className='d-flex justify-content-center flex-wrap gap-3'>

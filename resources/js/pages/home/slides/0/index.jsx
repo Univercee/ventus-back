@@ -11,7 +11,7 @@ function Component({progress, gltf}){
       <div>
         <div className='slide0__title__flag'>
           <div className='d-flex gap-1 align-items-center'>
-            <img src="images/preview/russia.png" style={{width: '25px', marginRight: '5px'}} alt="" />
+            <img src="images/home/russia.png" style={{width: '25px', marginRight: '5px'}} alt="" />
             <h3 style={{marginTop: '5px', whiteSpace: 'nowrap'}}>Сделано в России</h3>
           </div>
         </div>

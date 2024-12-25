@@ -32,7 +32,7 @@ function Footer(){
           </div>
 
           <div className="footer__logo">
-            <img src="/images/logo.webp" alt="logo" className="mb-2"/>
+            <img src="/images/shared/logo.webp" alt="logo" className="mb-2"/>
             <p className="footer__logo__text">Оконный приточный вентиляционный клапан Ventus OK 400. Соответствует ГОСТ - 23166-2021</p>
             <a className="footer__logo__text" href="https://www.freepik.com">Icons by Freepik</a>
           </div>

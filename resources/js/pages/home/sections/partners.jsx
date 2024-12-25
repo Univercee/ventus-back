@@ -39,7 +39,7 @@ function Partners() {
       <div className='section-content flex-column align-items-center gap-5'>
         <div className='section-content'>
           <div style={{aspectRatio: '1.4/1', flexShrink: 0}} className='w-50 align-self-center mb-3'>
-            <img loading="lazy"  src="/images/partnership.webp" className='w-100' alt="Партнерство" />
+            <img loading="lazy"  src="/images/home/partnership.webp" className='w-100' alt="Партнерство" />
           </div>          
           <div className='d-flex flex-column align-items-center'>
             <p>

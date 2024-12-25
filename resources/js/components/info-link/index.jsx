@@ -33,7 +33,7 @@ function Component({text, imageSrc, id, isActive, setIsActive, isLast}){
   return(
     <>
       <span ref={ref} className="info-link">
-        {text} <img src="images/preview/info.svg" className='slide1__info' alt="info" />{isLast?'. ':', '}
+        {text} <img src="images/shared/info.svg" className='slide1__info' alt="info" />{isLast?'. ':', '}
         {isActive && <img src={imageSrc} className="info-link__content ticket" alt="" />}
       </span>
     </>

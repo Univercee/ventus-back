@@ -131,7 +131,7 @@ function Page(){
           <p className='text-center desktop mb-3'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
           <div className='w-100 section-content flex-row-reverse'>
             <div className='w-50 mb-4 d-flex flex-column justify-content-center align-items-center'>
-              <img className='w-100' style={{maxWidth: '30rem'}} src="/images/20943659.webp" alt="" />
+              <img className='w-100' style={{maxWidth: '30rem'}} src="/images/home/20943659.webp" alt="" />
               <p className='text-center mobile tablet'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
             </div>
             <form className='my-form w-50' action="">

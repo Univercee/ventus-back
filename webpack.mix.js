@@ -55,6 +55,9 @@ mix.setPublicPath('public/')
       new OptimizeThreeWebpackPlugin(),
       new PurgeCSSPlugin({
         paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
+        safelist: {
+          greedy: [/wrapper$/, /container$/]
+        }
       }),
     ],
     devServer: {
