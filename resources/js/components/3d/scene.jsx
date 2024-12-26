@@ -108,6 +108,8 @@ function Component({gltf, animationContainerHeight}){
   useEffect(()=>{
     if(!model) return
     scene.add(model)
+    const offsetTop = document.getElementById('preview').offsetTop
+    updateAnimation(offsetTop/animationContainerHeight)
     window.addEventListener('scroll', (e)=>{
       const offsetTop = document.getElementById('preview').offsetTop
       updateAnimation(offsetTop/animationContainerHeight)
