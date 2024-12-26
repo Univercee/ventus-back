@@ -70,7 +70,7 @@ function Form({close, _clientType=0, _subject=0, _color=0}) {
     >
       <form className='my-form w-50 ticket position-relative height-showup-1' action="" id='form-modal'>
         <div className='mask__close' style={{zIndex: 14}} onClick={close}>
-          <img src="images/xmark.svg" alt="Закрыть форму" />
+          <img src="images/shared/xmark.svg" alt="Закрыть форму" />
         </div>
         <div className='d-flex flex-column gap-2'>
           <label htmlFor="client_type">Тип клиента</label>
