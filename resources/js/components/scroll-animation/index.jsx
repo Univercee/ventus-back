@@ -34,6 +34,7 @@ function Component({number, isFirst = false, isLast = false, Slide, slideHeight,
 
   useEffect(()=>{
     if(!ref.current) return
+    onScroll()
     window.addEventListener('scroll', onScroll)
     return () => {
       window.removeEventListener('scroll', onScroll)

@@ -12,6 +12,7 @@ function Preview({setShowHeaderBgPosition}) {
   useEffect(()=>{
     onResize()
     setShowHeaderBgPosition(slideHeight*SLIDE_LENGTH*SLIDES.length - window.innerHeight)
+    window.scrollTo({behavior: 'instant', left: 0, top: 0})
     window.addEventListener('resize', onResize)
     return ()=>{
       window.removeEventListener('resize', onResize)
