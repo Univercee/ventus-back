@@ -2,6 +2,11 @@ import Section from '@layout/section';
 
 function Preview() {
 
+  function scrollToSection(id){
+    const el = document.getElementById(id)
+    el.scrollIntoView()
+  }
+
   return (
     <Section id="preview" sectionClassName="preview">
       <div className='slide0'>
