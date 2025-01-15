@@ -19,9 +19,7 @@
         @include('shared.styles')
     </head>
     <body>
-        <div id="root">
-            @include('ssr.policy')
-        </div>
+        <div id="root"></div>
         <script src="{{ mix('/build/js/policy/index.js') }}"></script>
         @include('shared.scripts')
     </body>

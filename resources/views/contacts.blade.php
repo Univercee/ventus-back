@@ -24,9 +24,7 @@
             <img src="{{env('APP_URL')}}/images/shared/logo-dark.webp" itemprop="contentUrl" />
             <p itemprop="description">Вы можете позвонить нам в рабочее время с 9:00 до 17:00 по телефону +74953637776, отправить письмо на почту info@ventus-fresh.ru или оставить заявку на сайте</p>
         </div>
-        <div id="root">
-            @include('ssr.contacts')
-        </div>
+        <div id="root"></div>
         <script src="{{ mix('/build/js/contacts/index.js') }}"></script>
         @include('shared.scripts')
     </body>

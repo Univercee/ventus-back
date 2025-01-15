@@ -51,9 +51,7 @@ use Illuminate\Support\Facades\URL;
             <img src="{{env('APP_URL')}}/<?php echo $item["image"]; ?>" itemprop="contentUrl" />
             <p itemprop="description"><?php echo $item["name"]; ?> - компания Ventus Fresh установила в здании вентиляционные клапаны в <?php echo $item["year"]; ?> году</p>
         </div>
-        <div id="root">
-            @include('ssr.object')
-        </div>
+        <div id="root"></div>
         <script src="{{ mix('/build/js/object/index.js') }}"></script>
         <script src="{{ mix('/build/js/icons.chunk.js') }}"></script>
         @include('shared.scripts')

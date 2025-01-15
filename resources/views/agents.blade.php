@@ -50,9 +50,7 @@ use Illuminate\Support\Facades\URL;
             <img src="{{env('APP_URL')}}<?php echo $item["image"]; ?>" itemprop="contentUrl" />
             <p itemprop="description"><?php echo $item["name"]; ?> - торговый агент Ventus Fresh. Контактный номер <?php echo $item["phone"]; ?></p>
         </div>
-        <div id="root">
-            @include('ssr.agents')
-        </div>
+        <div id="root"></div>
         <script src="{{ mix('/build/js/agents/index.js') }}"></script>
         @include('shared.scripts')
     </body>
