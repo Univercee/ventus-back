@@ -1,6 +1,6 @@
 import { useRef } from "react"
 import { useEffect } from "react"
-import './index.scss'
+
 
 function Component({text, imageSrc, id, isActive, setIsActive, isLast}){
   const ref = useRef(null)

@@ -8,7 +8,7 @@ import store from '@libs/store'
 import { Provider, useDispatch, useSelector } from 'react-redux'
 import { fetchNewsById } from '@libs/store/features/news'
 import ReactDOM from 'react-dom/client';
-import './index.scss'
+
 import Footer from '@layout/footer'
 
 const splitPath = window.location.pathname.split('/')

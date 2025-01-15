@@ -5,7 +5,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { useEffect, useState } from 'react'
 import { faBox, faBuilding, faLocationDot } from '@fortawesome/free-solid-svg-icons'
 import ReactDOM from 'react-dom/client';
-import './index.scss'
+
 import Footer from '@layout/footer'
 
 const splitPath = window.location.pathname.split('/')

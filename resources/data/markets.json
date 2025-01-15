@@ -1,6 +1,6 @@
 {
   "wb": {
-    "image": "/images/wb.webp",
+    "image": "/images/socials/wb.webp",
     "imageSm": "/images/socials/wb.webp",
     "scale": "1",
     "alt": "Wildberries",
@@ -8,7 +8,7 @@
     "rating": "4.7"
   },
   "ozon": {
-    "image": "/images/ozon.webp",
+    "image": "/images/socials/ozon.webp",
     "imageSm": "/images/socials/ozon.webp",
     "scale": ".8",
     "alt": "Ozon",
@@ -16,7 +16,7 @@
     "rating": "4.7"
   },
   "yaMarket": {
-    "image": "/images/yandex_market.webp",
+    "image": "/images/socials/yandex_market.webp",
     "imageSm": "/images/socials/yandex_market.webp",
     "scale": "1",
     "alt": "Yandex Market",

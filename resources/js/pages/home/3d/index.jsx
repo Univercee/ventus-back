@@ -1,5 +1,5 @@
 import ReactDOM from 'react-dom/client';
-import Scene from '@components/3d/scene.jsx'
+import Scene from './scene.jsx'
 import { DRACOLoader } from '@three/loaders/DRACOLoader'
 import { GLTFLoader } from '@three/loaders/GLTFLoader'
 import { useEffect, useState } from 'react';
@@ -22,6 +22,7 @@ gltfLoader.setDRACOLoader(dracoLoader)
 
 function Component(){
   const [gltf, setGltf] = useState(null)
+  const [loadProgress, setLoadProgress] = useState(0)
 
   useEffect(()=>{
     loadModel()
@@ -33,11 +34,22 @@ function Component(){
       (_gltf)=>{
         setGltf(_gltf)
       },
+      (xhr) => {
+        setLoadProgress(Math.floor(xhr.loaded / xhr.total * 100));
+      }
     )
   }
 
+  function getModelStatus(){
+    if(loadProgress < 100) return `Загрузка 3D ${loadProgress}%`
+    else return `Отрисовка 3D`
+  }
+
   return (
-    <Scene gltf={gltf} animationContainerHeight={CONTAINER_HEIGHT}></Scene>
+    <>
+      <p id='model-status-message' style={{position: 'absolute', right: '20%', top: '50vh'}}>{getModelStatus()}</p>
+      <Scene gltf={gltf} animationContainerHeight={CONTAINER_HEIGHT}></Scene>
+    </>
   )
 }
 

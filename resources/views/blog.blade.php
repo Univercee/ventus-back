@@ -28,6 +28,9 @@
             @include('ssr.blog')
         </div>
         <script src="{{ mix('/build/js/blog/index.js') }}"></script>
+        <script src="{{ mix('/build/js/htmlparser.chunk.js') }}"></script>
+        <script src="{{ mix('/build/js/redux.chunk.js') }}"></script>
+        <script src="{{ mix('/build/js/swiper.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

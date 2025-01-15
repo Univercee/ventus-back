@@ -55,6 +55,7 @@ use Illuminate\Support\Facades\URL;
             @include('ssr.object')
         </div>
         <script src="{{ mix('/build/js/object/index.js') }}"></script>
+        <script src="{{ mix('/build/js/icons.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

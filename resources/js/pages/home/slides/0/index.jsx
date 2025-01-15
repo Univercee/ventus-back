@@ -1,4 +1,4 @@
-import './index.scss'
+
 
 function Component({progress, gltf}){
   function scrollToSection(id){

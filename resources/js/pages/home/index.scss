@@ -20,22 +20,12 @@
 }
 
 .preview {
-  padding: 0 !important;
+  background-image: url('../../../../public/3d/window.webp');
+  padding: 0 0 1.5rem 0 !important;
   margin-top: 0 !important;
-  overflow: hidden;
-  background-position: 50%;
   background-size: cover;
-  height: 100dvh;
-  position: sticky;
-  top: 0;
-  left: 0;
-
-  &__container {
-    width: 100vw !important;
-    max-width: 100vw !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
+  background-position: center;
+  height: calc(100svh + 6rem);
 
   &__wrapper {
     display: flex;
@@ -210,6 +200,12 @@
      }
   }
 
+  .preview {
+    background-image: url('../../../../public/3d/window_mobile.webp');
+    background-position: top;
+    background-size: 100vw max(150vw, calc(100svh + 6rem));
+  }
+
   .preview__slider {
     padding: 0 1rem;
   }
@@ -233,8 +229,6 @@
 
 @include media-breakpoint-down(sm){
   .preview {
-    height: 100dvh;
-
     h1 {
       font-size: 4vw;
     }

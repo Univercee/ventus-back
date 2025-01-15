@@ -1,4 +1,4 @@
-import './index.scss'
+
 
 function Record({name, value, className=''}){
   return (

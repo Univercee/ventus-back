@@ -16,21 +16,17 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}" />
-        <link href="{{ mix('/build/js/home/index.css') }}" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
-        <noscript>
-            <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
+        </noscript>
+        <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
         </noscript>
         @include('shared.styles')
     </head>
     <body>
-        <div style="position: absolute; width: 100%; height: 500vh;">
-            <div id="model-container" style="position: sticky; top:0; width: 100%; height: 100vh;"></div>
-        </div>
-        <div id="root">
-            @include('ssr.home')
-        </div>
+        <div id="root"></div>
         <script src="{{ mix('/build/js/home/index.js') }}"></script>
-        <script src="{{ mix('/build/js/home/model.js') }}"></script>
+        <script src="{{ mix('/build/js/axios.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

@@ -18,7 +18,7 @@ function Advantages() {
 
   return (
     <Section id="advantages" sectionClassName="advantages">
-      {showForm && <FormModal close={closeForm} _clientType={1} _subject={1}></FormModal>}
+      {showForm && <FormModal close={closeForm} clientType={1} subject={1}></FormModal>}
       <div className='d-flex justify-content-center gap-4 flex-wrap mb-4 w-100'>
         <Card
           img='/images/home/medal_1996137.webp'

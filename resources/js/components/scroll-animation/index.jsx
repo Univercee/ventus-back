@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import './index.scss'
+
 
 function calculateAnimationProgressNormal(scrollProgress){
   if(scrollProgress>1 || scrollProgress<0) return -1

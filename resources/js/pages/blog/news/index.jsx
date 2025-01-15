@@ -1,4 +1,4 @@
-import './index.scss'
+
 import { Fragment } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Navigation, Pagination } from 'swiper/modules';

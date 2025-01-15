@@ -58,11 +58,15 @@ class MailController extends Controller
         if(isset($validated["description"]) && $validated["description"] > 0){
             $text .= "Описание обращения: ".$validated["description"];
         }
-        
-        return TeleBot::sendMessage([
-            'chat_id' => env('TELEGRAM_ADMIN_ID'),
-            'text' => $text
-        ]);
+
+        $ids = explode(',', env('TELEGRAM_ADMIN_ID'));
+        foreach ($ids as $id) {
+            var_dump($id);
+            TeleBot::sendMessage([
+                'chat_id' => $id,
+                'text' => $text
+            ]);
+        }
     }
 
 }
