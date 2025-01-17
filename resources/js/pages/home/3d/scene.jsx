@@ -142,7 +142,6 @@ function Component({gltf, animationContainerHeight}){
   }
 
   function onModelLoad(){
-    // document.getElementById('model-container').style.zIndex = ''
     document.getElementById('preview').style.backgroundImage = ''
     scene.onBeforeRender = function(renderer, scene, camera, geometry, material, group) {
       onModelRender()

@@ -19,7 +19,7 @@
   bottom: 0;
   margin: auto;
   border: 3px solid;
-  border-color: transparent #3572EF #3572EF;
+  border-color: transparent var(--color, #3572EF) var(--color, #3572EF);
   width: 24px;
   height: 24px;
   border-radius: 50%;

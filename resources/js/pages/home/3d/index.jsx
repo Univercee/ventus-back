@@ -1,5 +1,6 @@
 import ReactDOM from 'react-dom/client';
 import Scene from './scene.jsx'
+import Loader from '@components/loader/index.jsx';
 import { DRACOLoader } from '@three/loaders/DRACOLoader'
 import { GLTFLoader } from '@three/loaders/GLTFLoader'
 import { useEffect, useState } from 'react';
@@ -41,13 +42,17 @@ function Component(){
   }
 
   function getModelStatus(){
-    if(loadProgress < 100) return `Загрузка 3D ${loadProgress}%`
+    if(loadProgress < 100) return `Загрузка 3D`
     else return `Отрисовка 3D`
   }
 
   return (
     <>
-      <p id='model-status-message' style={{position: 'absolute', right: '20%', top: '50vh'}}>{getModelStatus()}</p>
+      <div id='model-status-message'>
+        <Loader color={'#eee'}></Loader>
+        <p style={{color: '#eee', fontSize: '16px'}}>{getModelStatus()}</p>
+        {loadProgress<100 && <p style={{color: '#eee', fontSize: '16px'}}>{loadProgress}%</p>}
+      </div>
       <Scene gltf={gltf} animationContainerHeight={CONTAINER_HEIGHT}></Scene>
     </>
   )

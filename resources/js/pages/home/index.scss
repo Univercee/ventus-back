@@ -20,7 +20,7 @@
 }
 
 .preview {
-  background-image: url('../../../../public/3d/window.webp');
+  background-image: url('../../../../public/3d/bg.webp');
   padding: 0 !important;
   padding-top: 0 !important;
   margin-top: 0 !important;
@@ -210,9 +210,7 @@
   }
 
   .preview {
-    background-image: url('../../../../public/3d/window_mobile.webp');
-    background-position: top;
-    background-size: 100vw max(100%, max(150vw,calc(100svh + 6rem)));
+    background-image: url('../../../../public/3d/bg_mobile.webp');
   }
 
   .preview__slider {

@@ -72,7 +72,7 @@ mix.webpackConfig({
     },
   },
   plugins: [
-    new BundleAnalyzerPlugin(),
+    // new BundleAnalyzerPlugin(),
     new OptimizeThreeWebpackPlugin(),
     new PurgeCSSPlugin({
       paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
