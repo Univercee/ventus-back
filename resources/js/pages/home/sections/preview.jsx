@@ -1,54 +1,56 @@
 import Section from '@layout/section';
+import ScrollAnimation from '@components/scroll-animation'
+import Slide0 from '@pages/home/slides/0'
+import Slide1 from '@pages/home/slides/1'
+import { useEffect, useState } from 'react';
 
-function Preview() {
+const SLIDES = [Slide0, Slide1]
+const SLIDE_LENGTH = 2.5
 
-  function scrollToSection(id){
-    const el = document.getElementById(id)
-    el.scrollIntoView()
+function Preview({setShowHeaderBgPosition}) {
+  const [slideHeight, setSlideHeight] = useState(window.innerHeight)
+  useEffect(()=>{
+    onResize()
+    setShowHeaderBgPosition(slideHeight*SLIDE_LENGTH*SLIDES.length - window.innerHeight)
+    window.scrollTo({behavior: 'instant', left: 0, top: 0})
+    window.addEventListener('resize', onResize)
+    return ()=>{
+      window.removeEventListener('resize', onResize)
+    }
+  }, [])
+
+  useEffect(()=>{
+    let script1 = document.createElement('script');
+    let script2 = document.createElement('script');
+    script1.src = '/build/js/three.chunk.js';
+    script2.src = '/build/js/model.js';
+    document.head.appendChild(script1);
+    document.head.appendChild(script2);
+  })
+
+  function onResize(){
+    setSlideHeight(window.innerHeight*SLIDE_LENGTH)
+    setShowHeaderBgPosition(window.innerHeight*SLIDE_LENGTH*SLIDES.length - window.innerHeight)
   }
 
   return (
-    <Section id="preview" sectionClassName="preview">
-      <div className='slide0'>
-        <div className='slide0__title__flag'>
-          <div className='d-flex gap-1 align-items-center'>
-            <img src="images/home/russia.png" style={{width: '25px', marginRight: '5px'}} alt="" />
-            <h3 style={{marginTop: '5px', whiteSpace: 'nowrap'}}>Сделано в России</h3>
-          </div>
+    <div style={{height: `${SLIDE_LENGTH*SLIDES.length*100}vh`}}>
+      <Section id="preview" sectionClassName="preview">
+        <div className='w-100' id='model-container'>{/* model renders here */}</div> 
+        <div className='preview__slider'>
+          {SLIDES.map((slide, i)=>(
+            <ScrollAnimation
+              key={i}
+              number={i}
+              isFirst={i==0}
+              isLast={i==SLIDES.length-1}
+              Slide={slide}
+              slideHeight={slideHeight}
+            ></ScrollAnimation>
+          ))}
         </div>
-        <h1 className='slide0__title corner-borders'>
-          Вентиляционный<br /> 
-          клапан<br />
-          <span className='color-blue-dark'>Ventus OK 400</span>
-        </h1>
-        <ul className='fast-link-wrapper'>
-          <li><a onClick={()=>{scrollToSection('fast-link-documents')}} className='fast-link'>Документация</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-service')}} className='fast-link'>Установка</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-advantages')}} className='fast-link'>Характеристики</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-colors')}} className='fast-link'>Цвета</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-partners')}} className='fast-link'>Партнеры</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-form')}} className='fast-link'>Оставить заявку</a></li>
-        </ul>
-        <div className='slide0__grid'>
-          <div className='slide0__grid__item'>
-            <img loading='lazy' src="/images/preview/1.webp" alt="" />
-            <h5>Против<br /> духоты<br /> в помещении</h5>
-          </div>
-          <div className='slide0__grid__item'>
-            <img loading='lazy' src="/images/preview/2.webp" alt="" />
-            <h5>Против<br /> уличного<br /> шума</h5>
-          </div>
-          <div className='slide0__grid__item'>
-            <img loading='lazy' src="/images/preview/3.webp" alt="" />
-            <h5>Против<br /> открытых<br /> сквозняков</h5>
-          </div>
-          <div className='slide0__grid__item'>
-            <img loading='lazy' src="/images/preview/4.webp" alt="" />
-            <h5>Против<br /> аллергенов<br /> и пыльцы</h5>
-          </div>
-        </div>
-      </div>
-    </Section>
+      </Section>
+    </div>
   );
 }
 

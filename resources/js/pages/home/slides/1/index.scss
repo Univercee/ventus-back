@@ -3,11 +3,11 @@
 @import '~bootstrap/scss/functions';
 @import '~bootstrap/scss/variables';
 
-.swiper-pagination-bullet-active {
+.swiper-pagination .swiper-pagination-bullet-active {
   background: $color-blue-dark !important;
 }
-.swiper-pagination-bullet {
-  border-color: $color-blue-dark;
+.swiper-pagination .swiper-pagination-bullet {
+  border-color: $color-blue-dark !important;
 }
 
 .slide1 {
@@ -30,7 +30,7 @@
       backdrop-filter: blur(10px);
       padding: 1rem;
       padding-bottom: 2rem;
-      height: auto;
+      height: auto !important;
     }
   }
 

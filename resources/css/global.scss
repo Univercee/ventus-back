@@ -61,6 +61,10 @@ section {
 
   &:first-child {
     padding-top: 6rem !important;
+
+    &.preview {
+      padding-top: 0 !important;
+    }
   }
 }
 

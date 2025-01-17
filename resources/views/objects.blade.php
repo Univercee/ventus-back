@@ -19,11 +19,6 @@
         @include('shared.styles')
     </head>
     <body>
-        <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
-            <h1 itemprop="name">Завершенные объекты - VENTUS OK 400</h1>
-            <img src="{{env('APP_URL')}}/images/shared/logo-dark.webp" itemprop="contentUrl" />
-            <p itemprop="description">Узнайте о зданиях, в которых эффективно установлены клапаны приточной вентиляции Ventus OK 400. Исследуйте преимущества улучшенной вентиляции, оптимизации микроклимата и энергоэффективности. Подробная информация о разных типах зданий и их вентиляционных решениях.</p>
-        </div>
         <div id="root"></div>
         <script src="{{ mix('/build/js/objects/index.js') }}"></script>
         @include('shared.scripts')

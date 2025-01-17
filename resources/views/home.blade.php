@@ -17,16 +17,13 @@
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}" />
         <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
-        <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
-        </noscript>
-        <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
-        </noscript>
         @include('shared.styles')
     </head>
     <body>
         <div id="root"></div>
         <script src="{{ mix('/build/js/home/index.js') }}"></script>
         <script src="{{ mix('/build/js/axios.chunk.js') }}"></script>
+        <script src="{{ mix('/build/js/swiper.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

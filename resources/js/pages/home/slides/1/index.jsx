@@ -7,8 +7,6 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from 'swiper/modules';
 import { useEffect, useState } from 'react';
 
-const isMobile = window.innerWidth < 768
-
 const INFO = [
   {
     text: "«открыто максимум»",
@@ -32,6 +30,15 @@ const INFO = [
 function Component({progress, gltf}){
   const [activeInfoImage, setActiveInfoImage] = useState(-1)
   const [swiper, setSwiper] = useState(null);
+  const [isMobile, setIsMobile] = useState()
+
+  useEffect(()=>{
+    onResize()
+    window.addEventListener('resize', onResize)
+    return ()=>{
+      window.removeEventListener('resize', onResize)
+    }
+  }, [])
 
   useEffect(()=>{
     if(progress <=0.3 && swiper) slideTo(0)
@@ -40,6 +47,10 @@ function Component({progress, gltf}){
   function slideTo(index){
     if(swiper) swiper.slideTo(index)
   };
+
+  function onResize(){
+    setIsMobile(window.innerWidth < 768)
+  }
 
   return (
     <div className='slide1' style={{'--progress': progress}}>

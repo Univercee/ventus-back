@@ -21,11 +21,20 @@
 
 .preview {
   background-image: url('../../../../public/3d/window.webp');
-  padding: 0 0 1.5rem 0 !important;
+  padding: 0 !important;
+  padding-top: 0 !important;
   margin-top: 0 !important;
   background-size: cover;
   background-position: center;
-  height: calc(100svh + 6rem);
+  min-height: max-content;
+  position: sticky;
+  top: 0;
+
+  &__container {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
 
   &__wrapper {
     display: flex;
@@ -41,9 +50,9 @@
     position: absolute;
     width: 100%;
     z-index: 13;
-    margin-top: 6rem;
+    margin-top: 3rem;
     left: 0;
-    padding: 0 3rem;
+    padding: 3rem;
   }
 }
 
@@ -203,11 +212,11 @@
   .preview {
     background-image: url('../../../../public/3d/window_mobile.webp');
     background-position: top;
-    background-size: 100vw max(150vw, calc(100svh + 6rem));
+    background-size: 100vw max(100%, max(150vw,calc(100svh + 6rem)));
   }
 
   .preview__slider {
-    padding: 0 1rem;
+    padding: 3rem 1rem 1rem 1rem;
   }
 
   .partners {

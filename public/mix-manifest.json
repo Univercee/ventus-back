@@ -34,5 +34,6 @@
     "/build/js/contacts/index.css": "/build/js/contacts/index.css",
     "/build/js/agents/index.css": "/build/js/agents/index.css",
     "/build/js/about/index.css": "/build/js/about/index.css",
-    "/build/js/vendors.chunk.js": "/build/js/vendors.chunk.js"
+    "/build/js/vendors.chunk.js": "/build/js/vendors.chunk.js",
+    "/build/js/about/build/js/three.chunk.js": "/build/js/about/build/js/three.chunk.js"
 }

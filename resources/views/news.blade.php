@@ -26,16 +26,15 @@ use Illuminate\Support\Facades\URL;
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/blog/<?php echo $id; ?>" />
         <link rel="stylesheet" href="{{ mix('/build/js/news/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/build/js/blog/index.css') }}">
         @include('shared.styles')
     </head>
     <body>
-        <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
-            <h1 itemprop="name"><?php echo $item["title"]; ?></h1>
-            <img src="{{env('APP_URL')}}/storage/<?php echo $item["images"][0]??""; ?>" itemprop="contentUrl" />
-            <p itemprop="description">Новость Ventus Fresh от <?php echo date("d/m/Y", strtotime($item["created_at"])); ?> - <?php echo str_replace("\"", "'", $item["title"]); ?></p>
-        </div>
         <div id="root"></div>
         <script src="{{ mix('/build/js/news/index.js') }}"></script>
+        <script src="{{ mix('/build/js/htmlparser.chunk.js') }}"></script>
+        <script src="{{ mix('/build/js/redux.chunk.js') }}"></script>
+        <script src="{{ mix('/build/js/swiper.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>
