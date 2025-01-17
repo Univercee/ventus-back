@@ -22,11 +22,13 @@ function Component({text, imageSrc, id, isActive, setIsActive, isLast}){
 
   function enable(e){
     e.stopPropagation()
+    if(window.innerWidth<768) document.getElementById('info-link-image').src = imageSrc
     setIsActive(id)
   }
 
   function disable(e){
     e.stopPropagation()
+    if(window.innerWidth<768) document.getElementById('info-link-image').src = ''
     setIsActive(null)
   }
 
@@ -34,7 +36,7 @@ function Component({text, imageSrc, id, isActive, setIsActive, isLast}){
     <>
       <span ref={ref} className="info-link">
         {text} <img src="images/shared/info.svg" className='slide1__info' alt="info" />{isLast?'. ':', '}
-        {isActive && <img src={imageSrc} className="info-link__content ticket" alt="" />}
+        {window.innerWidth>768 && isActive && <img src={imageSrc} className="info-link__content ticket" alt="" />}
       </span>
     </>
   )

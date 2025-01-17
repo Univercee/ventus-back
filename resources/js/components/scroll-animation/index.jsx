@@ -27,7 +27,7 @@ function calculateAnimationProgressLast(scrollProgress){
   return _animationProgress
 }
 
-function Component({number, isFirst = false, isLast = false, Slide, slideHeight, gltf}){
+function Component({number, isFirst = false, isLast = false, Slide, slideHeight, gltf, isMobile}){
   const ref = useRef(null)
   const [scrollProgress, setScrollProgress] = useState(0)
   const [animationProgress, setAnimationProgress] = useState(0)
@@ -62,6 +62,7 @@ function Component({number, isFirst = false, isLast = false, Slide, slideHeight,
       <div ref={ref} className='position-relative'>
         {animationProgress>0 && <div>
           <Slide
+            isMobile={isMobile}
             progress={animationProgress}
             gltf={gltf}
             slideHeight={slideHeight}

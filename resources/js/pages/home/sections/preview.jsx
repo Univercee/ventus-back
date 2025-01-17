@@ -9,6 +9,8 @@ const SLIDE_LENGTH = 2.5
 
 function Preview({setShowHeaderBgPosition}) {
   const [slideHeight, setSlideHeight] = useState(window.innerHeight)
+  const [isMobile, setIsMobile] = useState()
+
   useEffect(()=>{
     onResize()
     setShowHeaderBgPosition(slideHeight*SLIDE_LENGTH*SLIDES.length - window.innerHeight)
@@ -29,6 +31,7 @@ function Preview({setShowHeaderBgPosition}) {
   })
 
   function onResize(){
+    setIsMobile(window.innerWidth < 768)
     setSlideHeight(window.innerHeight*SLIDE_LENGTH)
     setShowHeaderBgPosition(window.innerHeight*SLIDE_LENGTH*SLIDES.length - window.innerHeight)
   }
@@ -41,6 +44,7 @@ function Preview({setShowHeaderBgPosition}) {
           {SLIDES.map((slide, i)=>(
             <ScrollAnimation
               key={i}
+              isMobile={isMobile}
               number={i}
               isFirst={i==0}
               isLast={i==SLIDES.length-1}

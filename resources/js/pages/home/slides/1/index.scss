@@ -55,15 +55,13 @@
       }
     }
   }
-
-  .info-link {
-    text-decoration: underline;
-    cursor: help;
-  }
 }
 
 @include media-breakpoint-down(md) {
   .slide1 {
     width: 100%;
+    &__swiper{
+      overflow: visible;
+    }
   }
 }

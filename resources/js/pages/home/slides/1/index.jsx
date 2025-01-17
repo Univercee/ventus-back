@@ -27,18 +27,9 @@ const INFO = [
 ]
 
 
-function Component({progress, gltf}){
+function Component({progress, isMobile, gltf}){
   const [activeInfoImage, setActiveInfoImage] = useState(-1)
   const [swiper, setSwiper] = useState(null);
-  const [isMobile, setIsMobile] = useState()
-
-  useEffect(()=>{
-    onResize()
-    window.addEventListener('resize', onResize)
-    return ()=>{
-      window.removeEventListener('resize', onResize)
-    }
-  }, [])
 
   useEffect(()=>{
     if(progress <=0.3 && swiper) slideTo(0)
@@ -48,12 +39,9 @@ function Component({progress, gltf}){
     if(swiper) swiper.slideTo(index)
   };
 
-  function onResize(){
-    setIsMobile(window.innerWidth < 768)
-  }
-
   return (
     <div className='slide1' style={{'--progress': progress}}>
+      {isMobile && <img id='info-link-image' className='info-link__content ticket'/>}
       {!isMobile && <div className='slide1__grid'>
         <div className='slide1__grid__item'>
           <h5>Внутренняя решетка</h5>
@@ -69,6 +57,7 @@ function Component({progress, gltf}){
                 text={el.text}
                 imageSrc={el.src}
                 isActive={activeInfoImage==i}
+                isMobile={isMobile}
                 setIsActive={setActiveInfoImage}
                 isLast={i == INFO.length-1}
               ></InfoLink>
