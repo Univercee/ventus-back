@@ -1,3 +1,8 @@
+@import '~styles/variables.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
+
 #root {
   display: flex;
   flex-direction: column;
@@ -49,14 +54,17 @@ h6 {
 }
 
 section {
-  display: flex;
+  display: flex !important;
   justify-content: center;
   width: 100%;
-  padding: 50px 0;
+  padding: 50px 0 !important;
 
   &:first-child {
-    padding-top: 25px;
-    margin-top: 6rem;
+    padding-top: 6rem !important;
+
+    &.preview {
+      padding-top: 0 !important;
+    }
   }
 }
 
@@ -190,14 +198,13 @@ section {
 }
 
 .ticket {
-  @extend .shadow !optional;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,.15);
   padding: 1.5rem !important;
   background-color: white;
   border-radius: .75rem;
 }
 
 .my-card {
-  @extend .showup !optional;
   border-radius: .75rem;
   color: black;
   z-index: 3;
@@ -223,7 +230,7 @@ section {
 
 
 .showup {
-  opacity: 0;
+  // opacity: 0;
 }
 
 .appear {
@@ -266,6 +273,13 @@ section {
   }
 }
 
+.country-code {
+  position: absolute;
+  left: 2px;
+  top: 1px;
+  font-weight: 300;
+}
+
 .corner-borders {
   --color: black;
   --s: 20px; /* the size on the corner */
@@ -279,6 +293,20 @@ section {
   mask:
     conic-gradient(at var(--s) var(--s),#0000 75%,#000 0) 0 0/calc(100% - var(--s)) calc(100% - var(--s)),
     linear-gradient(#000 0 0) content-box;
+}
+
+.form-modal {
+  .form-image {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+  .my-form {
+    width: 100% !important;
+  }
+  .form{
+    padding: 25px 0 0 0 !important;
+  }
 }
 
 .my-form {
@@ -353,6 +381,10 @@ body {
   &:has(.no-scroll) {
     overflow: hidden !important;
   }
+
+  &:has(.mask) {
+    overflow-y: scroll;
+  }
 }
 
 header {
@@ -395,7 +427,7 @@ header {
   }
   &__content {
     display: flex;
-    @extend .gap-4 !optional;
+    gap: 1.5rem !important;
     align-items: center;
     position: relative;
   }

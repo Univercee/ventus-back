@@ -1,0 +1,36 @@
+@import '~styles/variables.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
+
+.model {
+  &__mask {
+    background-color: rgba($color: #ffffff, $alpha: 0) !important;
+    z-index: 13 !important;
+  }
+
+  &__viewport {
+    z-index: 12;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+}
+
+#model-status-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  right: 20%;
+  top: 50vh;
+} 
+
+@include media-breakpoint-down(md) {
+  #model-status-message {
+    bottom: 30%;
+    top: auto;
+    left: 0;
+    right: 0;
+  } 
+}

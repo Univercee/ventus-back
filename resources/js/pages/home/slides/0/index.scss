@@ -52,7 +52,7 @@
         font-family: 'Uncage';
         color: whitesmoke !important;
         font-weight: 300;
-        font-size: 1.1vw !important;
+        font-size: min(1.1vw, 16px) !important;
         text-transform: uppercase;
       }
     }

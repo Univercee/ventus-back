@@ -19,15 +19,11 @@
         @include('shared.styles')
     </head>
     <body>
-        <div itemscope itemtype="http://schema.org/ImageObject" style="position: absolute; left: -9999px;">
-            <h1 itemprop="name">Новости - VENTUS OK 400</h1>
-            <img src="{{env('APP_URL')}}/images/shared/logo-dark.webp" itemprop="contentUrl" />
-            <p itemprop="description">Здесь вы можете найти полезную информацию о вентиляции помещений, вентиляционном клапане Ventus OK 400 и новости компании Ventus Fresh</p>
-        </div>
-        <div id="root">
-            @include('ssr.blog')
-        </div>
+        <div id="root"></div>
         <script src="{{ mix('/build/js/blog/index.js') }}"></script>
+        <script src="{{ mix('/build/js/htmlparser.chunk.js') }}"></script>
+        <script src="{{ mix('/build/js/redux.chunk.js') }}"></script>
+        <script src="{{ mix('/build/js/swiper.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

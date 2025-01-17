@@ -18,7 +18,7 @@ function Colors() {
 
   return (
     <Section id="colors" sectionClassName="colors">
-      {showForm && <FormModal close={closeForm} _clientType={0} _subject={2} _color={color}></FormModal>}
+      {showForm && <FormModal close={closeForm} clientType={0} subject={2} color={color}></FormModal>}
       <h2 id='fast-link-colors'>Цветовая палитра</h2>
       <div className='d-flex gap-3 section-content'>
         <div className='d-flex flex-wrap gap-5 justify-content-center'>

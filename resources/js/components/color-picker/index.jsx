@@ -1,4 +1,4 @@
-import './index.scss'
+
 
 const COLORS = [
   '#3572EF',

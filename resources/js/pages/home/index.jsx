@@ -6,10 +6,9 @@ import Service from '@pages/home/sections/service'
 import Partners from '@pages/home/sections/partners'
 import Documents from '@pages/home/sections/documents'
 import Form from '@pages/home/sections/form'
-import ReactDOM from 'react-dom/client';
+import { createRoot } from 'react-dom/client';
 import { useState } from 'react'
 import Footer from '@layout/footer'
-
 
 function Page(){
   const [showHeaderBgPosition, setShowHeaderBgPosition] = useState(0)
@@ -31,7 +30,7 @@ function Page(){
   )
 }
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+const root = createRoot(document.getElementById('root'));
 root.render(
   <Page></Page>
 );

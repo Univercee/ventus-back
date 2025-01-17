@@ -9,6 +9,8 @@ const SLIDE_LENGTH = 2.5
 
 function Preview({setShowHeaderBgPosition}) {
   const [slideHeight, setSlideHeight] = useState(window.innerHeight)
+  const [isMobile, setIsMobile] = useState()
+
   useEffect(()=>{
     onResize()
     setShowHeaderBgPosition(slideHeight*SLIDE_LENGTH*SLIDES.length - window.innerHeight)
@@ -19,7 +21,17 @@ function Preview({setShowHeaderBgPosition}) {
     }
   }, [])
 
+  useEffect(()=>{
+    let script1 = document.createElement('script');
+    let script2 = document.createElement('script');
+    script1.src = '/build/js/three.chunk.js';
+    script2.src = '/build/js/model.js';
+    document.head.appendChild(script1);
+    document.head.appendChild(script2);
+  })
+
   function onResize(){
+    setIsMobile(window.innerWidth < 768)
     setSlideHeight(window.innerHeight*SLIDE_LENGTH)
     setShowHeaderBgPosition(window.innerHeight*SLIDE_LENGTH*SLIDES.length - window.innerHeight)
   }
@@ -27,10 +39,12 @@ function Preview({setShowHeaderBgPosition}) {
   return (
     <div style={{height: `${SLIDE_LENGTH*SLIDES.length*100}vh`}}>
       <Section id="preview" sectionClassName="preview">
+        <div className='w-100' id='model-container'>{/* model renders here */}</div> 
         <div className='preview__slider'>
           {SLIDES.map((slide, i)=>(
             <ScrollAnimation
               key={i}
+              isMobile={isMobile}
               number={i}
               isFirst={i==0}
               isLast={i==SLIDES.length-1}

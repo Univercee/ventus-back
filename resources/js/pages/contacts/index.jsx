@@ -6,11 +6,10 @@ import distributors from '@data/distributors.json'
 import agents from '@data/agents.json'
 import { useEffect, useRef, useState } from 'react'
 import axios from 'axios'
-import PhoneInput from 'react-phone-input-2'
-import 'react-phone-input-2/lib/style.css'
 import ReactDOM from 'react-dom/client';
-import './index.scss'
+
 import Footer from '@layout/footer';
+import Form from '@pages/home/sections/form';
 
 function Page(){
   const ya_map = useRef()
@@ -32,43 +31,6 @@ function Page(){
     ya_map.current.appendChild(script)
     setMapAdded(true)
   }, [])
-
-  useEffect(()=>{
-    validate()
-  }, [name, phone, description])
-
-  function validate(){
-    try{
-      setIsValid(phone.length==11 && name.length>0 && description.length>0)
-    }catch{
-      setIsValid(false)
-    }
-  }
-
-  function sendForm(e){
-    e.preventDefault()
-    validate()
-    if(description===null) setDescription("")
-    if(phone===null) setPhone("")
-    if(name===null) setName("")
-    if(!isValid) return
-    setStatus('loading')
-
-    setTimeout(()=>{
-      setStatus('loaded')
-    }, 1500)
-    setTimeout(()=>{
-      setStatus('input')
-    }, 3000) 
-    
-    axios.post('/api/send', {
-      name: name,
-      phone: phone,
-      client_type: clientType,
-      description: description,
-      subject: 4
-    })
-  }
   return (
     <>
       <Header></Header>
@@ -126,69 +88,7 @@ function Page(){
             </div>
           </div>
         </Section>
-        <Section id="form" sectionClassName="form">
-          <h2>Остались вопросы?</h2>
-          <p className='text-center desktop mb-3'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
-          <div className='w-100 section-content flex-row-reverse'>
-            <div className='w-50 mb-4 d-flex flex-column justify-content-center align-items-center'>
-              <img className='w-100' style={{maxWidth: '30rem'}} src="/images/home/20943659.webp" alt="" />
-              <p className='text-center mobile tablet'>Заполните форму, и наш специалист свяжется с вами в течении часа</p>
-            </div>
-            <form className='my-form w-50' action="">
-              <div className='d-flex flex-column gap-2'>
-                <label htmlFor="client_type">Тип клиента</label>
-                <select className="my-input" style={{cursor: 'pointer'}} onChange={e=>setClientType(e.target.value)} value={clientType} required name="" id="client_type">
-                  <option style={{cursor: 'pointer'}} value="0">Физическое лицо</option>
-                  <option style={{cursor: 'pointer'}} value="1">Юридическое лицо</option>
-                </select>
-              </div>
-              <div className='d-flex flex-column gap-2'>
-                <label htmlFor="name">Ваше имя</label>
-                <input className={`my-input ${name===null||name.length>0?'':'invalid'}`} id='name' type="text" placeholder='Иван Иванов' onChange={e => setName(e.target.value)} required/>
-              </div>
-              <div className='d-flex flex-column gap-2'>
-                <label htmlFor="phone">Номер телефона</label>
-                <PhoneInput
-                  value={'+7'}
-                  placeholder='+7 (495) 123-4567'
-                  country={'ru'}
-                  countryCodeEditable={false}
-                  disableDropdown={true}
-                  inputProps={{
-                    name: 'phone',
-                    required: true
-                  }}
-                  buttonStyle={{
-                    border: 'none',
-                    backgroundColor: 'transparent',
-                    borderRadius: 0
-                  }}
-                  inputClass={`my-input ${phone===null||phone.length==11?'':'invalid'}`}
-                  onChange={phone => setPhone(phone)}
-                ></PhoneInput>
-              </div>
-              <div className='d-flex flex-column gap-2 height-showup'>
-                <label htmlFor="description">Описание</label>
-                <textarea
-                  className={`${description===null || description.length>0?'':'invalid'}`}
-                  placeholder='Как мы можем вам помочь?'
-                  onChange={e=>setDescription(e.target.value)}
-                  name="description"
-                  id="description"
-                  required
-                ></textarea>
-              </div>
-              <div className='w-100 d-flex justify-content-center' style={{height: '7rem'}}>
-                {status == 'input' && <div className='w-100'>
-                  <button className='my-button w-100' type='submit' onClick={e=>sendForm(e)}>Отправить</button>
-                  <div className='note'>При отправке заявки вы соглашаетесь на <a href="/private-policy" className='link'>обработку персональных данных</a></div>
-                </div>}
-                {status=='loading' && <Loader></Loader>}
-                {status=='loaded' && <Check></Check>}
-              </div>
-            </form>
-          </div>
-        </Section>
+        <Form _subject={4}></Form>
       </main>
       <Footer></Footer>
     </>

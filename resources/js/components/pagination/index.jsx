@@ -1,5 +1,5 @@
 import { createSearchParams, Link, useSearchParams } from 'react-router-dom'
-import './index.scss'
+
 import { useEffect, useState } from 'react';
 
 function Component({count=1, resetPage}){

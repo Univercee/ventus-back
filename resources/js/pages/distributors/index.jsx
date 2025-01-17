@@ -5,7 +5,7 @@ import Copy from '@components/copy'
 import distributors from '@data/distributors.json'
 import { useEffect, useState } from 'react'
 import ReactDOM from 'react-dom/client';
-import './index.scss'
+
 import Footer from '@layout/footer'
 
 const splitPath = window.location.pathname.split('/')

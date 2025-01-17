@@ -1,8 +1,8 @@
-import './index.scss'
 
-function Loader(){
+
+function Loader({color}){
   return(
-    <span className="loader"></span>
+    <span style={{'--color': color}} className="loader"></span>
   )
 }
 

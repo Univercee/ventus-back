@@ -2,12 +2,10 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import InfoLink from '@components/info-link'
-import './index.scss'
+
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from 'swiper/modules';
 import { useEffect, useState } from 'react';
-
-const isMobile = window.innerWidth < 768
 
 const INFO = [
   {
@@ -29,7 +27,7 @@ const INFO = [
 ]
 
 
-function Component({progress, gltf}){
+function Component({progress, isMobile, gltf}){
   const [activeInfoImage, setActiveInfoImage] = useState(-1)
   const [swiper, setSwiper] = useState(null);
 
@@ -43,6 +41,7 @@ function Component({progress, gltf}){
 
   return (
     <div className='slide1' style={{'--progress': progress}}>
+      {isMobile && <img id='info-link-image' className='info-link__content ticket'/>}
       {!isMobile && <div className='slide1__grid'>
         <div className='slide1__grid__item'>
           <h5>Внутренняя решетка</h5>
@@ -58,6 +57,7 @@ function Component({progress, gltf}){
                 text={el.text}
                 imageSrc={el.src}
                 isActive={activeInfoImage==i}
+                isMobile={isMobile}
                 setIsActive={setActiveInfoImage}
                 isLast={i == INFO.length-1}
               ></InfoLink>

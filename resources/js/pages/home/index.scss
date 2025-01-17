@@ -20,21 +20,20 @@
 }
 
 .preview {
+  background-image: url('../../../../public/3d/bg.webp');
   padding: 0 !important;
+  padding-top: 0 !important;
   margin-top: 0 !important;
-  overflow: hidden;
-  background-position: 50%;
   background-size: cover;
-  height: 100dvh;
+  background-position: center;
+  min-height: max-content;
   position: sticky;
   top: 0;
-  left: 0;
 
   &__container {
-    width: 100vw !important;
-    max-width: 100vw !important;
-    margin: 0 !important;
     padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
   }
 
   &__wrapper {
@@ -51,9 +50,9 @@
     position: absolute;
     width: 100%;
     z-index: 13;
-    margin-top: 6rem;
+    margin-top: 3rem;
     left: 0;
-    padding: 0 3rem;
+    padding: 3rem;
   }
 }
 
@@ -210,8 +209,12 @@
      }
   }
 
+  .preview {
+    background-image: url('../../../../public/3d/bg_mobile.webp');
+  }
+
   .preview__slider {
-    padding: 0 1rem;
+    padding: 3rem 1rem 1rem 1rem;
   }
 
   .partners {
@@ -233,8 +236,6 @@
 
 @include media-breakpoint-down(sm){
   .preview {
-    height: 100dvh;
-
     h1 {
       font-size: 4vw;
     }

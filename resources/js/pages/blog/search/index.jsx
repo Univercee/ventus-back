@@ -1,6 +1,6 @@
 import { createSearchParams, useSearchParams } from 'react-router-dom';
 import { useEffect, useRef } from 'react';
-import './index.scss';
+;
 
 function Component(){
   const [searchParams, setSearchParams] = useSearchParams()

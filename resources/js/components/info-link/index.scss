@@ -6,6 +6,8 @@
 .info-link {
   display: inline;
   position: relative;
+  text-decoration: underline;
+  cursor: help;
 
   &__content {
     position: absolute;

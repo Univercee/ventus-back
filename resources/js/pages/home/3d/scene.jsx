@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { CubeTextureLoader, AnimationMixer, Clock, DoubleSide, HemisphereLight, MeshPhysicalMaterial, PCFSoftShadowMap, Scene, WebGLRenderer } from '@three/src/Three';
-import './index.scss'
+
 //consts
 const clock = new Clock();
 
@@ -96,6 +96,7 @@ function Component({gltf, animationContainerHeight}){
     setAction(_action)
     setMixer(_mixer)
     setCamera(gltf.cameras[0])
+
   }, [gltf])
 
   useEffect(()=>{
@@ -107,6 +108,7 @@ function Component({gltf, animationContainerHeight}){
 
   useEffect(()=>{
     if(!model) return
+    onModelLoad()
     scene.add(model)
     const offsetTop = document.getElementById('preview').offsetTop
     updateAnimation(offsetTop/animationContainerHeight)
@@ -137,6 +139,18 @@ function Component({gltf, animationContainerHeight}){
       camera.updateProjectionMatrix();
     }
     renderer.setSize( window.innerWidth, window.outerHeight);
+  }
+
+  function onModelLoad(){
+    document.getElementById('preview').style.backgroundImage = ''
+    scene.onBeforeRender = function(renderer, scene, camera, geometry, material, group) {
+      onModelRender()
+    }
+  }
+
+  function onModelRender(){
+    const el = document.getElementById('model-status-message')
+    if(el) el.remove()
   }
 
   return <>
