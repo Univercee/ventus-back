@@ -16,26 +16,26 @@ const pages = ['about','agents','blog','contacts','distributors','home','news','
 pages.forEach(page => {
   const pageStyles = glob.sync(`resources/js/pages/${page}/**/*.scss`, { nodir: true })
   pageStyles.forEach(function (filepath) {
-    mix.sass(filepath, `build/js/${page}/index.css`);
+    mix.sass(filepath, `build/js/${page}/index.css`).version();
   });
 })
 
 
 mix.setPublicPath('public/')
-  .js('resources/js/pages/about/index.jsx', 'build/js/about').react()
-  .js('resources/js/pages/agents/index.jsx', 'build/js/agents').react()
-  .js('resources/js/pages/blog/index.jsx', 'build/js/blog').react()
-  .js('resources/js/pages/contacts/index.jsx', 'build/js/contacts').react()
-  .js('resources/js/pages/distributors/index.jsx', 'build/js/distributors').react()
-  .js('resources/js/pages/home/index.jsx', 'build/js/home').react()
-  .js('resources/js/pages/news/index.jsx', 'build/js/news').react()
-  .js('resources/js/pages/notFound/index.jsx', 'build/js/notFound').react()
-  .js('resources/js/pages/object/index.jsx', 'build/js/object').react()
-  .js('resources/js/pages/objects/index.jsx', 'build/js/objects').react()
-  .js('resources/js/pages/policy/index.jsx', 'build/js/policy').react()
-  .js('resources/js/pages/videos/index.jsx', 'build/js/videos').react()
-  .sass('resources/css/index.scss', 'build/css/')
-  .sass('resources/css/fonts.scss', 'build/css/')
+  .js('resources/js/pages/about/index.jsx', 'build/js/about').react().version()
+  .js('resources/js/pages/agents/index.jsx', 'build/js/agents').react().version()
+  .js('resources/js/pages/blog/index.jsx', 'build/js/blog').react().version()
+  .js('resources/js/pages/contacts/index.jsx', 'build/js/contacts').react().version()
+  .js('resources/js/pages/distributors/index.jsx', 'build/js/distributors').react().version()
+  .js('resources/js/pages/home/index.jsx', 'build/js/home').react().version()
+  .js('resources/js/pages/news/index.jsx', 'build/js/news').react().version()
+  .js('resources/js/pages/notFound/index.jsx', 'build/js/notFound').react().version()
+  .js('resources/js/pages/object/index.jsx', 'build/js/object').react().version()
+  .js('resources/js/pages/objects/index.jsx', 'build/js/objects').react().version()
+  .js('resources/js/pages/policy/index.jsx', 'build/js/policy').react().version()
+  .js('resources/js/pages/videos/index.jsx', 'build/js/videos').react().version()
+  .sass('resources/css/index.scss', 'build/css/').version()
+  .sass('resources/css/fonts.scss', 'build/css/').version()
 
 mix.js('resources/js/pages/home/3d/index.jsx', 'build/js/model.js')
   .extract(['@fortawesome'], '/build/js/icons.chunk.js')
