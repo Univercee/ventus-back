@@ -51,23 +51,15 @@ function About(){
                 </div>
                 <div className='d-flex align-items-center p-5 justify-content-between about__signature'>
                   <div className='d-flex flex-column'>
-                    <p className='accented fs-6'>Горкунов Сергей Сергеевич,</p>
-                    <p className='accented fs-6'>Директор по развитию</p>
                     <div className='mt-3'>
                       <img style={{width: '8rem'}} src="/images/shared/logo-dark.webp" alt="Логотип Ventus Fresh" />
                     </div>
-                  </div>
-                  <div className='align-self-start'>
-                    <img className='align-self-end' style={{width: '7rem'}} src="/images/about/image_370.webp" alt="" />
                   </div>
                 </div>
               </div>
               <div className='w-25 d-flex flex-column justify-content-end desktop'>
                 
               </div>
-            </div>
-            <div className='about__image' style={{bottom: 0, right: 0}}>
-              <img className='w-100' style={{filter: 'drop-shadow(3px 3px 2px #293241)'}} src="/images/about/image-CRFP7A2AW-transformed.webp" alt="Горкунов Сергей" />
             </div>
           </div>
         </Section>

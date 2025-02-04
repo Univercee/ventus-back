@@ -9,10 +9,6 @@
     position: relative;
   }
 
-  &__content {
-    width: 75%;
-  }
-
   &__socials {
     @extend .gap-3, .shadow !optional;
     display: flex;
