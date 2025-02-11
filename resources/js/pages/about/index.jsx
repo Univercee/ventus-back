@@ -3,29 +3,10 @@ import Section from '@layout/section';
 import ReactDOM from 'react-dom/client';
 import Footer from '@layout/footer';
 import Form from '@pages/home/sections/form';
-import { useEffect } from 'react';
 import React from 'react';
 import { DotLottieReact } from '@lottiefiles/dotlottie-react';
 
 function About(){
-  useEffect(()=>{
-    // onscroll()
-    // window.addEventListener('scroll', onscroll)
-    // return(()=>{
-    //   window.removeEventListener('scroll', onscroll)
-    // })
-  }, [])
-
-  function onscroll(){
-    const dots = document.getElementsByClassName('dot')
-    let index = 0
-    Array.from(dots).forEach((el, i)=>{
-      let rect = el.getBoundingClientRect()
-      console.log(el);
-    })
-  }
-  
-
   return (
     <>
       <Header></Header>

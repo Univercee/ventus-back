@@ -16,15 +16,14 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}" />
-        <link rel="stylesheet" href="{{ mix('/build/js/home/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/build/pages/home/index.css') }}">
         @include('shared.styles')
     </head>
     <body>
         <div id="root"></div>
-        <script src="{{ mix('/build/js/home/index.js') }}"></script>
-        <script src="{{ mix('/build/js/axios.chunk.js') }}"></script>
-        <script src="{{ mix('/build/js/three.chunk.js') }}"></script>
-        <script src="{{ mix('/build/js/model.js') }}"></script>
+        <script src="{{ mix('/build/pages/home/index.js') }}"></script>
+        <script src="{{ mix('/build/vendors/axios.chunk.js') }}"></script>
+        <script src="{{ mix('/build/vendors/three.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

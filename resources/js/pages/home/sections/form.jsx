@@ -3,7 +3,6 @@ import Loader from '@components/loader'
 import Check from '@components/check';
 import { useEffect, useState } from 'react';
 import axios from 'axios';import React from 'react';
-import { DotLottieReact } from '@lottiefiles/dotlottie-react';
 
 
 function Form({_clientType=0, _subject=4, _color=0, onSend=()=>{}, showHeader=true}) {

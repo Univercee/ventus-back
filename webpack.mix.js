@@ -16,36 +16,36 @@ const pages = ['about','agents','blog','contacts','distributors','home','news','
 pages.forEach(page => {
   const pageStyles = glob.sync(`resources/js/pages/${page}/**/*.scss`, { nodir: true })
   pageStyles.forEach(function (filepath) {
-    mix.sass(filepath, `build/js/${page}/index.css`).version();
+    mix.sass(filepath, `build/pages/${page}/index.css`).version();
   });
 })
 
 
 mix.setPublicPath('public/')
-  .js('resources/js/pages/about/index.jsx', 'build/js/about').react().version()
-  .js('resources/js/pages/agents/index.jsx', 'build/js/agents').react().version()
-  .js('resources/js/pages/blog/index.jsx', 'build/js/blog').react().version()
-  .js('resources/js/pages/contacts/index.jsx', 'build/js/contacts').react().version()
-  .js('resources/js/pages/distributors/index.jsx', 'build/js/distributors').react().version()
-  .js('resources/js/pages/home/index.jsx', 'build/js/home').react().version()
-  .js('resources/js/pages/news/index.jsx', 'build/js/news').react().version()
-  .js('resources/js/pages/notFound/index.jsx', 'build/js/notFound').react().version()
-  .js('resources/js/pages/object/index.jsx', 'build/js/object').react().version()
-  .js('resources/js/pages/objects/index.jsx', 'build/js/objects').react().version()
-  .js('resources/js/pages/policy/index.jsx', 'build/js/policy').react().version()
-  .js('resources/js/pages/videos/index.jsx', 'build/js/videos').react().version()
+  .js('resources/js/pages/about/index.jsx', 'build/pages/about').react().version()
+  .js('resources/js/pages/agents/index.jsx', 'build/pages/agents').react().version()
+  .js('resources/js/pages/blog/index.jsx', 'build/pages/blog').react().version()
+  .js('resources/js/pages/contacts/index.jsx', 'build/pages/contacts').react().version()
+  .js('resources/js/pages/distributors/index.jsx', 'build/pages/distributors').react().version()
+  .js('resources/js/pages/home/index.jsx', 'build/pages/home').react().version()
+  .js('resources/js/pages/news/index.jsx', 'build/pages/news').react().version()
+  .js('resources/js/pages/notFound/index.jsx', 'build/pages/notFound').react().version()
+  .js('resources/js/pages/object/index.jsx', 'build/pages/object').react().version()
+  .js('resources/js/pages/objects/index.jsx', 'build/pages/objects').react().version()
+  .js('resources/js/pages/policy/index.jsx', 'build/pages/policy').react().version()
+  .js('resources/js/pages/videos/index.jsx', 'build/pages/videos').react().version()
   .sass('resources/css/index.scss', 'build/css/').version()
   .sass('resources/css/fonts.scss', 'build/css/').version()
 
 mix.js('resources/js/pages/home/3d/index.jsx', 'build/js/model.js')
-  .extract(['vanta'], '/build/js/vanta.chunk.js')
-  .extract(['@fortawesome'], '/build/js/icons.chunk.js')
-  .extract(['@reduxjs', 'redux', 'react-redux'], '/build/js/redux.chunk.js')
-  .extract(['htmlparser2', 'entities', 'html-to-react'], '/build/js/htmlparser.chunk.js')
-  .extract(['three'], '/build/js/three.chunk.js')
-  .extract(['swiper'], '/build/js/swiper.chunk.js')
-  .extract(['axios'], '/build/js/axios.chunk.js')
-  .extract('/build/js/vendors.chunk.js')
+mix.extract(['@fortawesome'], '/build/vendors/fortawesome.chunk.js')
+  .extract(['@reduxjs', 'redux', 'react-redux'], '/build/vendors/redux.chunk.js')
+  .extract(['htmlparser2', 'entities', 'html-to-react'], '/build/vendors/htmlparser2.chunk.js')
+  .extract(['three'], '/build/vendors/three.chunk.js')
+  .extract(['swiper'], '/build/vendors/swiper.chunk.js')
+  .extract(['axios'], '/build/vendors/axios.chunk.js')
+  .extract(['@lottiefiles'], '/build/vendors/lottiefiles.chunk.js')
+  .extract('/build/vendors/vendors.chunk.js')
   .mergeManifest()
 
 mix.alias({
@@ -73,14 +73,14 @@ mix.webpackConfig({
     },
   },
   plugins: [
-    // new BundleAnalyzerPlugin(),
-    // new OptimizeThreeWebpackPlugin(),
-    // new PurgeCSSPlugin({
-    //   paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
-    //   safelist: {
-    //     greedy: [/__wrapper$/, /__container$/]
-    //   }
-    // }),
+    new BundleAnalyzerPlugin(),
+    // new OptimizeThreeWebpackPlugin(),  
+    new PurgeCSSPlugin({
+      paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
+      safelist: {
+        greedy: [/__wrapper$/, /__container$/]
+      }
+    }),
   ],
   devServer: {
     proxy: {

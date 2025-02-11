@@ -15,12 +15,12 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/contacts" />
-        <link rel="stylesheet" href="{{ mix('/build/js/contacts/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/build/pages/contacts/index.css') }}">
         @include('shared.styles')
     </head>
     <body>
         <div id="root"></div>
-        <script src="{{ mix('/build/js/contacts/index.js') }}"></script>
+        <script src="{{ mix('/build/pages/contacts/index.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

@@ -9,13 +9,6 @@ function Preview({setShowHeaderBgPosition}) {
     onResize()
     window.addEventListener('resize', onResize)
     loadScript('/build/js/model.js', false, true)
-    // Promise.allSettled([loadScript('https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js', true),
-    //   loadScript('https://cdn.rawgit.com/mrdoob/three.js/master/examples/js/loaders/DRACOLoader.js', true),
-    //   loadScript('https://cdn.rawgit.com/mrdoob/three.js/master/examples/js/loaders/GLTFLoader.js', true)
-    // ]).then(()=>{
-    //   loadScript('/build/js/model.js', false, true)
-    // })
-
     return ()=>{
       window.removeEventListener('resize', onResize)
     }

@@ -25,16 +25,16 @@ use Illuminate\Support\Facades\URL;
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/blog/<?php echo $id; ?>" />
-        <link rel="stylesheet" href="{{ mix('/build/js/news/index.css') }}">
-        <link rel="stylesheet" href="{{ mix('/build/js/blog/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/build/pages/news/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/build/pages/blog/index.css') }}">
         @include('shared.styles')
     </head>
     <body>
         <div id="root"></div>
-        <script src="{{ mix('/build/js/news/index.js') }}"></script>
-        <script src="{{ mix('/build/js/htmlparser.chunk.js') }}"></script>
-        <script src="{{ mix('/build/js/redux.chunk.js') }}"></script>
-        <script src="{{ mix('/build/js/swiper.chunk.js') }}"></script>
+        <script src="{{ mix('/build/pages/news/index.js') }}"></script>
+        <script src="{{ mix('/build/vendors/htmlparser2.chunk.js') }}"></script>
+        <script src="{{ mix('/build/vendors/redux.chunk.js') }}"></script>
+        <script src="{{ mix('/build/vendors/swiper.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

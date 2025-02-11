@@ -41,12 +41,12 @@ use Illuminate\Support\Facades\URL;
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/distributors/<?php echo $id; ?>" />
-        <link rel="stylesheet" href="{{ mix('/build/js/distributors/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/build/pages/distributors/index.css') }}">
         @include('shared.styles')
     </head>
     <body>
         <div id="root"></div>
-        <script src="{{ mix('/build/js/distributors/index.js') }}"></script>
+        <script src="{{ mix('/build/pages/distributors/index.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

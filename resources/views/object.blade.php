@@ -42,13 +42,13 @@ use Illuminate\Support\Facades\URL;
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/objects/<?php echo $id; ?>" />
-        <link rel="stylesheet" href="{{ mix('/build/js/object/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/build/pages/object/index.css') }}">
         @include('shared.styles')
     </head>
     <body>
         <div id="root"></div>
-        <script src="{{ mix('/build/js/object/index.js') }}"></script>
-        <script src="{{ mix('/build/js/icons.chunk.js') }}"></script>
+        <script src="{{ mix('/build/pages/object/index.js') }}"></script>
+        <script src="{{ mix('/build/vendors/fortawesome.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>
