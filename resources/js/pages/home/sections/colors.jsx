@@ -4,7 +4,7 @@ import FormModal from '@components/form-modal'
 import ColorPicker from '@components/color-picker';
 
 function Colors() {
-  const [color, setColor] = useState(0)
+  const [color, setColor] = useState(null)
   const [showForm, setShowForm] = useState(false)
 
   function closeForm(){
@@ -23,18 +23,25 @@ function Colors() {
       <div className='d-flex gap-3 section-content'>
         <div className='d-flex flex-wrap gap-5 justify-content-center'>
           <p className='w-100 mb-3 text-center'>Выберите один из базовых цветов, которые всегда в наличии на нашем складе</p>
-          <div className='my-card shadow colors__color-card p-0' style={{'--delay': `0s`}}>
-            <div style={{backgroundColor: 'black', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
-            <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
-              <div><h6>Черный</h6></div>
-              <a onClick={()=>{openForm(1)}}><button className='my-button my-button_medium'>Заказать</button></a>
-            </div>
-          </div>
           <div className='my-card shadow colors__color-card p-0' style={{'--delay': `.2s`}}>
             <div style={{backgroundColor: 'whitesmoke', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
-              <div><h6>Белый</h6></div>
+              <div><h6>RAL 9003 (Белый)</h6></div>
               <a onClick={()=>{openForm(0)}}><button className='my-button my-button_medium'>Заказать</button></a>
+            </div>
+          </div>
+          <div className='my-card shadow colors__color-card p-0' style={{'--delay': `0s`}}>
+            <div style={{backgroundColor: 'black', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
+            <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
+              <div><h6>RAL 9005 (Черный)</h6></div>
+              <a onClick={()=>{openForm(1)}}><button className='my-button my-button_medium'>Заказать</button></a>
+            </div>
+          </div>
+          <div className='my-card shadow colors__color-card p-0' style={{'--delay': `0s`}}>
+            <div style={{backgroundColor: '#3F2D27', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
+            <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
+              <div><h6>RAL 8017 (Коричневый)</h6></div>
+              <a onClick={()=>{openForm(3)}}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
         </div>

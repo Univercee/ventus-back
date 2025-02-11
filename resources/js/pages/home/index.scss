@@ -20,20 +20,21 @@
 }
 
 .preview {
-  background-image: url('../../../../public/3d/bg.webp');
   padding: 0 !important;
   padding-top: 0 !important;
   margin-top: 0 !important;
-  background-size: cover;
-  background-position: center;
-  min-height: max-content;
-  position: sticky;
-  top: 0;
 
+  .buttons-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-grow: 1;
+  }
+  
   &__container {
     padding: 0 !important;
     margin: 0 !important;
-    max-width: 100% !important;
+    max-width: 1600px !important;
   }
 
   &__wrapper {
@@ -46,16 +47,52 @@
     min-height: 100%;
   }
 
-  &__slider {
-    position: absolute;
+  &__list {
+    font-size: 1.45rem;
+    min-width: 405px;
+  }
+
+  &__slide {
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
     width: 100%;
+    height: calc(100% - 4rem);
     z-index: 13;
-    margin-top: 3rem;
+    margin-top: 4rem;
     left: 0;
     padding: 3rem;
+  
+    &__title-wrapper {
+      display: flex;
+      flex-direction: column;
+      width: max-content;
+      padding: 1.5rem;
+      background-color: white;
+      // box-shadow: 0px 0px 0 10px white, 35px 35px 0px -10px #3572EF, -25px -25px 0px -10px #53a417;
+      box-shadow: 0px 0px 0 10px white, 35px 35px 0px -10px #3572EF;
+    } 
+  
+    h1 {
+      color: black;
+      font-family: 'Uncage';
+      width: max-content;
+      position: relative;
+  
+      .title {
+        font-size: 3rem;
+      }
+    }
+
+    .flag {
+      width: max-content;
+      
+      h3 {
+        font-size: .7rem;
+      }
+    }
   }
 }
-
 
 .advantages {
   &__wrapper{
@@ -186,14 +223,9 @@
   }
 }
 
-@include media-breakpoint-down(xl) {
-  .preview h1 {
-    font-size: 3vw;
-  }
-}
-
 //=====================BREAKPOINTS
 @include media-breakpoint-down(md) {
+
   .advantages {
     .record__name {
       font-size: 1rem !important;
@@ -210,11 +242,43 @@
   }
 
   .preview {
-    background-image: url('../../../../public/3d/bg_mobile.webp');
-  }
+    .buttons-container {
+      flex-direction: column;
+      flex-grow: 0;
+    }
 
-  .preview__slider {
-    padding: 3rem 1rem 1rem 1rem;
+    &__list {
+      font-size: 1.2rem;
+      min-width: 0 !important;
+      backdrop-filter: blur(20px);
+      padding: 1rem !important;
+    }
+
+    &__slide {
+      padding: 3rem 1rem 1rem 1rem;
+      justify-content: space-between;
+  
+      &__title {
+        width: 100% !important;
+        text-align: center;
+        --g: 1rem !important;
+
+        &-wrapper {
+          width: calc(100% - 17px);
+          padding: 0;
+        }
+  
+        .title {
+          font-size: 2rem !important;
+        }
+      }
+  
+      .flag {
+        margin: auto;
+        left: 0;
+        right: 0;
+      }
+    }
   }
 
   .partners {
@@ -236,10 +300,6 @@
 
 @include media-breakpoint-down(sm){
   .preview {
-    h1 {
-      font-size: 4vw;
-    }
-
     &__title-wrapper {
       width: calc(100vw - 3rem);
       text-align: center;

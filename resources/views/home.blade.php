@@ -23,7 +23,8 @@
         <div id="root"></div>
         <script src="{{ mix('/build/js/home/index.js') }}"></script>
         <script src="{{ mix('/build/js/axios.chunk.js') }}"></script>
-        <script src="{{ mix('/build/js/swiper.chunk.js') }}"></script>
+        <script src="{{ mix('/build/js/three.chunk.js') }}"></script>
+        <script src="{{ mix('/build/js/model.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

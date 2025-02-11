@@ -1,0 +1,154 @@
+@import '~styles/variables.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
+
+$shadow: 0 4px 12px -2px rgba(#6B75A1, .16);
+$c-darkGray: #4a4a4e;
+$ease: all 300ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+.icon::before {
+    display: inline-block;
+    font-style: normal;
+    font-variant: normal;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+  }
+
+.button {
+   padding: 1rem 3.5rem 1rem 1.5rem;
+   transition: .2s all;
+   cursor: pointer;
+   box-shadow: -12px -9px 0px rgba(255,255,255,1), -18px -15px 0px $color-primary;
+   
+   p {
+      padding: 0;
+      margin: 0;
+   }
+   
+   &:before {
+      font-weight: 900;
+      content: url('../../../../public/images/shared/right-arrow.svg');
+      position: absolute;
+      right: 24px;
+      bottom: 15px;
+      transition: .2s all;
+      opacity: 1;
+      width: 15px;
+   }
+   
+   &:after {
+      position: absolute;
+      left: 0;
+      top: 0;
+      z-index: -999;
+      content: '';
+      background: #efefef;
+      height:50px;
+      width: 100%;
+      transition: .3s all;
+   }
+   
+   &:hover {
+      box-shadow: 12px 9px 0px rgba(255,255,255,1), 18px 15px 0px $color-primary;
+      
+      &:before {
+         position: absolute;
+         right: 15px;
+         opacity: 1;
+      }
+      
+      &:after {
+         width: 50%;
+      }
+   }
+}
+
+   
+.animated-button {
+  color: $c-darkGray;
+  text-decoration: none;
+  transition: .2s;
+  text-align: left;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 1px;
+
+  &-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    transform: scale(1.2);
+  }
+}
+
+$speed: 0.5s;
+
+.btn-flip{
+  opacity: 1;
+  outline: 0;
+  color: #fff;
+  font-weight: 500;
+  line-height: 40px;
+  position: relative;
+  text-align: center;
+  font-size: 14px;
+  display: inline-block;
+  text-decoration: none;
+  font-family: 'Inter';
+  text-transform: uppercase;
+  
+  &:hover{
+    
+    &:after{
+      opacity: 1;
+      transform: translateY(0) rotateX(0);
+    }
+    
+    &:before{
+      opacity: 0;
+      transform: translateY(50%) rotateX(90deg);
+    }
+  }
+  
+  &:after{
+    top: 0;
+    left: 0;
+    opacity: 0;
+    width: 100%;
+    color: white;
+    display: block;
+    transition: $speed;
+    position: absolute;
+    background: $color-primary;
+    content: attr(data-back);
+    transform: translateY(-50%) rotateX(90deg);
+  }
+  
+  &:before{
+    top: 0;
+    left: 0;
+    opacity: 1;
+    color: $color-blue-dark;
+    display: block;
+    padding: 0 10px;
+    line-height: 40px;
+    transition: $speed;
+    position: relative;
+    background: none;
+    content: attr(data-front);
+    transform: translateY(0) rotateX(0);
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .animated-button {
+    width: 90%;
+
+    &-wrapper {
+      transform: none;
+    }
+  }
+}

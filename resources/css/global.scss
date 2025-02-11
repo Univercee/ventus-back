@@ -22,9 +22,8 @@ h3 {
 }
 
 h1 {
-  font-size: 3rem;
+  font-size: 1.5rem !important;
   text-transform: uppercase !important;
-  letter-spacing: .3rem !important;
 }
 
 h2 {
@@ -283,7 +282,7 @@ section {
 .corner-borders {
   --color: black;
   --s: 20px; /* the size on the corner */
-  --t: 5px;  /* the thickness of the border */
+  --t: 4px;  /* the thickness of the border */
   --g: 1.5rem; /* the gap between the border and image */
   
   padding: calc(var(--g) + var(--t));
@@ -364,6 +363,10 @@ section {
   }
 }
 
+*>.invalid {
+  content: "*";
+}
+
 .selected-flag {
   pointer-events: none !important;
   cursor: default !important;
@@ -375,7 +378,7 @@ section {
 
 body {
   font-family: 'Inter', sans-serif !important;
-  overflow-x: hidden;
+  overflow-x: hidden !important;
   anchor-name: --body;
 
   &:has(.no-scroll) {
@@ -383,7 +386,7 @@ body {
   }
 
   &:has(.mask) {
-    overflow-y: scroll;
+    overflow-y: scroll !important;
   }
 }
 
@@ -418,10 +421,13 @@ header {
   position: fixed;
   width: 100%;
   z-index: 99;
+  left: 0;
+  right: 0;
+  margin: auto;
+  max-width: 1600px;
 
   &__wrapper {
-    padding-top: 1rem;
-    padding-bottom: 1rem;
+    padding: 1rem;
     position: relative;
     transition: background .1s, top .3s;
   }
@@ -662,17 +668,14 @@ footer {
       text-align: center;
     }
   }
-
-  .corner-borders {
-    --t: 3px;
-  }
-
-  h1, h2{
-    letter-spacing: .4rem !important;
-  }
 }
 
 @include media-breakpoint-down(sm) {
+
+  h1 {
+    font-size: 1.2rem !important;
+  }
+
   header nav {
     width: 100dvw;
     right: -100dvw;
@@ -704,7 +707,6 @@ footer {
   }
 
   h1, h2{
-    letter-spacing: .4rem !important;
     word-wrap: break-word;
   }
 }
