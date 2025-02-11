@@ -19,9 +19,6 @@ function About(){
             <div className='d-flex'>
               <div className='about__content'>
                 <div className='p-5 pb-0'>
-                  <div className='about__image_mobile w-100 mb-4'>
-                    <img className='w-100' src="/images/about/image_380.webp" alt="Оконный приточный клапан Ventus OK 400" itemProp="contentUrl"/>
-                  </div>
                   <div className='d-flex flex-column gap-3'>
                     <p>
                       Компания «ВЕНТУС - ФРЕШ» основана в 2023 году. Мы создали для Вас уникальный приточный вентиляционный клапан, который является альтернативой более дорогих систем вентиляции.
