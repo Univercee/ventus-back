@@ -38,6 +38,7 @@ mix.setPublicPath('public/')
   .sass('resources/css/fonts.scss', 'build/css/').version()
 
 mix.js('resources/js/pages/home/3d/index.jsx', 'build/js/model.js')
+  .extract(['vanta'], '/build/js/vanta.chunk.js')
   .extract(['@fortawesome'], '/build/js/icons.chunk.js')
   .extract(['@reduxjs', 'redux', 'react-redux'], '/build/js/redux.chunk.js')
   .extract(['htmlparser2', 'entities', 'html-to-react'], '/build/js/htmlparser.chunk.js')
@@ -60,7 +61,7 @@ mix.alias({
 })
 .options({
   hmrOptions: {
-    host: '172.16.153.176',
+    host: '172.16.153.197',
     port: 8000
   }
 })
@@ -73,13 +74,13 @@ mix.webpackConfig({
   },
   plugins: [
     // new BundleAnalyzerPlugin(),
-    new OptimizeThreeWebpackPlugin(),
-    new PurgeCSSPlugin({
-      paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
-      safelist: {
-        greedy: [/__wrapper$/, /__container$/]
-      }
-    }),
+    // new OptimizeThreeWebpackPlugin(),
+    // new PurgeCSSPlugin({
+    //   paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
+    //   safelist: {
+    //     greedy: [/__wrapper$/, /__container$/]
+    //   }
+    // }),
   ],
   devServer: {
     proxy: {

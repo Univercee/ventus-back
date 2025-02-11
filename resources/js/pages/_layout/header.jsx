@@ -2,6 +2,7 @@ import { useEffect, useState } from "react"
 import BarsToggler from "@components/bars-toggler"
 import links from '@data/links.json'
 import markets from '@data/markets.json'
+import { FlipButton } from '@components/buttons/index'
 
 function Header({className='', showHeaderBgPosition = 0}){
   const [isOpen, setIsOpen] = useState(false)
@@ -34,38 +35,36 @@ function Header({className='', showHeaderBgPosition = 0}){
   return (
     <>
       <header className={`header ${className}`}>
-        <div  className={`header__wrapper ${scrollPosition>showHeaderBgPosition?'bg-white shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
-          <div className="px-4">
-            <div className='header__content'>
-              <div className="d-flex flex-column">
-                <a href={"/"}><img style={{height: '2.5rem'}} src="/images/shared/logo-dark.webp" alt="Логотип VentusFresh" /></a>
-                <div className="header__logo-text">Приточная вентиляция</div>
+        <div className={`header__wrapper ${scrollPosition>showHeaderBgPosition?'bg-white shadow':''}`} style={{top: isOpen?'-7rem':'0'}}>
+          <div className='header__content'>
+            <div className="d-flex flex-column">
+              <a href={"/"}><img style={{height: '2.5rem'}} src="/images/shared/logo-dark.webp" alt="Логотип VentusFresh" /></a>
+              <div className="header__logo-text">Приточная вентиляция</div>
+            </div>
+            <div className="d-flex w-100 justify-content-between align-items-center desktop-only">
+              <div className={`d-flex link-group`}>
+                <FlipButton href="/" backText="Главная" frontText="Главная"></FlipButton>
+                <FlipButton href="/about" backText="О компании" frontText="О компании"></FlipButton>
+                <FlipButton href="/blog" backText="Блог" frontText="Блог"></FlipButton>
+                <FlipButton href="/videos" backText="Видео" frontText="Видео"></FlipButton>
+                <FlipButton href="/objects" backText="Завершенные объекты" frontText="Завершенные объекты"></FlipButton>
+                <FlipButton href="/contacts" backText="Контакты" frontText="Контакты"></FlipButton>
               </div>
-              <div className="d-flex w-100 justify-content-between align-items-center desktop-only">
-                <div className={`d-flex link-group`}>
-                  <a className={`link-group__item ${window.location.pathname=='/'?'active':''}`} href={'/'}>Главная</a>
-                  <a className={`link-group__item ${window.location.pathname=='/about'?'active':''}`} href={'/about'}>О компании</a>
-                  <a className={`link-group__item ${window.location.pathname=='/blog'?'active':''}`} href={'/blog'}>Блог</a>
-                  <a className={`link-group__item ${window.location.pathname=='/videos'?'active':''}`} href={'/videos'}>Видео</a>
-                  <a className={`link-group__item ${window.location.pathname=='/objects'?'active':''}`} href={'/objects'}>Завершенные объекты</a>
-                  <a className={`link-group__item ${window.location.pathname=='/contacts'?'active':''}`} href={'/contacts'}>Контакты</a>
+              <div className="d-flex gap-5">
+                <div className='gap-3 align-items-center d-none d-xxl-flex'>
+                  <a href={links.instagram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.instagram.image} alt="instagram" /></a>
+                  <a href={links.telegram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.telegram.image} alt="telegram" /></a>
+                  <a href={links.vk.link}><img  style={{height: '1.7rem'}} src={links.vk.image} alt="vk" /></a>
+                  <a href={links.youtube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.youtube.image} alt="youtube" /></a>
+                  <a href={links.rutube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.rutube.image} alt="rubute" /></a>
                 </div>
-                <div className="d-flex gap-5">
-                  <div className='gap-3 align-items-center d-none d-xxl-flex'>
-                    <a href={links.instagram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.instagram.image} alt="instagram" /></a>
-                    <a href={links.telegram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.telegram.image} alt="telegram" /></a>
-                    <a href={links.vk.link}><img  style={{height: '1.7rem'}} src={links.vk.image} alt="vk" /></a>
-                    <a href={links.youtube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.youtube.image} alt="youtube" /></a>
-                    <a href={links.rutube.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.rutube.image} alt="rubute" /></a>
-                  </div>
-                  <div className='d-flex gap-3 align-items-center header__markets mx-2'>
-                    <a href={markets.wb.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.wb.imageSm} alt="wildberries" /></a>
-                    <a href={markets.ozon.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
-                    <a href={markets.yaMarket.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
-                  </div>
-                  <div className='d-flex flex-column justify-content-center desktop'>
-                    <a className='link' href="tel:+74953637776">+7 (495) 363-77-76</a>
-                  </div>
+                <div className='d-flex gap-3 align-items-center header__markets mx-2'>
+                  <a href={markets.wb.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.wb.imageSm} alt="wildberries" /></a>
+                  <a href={markets.ozon.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
+                  <a href={markets.yaMarket.link}><img loading="lazy" style={{height: '1.7rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
+                </div>
+                <div className='d-flex flex-column justify-content-center desktop'>
+                  <FlipButton href="tel:+74953637776" backText="+7 (495) 363-77-76" frontText="+7 (495) 363-77-76"></FlipButton>
                 </div>
               </div>
             </div>

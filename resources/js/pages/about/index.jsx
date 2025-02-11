@@ -1,67 +1,144 @@
-import Header from '@layout/header'
-import Section from '@layout/section'
+import Header from '@layout/header';
+import Section from '@layout/section';
 import ReactDOM from 'react-dom/client';
-
 import Footer from '@layout/footer';
+import Form from '@pages/home/sections/form';
+import { useEffect } from 'react';
+import React from 'react';
+import { DotLottieReact } from '@lottiefiles/dotlottie-react';
 
 function About(){
+  useEffect(()=>{
+    // onscroll()
+    // window.addEventListener('scroll', onscroll)
+    // return(()=>{
+    //   window.removeEventListener('scroll', onscroll)
+    // })
+  }, [])
+
+  function onscroll(){
+    const dots = document.getElementsByClassName('dot')
+    let index = 0
+    Array.from(dots).forEach((el, i)=>{
+      let rect = el.getBoundingClientRect()
+      console.log(el);
+    })
+  }
+  
+
   return (
     <>
       <Header></Header>
       <main>
         <Section id="about" sectionClassName="about">
-          <div className='d-flex flex-column position-relative bg-white shadow'
-            style={{
-              borderRadius: '.75rem',
-              zIndex: 2
-            }}
-          >
-            <div className='d-flex'>
-              <div className='about__content'>
-                <div className='p-5 pb-0'>
-                  <div className='about__image_mobile w-100 mb-4'>
-                    <img className='w-100' src="/images/about/image_380.webp" alt="Оконный приточный клапан Ventus OK 400" itemProp="contentUrl"/>
-                  </div>
-                  <div className='d-flex flex-column gap-3'>
-                    <p>
-                      Компания «ВЕНТУС - ФРЕШ» основана в 2023 году. Мы создали для Вас уникальный приточный вентиляционный клапан, который является альтернативой более дорогих систем вентиляции.
-                    </p>
-                    <p>
-                      Наше производство и склады размещены в Москве. Клапан «Ventus OK 400» выпускается на оборудовании «HAITIAN MARS» и «PIOVAN» с использованием качественного сырья. Мы обеспечиваем бесперебойные поставки на дилерские склады и объекты заказчиков.
-                    </p>
-                    <p>
-                      На приточный вентиляционный клапан «Ventus OK 400» получен сертификат <a target='_blank' href="/files/Sertifikat.pdf" className='link link_light'>РОСС RU.32623.OC10.05074</a> на основании протокола испытаний <a target='_blank' href="/files/Protokol ispytanij.pdf" className='link link_light'>N°ИЛ10-32568</a>. Протоколом подтверждается эффективность воздухопроницаемости и шумопоглощении.
-                    </p>
-                    <p>
-                      Цель нашей компании - обеспечить каждый дом свежим воздухом и сохранить здоровье наших клиентов.
-                    </p>
-                    <p>
-                      В соответствии с собственной технологией мы создали и доработали инновационный продукт, миссия которого наполнить каждый дом свежестью и движением.
-                    </p>
-                    <p>
-                      Мы качественно подошли к разработке нашего продукта и от года в год будем стремиться улучшать его. Наша цель - стать успешной, лидирующей компанией в сфере оконного вентиляционного оборудования и с помощью государственной поддержки и совместных усилий команды обеспечить рынок новым, необходимым для Вашего дома продуктом.
-                    </p>
-                    <p>
-                      Нашими партнерами являются крупные строительные компании, которые разделяют наше мировоззрение и готовы делать жизнь клиентов лучше.
-                    </p>
-                    <p>
-                      Мы помогаем Вам дышать легко!
-                    </p>
-                  </div>
+          <div className='w-100 p-3 about__header-bg'>
+            <div className='container-md'>
+              <div className='about__header'>
+                <h1>Ventus Fresh</h1>
+                <div className='about__leaves'>
+                  <DotLottieReact
+                    src="https://lottie.host/e3ad377f-2518-4beb-98f3-39ef1cb42249/Uii981KXqe.lottie"
+                    autoplay
+                  />
                 </div>
-                <div className='d-flex align-items-center p-5 justify-content-between about__signature'>
-                  <div className='d-flex flex-column'>
-                    <div className='mt-3'>
-                      <img style={{width: '8rem'}} src="/images/shared/logo-dark.webp" alt="Логотип Ventus Fresh" />
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className='w-25 d-flex flex-column justify-content-end desktop'>
-                
+                <p style={{color: '#293241', fontFamily: 'Uncage', zIndex: 2}}>
+                  Инновационные решения<br/>
+                  в области вентиляции
+                </p>
               </div>
             </div>
           </div>
+          <div className='container-md'>
+            <div className='section-content mb-5 gap-3'>
+              <div className='about__list-container'>
+                <ul className='about__list'>
+                  <li className="d-flex">
+                    <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                      <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                    </div>
+                    <p style={{fontWeight: 700}} className="d-inline">Вся продукция сертифицирована</p>
+                  </li>
+                  <li className="d-flex">
+                    <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                      <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                    </div>
+                    <p style={{fontWeight: 700}} className="d-inline">Оптовые цены</p>
+                  </li>
+                  <li className="d-flex">
+                    <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                      <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                    </div>
+                    <p style={{fontWeight: 700}} className="d-inline">Индивидуальный подход к каждому клиенту</p>
+                  </li>
+                  <li className="d-flex">
+                    <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                      <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                    </div>
+                    <p style={{fontWeight: 700}} className="d-inline">Гарантия качества</p>
+                  </li>
+                </ul>
+              </div>
+              <div className='about__text'>
+                <p className='bordered'>Компания «Вентус-Фреш» – <span className='text-decoration-underline'>российский производитель</span> клапанов приточной вентиляции. Цель компании – предоставить потребителям доступное и качественное решение для вентиляции помещений.</p>
+                <p className='bordered'>«Вентус-Фреш» специализируется на <span className='text-decoration-underline'>B2B</span> продажах. Мы предлагаем комфортные условия сотрудничества для компаний-поставщиков, производителей светопрозрачных конструкций и застройщиков.</p>
+              </div>
+            </div>
+            <div className='d-flex flex-column align-items-center justify-content-center gap-5'>
+              <div style={{position: 'relative', width: '100%'}}>
+                <div className='dot dot_large'></div>
+                <div style={{position: 'absolute', width: 'calc(50% - 35px)', top: '-50%', textAlign: 'end'}}>
+                  <h3>2023</h3>
+                  <p style={{maxWidth: '350px', float: 'right'}}>Разработка и наладка производства фрезеровочного вентиляционного клапана Ventus OK 400</p>
+                </div>
+                <div style={{position: 'absolute', overflow: 'hidden', width: 'calc(50% - 35px)', left: 'calc(50% + 35px)', top: '-50%'}}>
+                  <div style={{width: '50vw', maxWidth: '350px', float: 'left', marginLeft: '-20px'}}>
+                    <DotLottieReact
+                      src="https://lottie.host/98ec022f-c1c0-4869-8270-84dd35f6e58e/eEynGRpcxT.lottie"
+                      loop
+                      autoplay
+                    />
+                  </div>
+                </div>
+              </div>
+              <div className='dot'></div>
+              <div className='dot'></div>
+              <div className='dot'></div>
+              <div style={{position: 'relative', width: '100%'}}>
+                <div className='dot dot_large'></div>
+                <div style={{position: 'absolute', width: 'calc(50% - 35px)', left: 'calc(50% + 35px)', top: '-50%'}}>
+                  <h3>2024</h3>
+                  <p style={{maxWidth: '350px', float: 'left'}}>Закрыто более 80 сделок и реализовано более 100.000 единиц продукции. Начали внедрение щелевого вентиляционного клапана</p>
+                </div>
+                <div style={{position: 'absolute', overflow: 'hidden', width: 'calc(50% - 35px)', top: '-50%'}}>
+                  <div style={{width: '50vw', maxWidth: '350px', float: 'right', marginRight: '-20px'}}>
+                    <DotLottieReact
+                      src="https://lottie.host/b44a22b9-e7bf-4c71-939c-3edd2d851792/6iHea4QFUh.lottie"
+                      loop
+                      autoplay
+                    />
+                  </div>
+                </div>
+              </div>
+              <div className='dot'></div>
+              <div className='dot'></div>
+              <div className='dot'></div>
+              <div style={{position: 'relative', width: '100%'}}>
+                <div className='dot dot_large'></div>
+                <div style={{width: '100%', textAlign: 'center', marginTop: '1rem', display: 'flex', alignItems: 'center', flexDirection: 'column'}}>
+                  <h3>2025</h3>
+                  <div style={{marginLeft: '-25px'}}>
+                    <DotLottieReact
+                      src="https://lottie.host/6aeb2fac-2963-438c-9a93-66a5cc46c307/jGVd78TWG6.lottie"
+                      loop
+                      autoplay
+                    />
+                  </div>
+                  <p style={{maxWidth: '400px'}}>Мы готовы начать сотрудничать! <br/> Оставьте заявку, и наш специалист свяжется с вами</p>
+                </div>
+              </div>
+            </div>  
+            <Form showHeader={false} style={{padding: 0}}></Form>  
+          </div>    
         </Section>
       </main>
       <Footer></Footer>
