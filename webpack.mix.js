@@ -8,7 +8,7 @@ require('laravel-mix-merge-manifest');
 
 const scssFiles = glob.sync(`resources/js/components/**/*.scss`, { nodir: true })
 scssFiles.forEach(function (filepath) {
-  mix.sass(filepath, 'build/css/components.css');
+  mix.sass(filepath, 'dist/css/components.css');
 });
 
 const pages = ['about','agents','blog','contacts','distributors','home','news','notFound','object','objects','policy','videos']
@@ -16,37 +16,42 @@ const pages = ['about','agents','blog','contacts','distributors','home','news','
 pages.forEach(page => {
   const pageStyles = glob.sync(`resources/js/pages/${page}/**/*.scss`, { nodir: true })
   pageStyles.forEach(function (filepath) {
-    mix.sass(filepath, `build/pages/${page}/index.css`).version();
+    mix.sass(filepath, `dist/pages/${page}/index.css`)
   });
 })
 
 
-mix.setPublicPath('public/')
-  .js('resources/js/pages/about/index.jsx', 'build/pages/about').react().version()
-  .js('resources/js/pages/agents/index.jsx', 'build/pages/agents').react().version()
-  .js('resources/js/pages/blog/index.jsx', 'build/pages/blog').react().version()
-  .js('resources/js/pages/contacts/index.jsx', 'build/pages/contacts').react().version()
-  .js('resources/js/pages/distributors/index.jsx', 'build/pages/distributors').react().version()
-  .js('resources/js/pages/home/index.jsx', 'build/pages/home').react().version()
-  .js('resources/js/pages/news/index.jsx', 'build/pages/news').react().version()
-  .js('resources/js/pages/notFound/index.jsx', 'build/pages/notFound').react().version()
-  .js('resources/js/pages/object/index.jsx', 'build/pages/object').react().version()
-  .js('resources/js/pages/objects/index.jsx', 'build/pages/objects').react().version()
-  .js('resources/js/pages/policy/index.jsx', 'build/pages/policy').react().version()
-  .js('resources/js/pages/videos/index.jsx', 'build/pages/videos').react().version()
-  .sass('resources/css/index.scss', 'build/css/').version()
-  .sass('resources/css/fonts.scss', 'build/css/').version()
+mix.setPublicPath('public')
+  .js('resources/js/pages/about/index.jsx', 'dist/pages/about/').react()
+  .js('resources/js/pages/agents/index.jsx', 'dist/pages/agents/').react()
+  .js('resources/js/pages/blog/index.jsx', 'dist/pages/blog/').react()
+  .js('resources/js/pages/contacts/index.jsx', 'dist/pages/contacts/').react()
+  .js('resources/js/pages/distributors/index.jsx', 'dist/pages/distributors/').react()
+  .js('resources/js/pages/home/index.jsx', 'dist/pages/home/').react()
+  .js('resources/js/pages/news/index.jsx', 'dist/pages/news/').react()
+  .js('resources/js/pages/notFound/index.jsx', 'dist/pages/notFound/').react()
+  .js('resources/js/pages/object/index.jsx', 'dist/pages/object/').react()
+  .js('resources/js/pages/objects/index.jsx', 'dist/pages/objects/').react()
+  .js('resources/js/pages/policy/index.jsx', 'dist/pages/policy/').react()
+  .js('resources/js/pages/videos/index.jsx', 'dist/pages/videos/').react()
+  .sass('resources/css/index.scss', 'dist/css/')
+  .sass('resources/css/fonts.scss', 'dist/css/')
 
-mix.js('resources/js/pages/home/3d/index.jsx', 'build/js/model.js')
-mix.extract(['@fortawesome'], '/build/vendors/fortawesome.chunk.js')
-  .extract(['@reduxjs', 'redux', 'react-redux'], '/build/vendors/redux.chunk.js')
-  .extract(['htmlparser2', 'entities', 'html-to-react'], '/build/vendors/htmlparser2.chunk.js')
-  .extract(['three'], '/build/vendors/three.chunk.js')
-  .extract(['swiper'], '/build/vendors/swiper.chunk.js')
-  .extract(['axios'], '/build/vendors/axios.chunk.js')
-  .extract(['@lottiefiles'], '/build/vendors/lottiefiles.chunk.js')
-  .extract('/build/vendors/vendors.chunk.js')
-  .mergeManifest()
+mix.extract(['@fortawesome'], '/dist/vendors/fortawesome.chunk.js')
+  .extract(['@reduxjs', 'redux', 'react-redux'], '/dist/vendors/redux.chunk.js')
+  .extract(['htmlparser2', 'entities', 'html-to-react'], '/dist/vendors/htmlparser2.chunk.js')
+  .extract(['swiper'], '/dist/vendors/swiper.chunk.js')
+  .extract(['axios'], '/dist/vendors/axios.chunk.js')
+  .extract(['@lottiefiles'], '/dist/vendors/lottiefiles.chunk.js')
+  .extract('/dist/vendors/vendors.chunk.js')
+
+if (mix.inProduction()) {
+  mix.version();
+}
+
+mix.options({
+  runtimeChunkPath: 'dist/js'
+}).mergeManifest()
 
 mix.alias({
   '~bootstrap': path.resolve(__dirname, 'node_modules/bootstrap'),
@@ -73,14 +78,14 @@ mix.webpackConfig({
     },
   },
   plugins: [
-    new BundleAnalyzerPlugin(),
+    // new BundleAnalyzerPlugin(),
     // new OptimizeThreeWebpackPlugin(),  
-    new PurgeCSSPlugin({
-      paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
-      safelist: {
-        greedy: [/__wrapper$/, /__container$/]
-      }
-    }),
+    // new PurgeCSSPlugin({
+    //   paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
+    //   safelist: {
+    //     greedy: [/__wrapper$/, /__container$/]
+    //   }
+    // }),
   ],
   devServer: {
     proxy: {

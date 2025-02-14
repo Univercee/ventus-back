@@ -15,15 +15,15 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/blog" />
-        <link rel="stylesheet" href="{{ mix('/build/pages/blog/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/dist/pages/blog/index.css') }}">
         @include('shared.styles')
     </head>
     <body>
         <div id="root"></div>
-        <script src="{{ mix('/build/pages/blog/index.js') }}"></script>
-        <script src="{{ mix('/build/vendors/htmlparser2.chunk.js') }}"></script>
-        <script src="{{ mix('/build/vendors/redux.chunk.js') }}"></script>
-        <script src="{{ mix('/build/vendors/swiper.chunk.js') }}"></script>
+        <script src="{{ mix('/dist/pages/blog/index.js') }}"></script>
+        <script src="{{ mix('/dist/vendors/htmlparser2.chunk.js') }}"></script>
+        <script src="{{ mix('/dist/vendors/redux.chunk.js') }}"></script>
+        <script src="{{ mix('/dist/vendors/swiper.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

@@ -15,12 +15,12 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <link rel="canonical" href="{{env('APP_URL')}}/videos" />
-        <link rel="stylesheet" href="{{ mix('/build/pages/videos/index.css') }}">
+        <link rel="stylesheet" href="{{ mix('/dist/pages/videos/index.css') }}">
         @include('shared.styles')
     </head>
     <body>
         <div id="root"></div>
-        <script src="{{ mix('/build/pages/videos/index.js') }}"></script>
+        <script src="{{ mix('/dist/pages/videos/index.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>

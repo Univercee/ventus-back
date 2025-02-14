@@ -1,6 +1,6 @@
-<script src="{{ mix('/build/js/manifest.js') }}"></script>
-<script src="{{ mix('/build/vendors/vendors.chunk.js') }}"></script>
-<script src="{{mix('/build/vendors/axios.chunk.js')}}"></script>
+<script src="{{ mix('/dist/js/manifest.js') }}"></script>
+<script src="{{ mix('/dist/vendors/vendors.chunk.js') }}"></script>
+<script src="{{mix('/dist/vendors/axios.chunk.js')}}"></script>
 
 @if (env('APP_ENV')=='production')
   <noscript><div><img src="https://mc.yandex.ru/watch/97650487" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
