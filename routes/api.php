@@ -18,6 +18,8 @@ use Illuminate\Support\Facades\Route;
 */
 Route::options('/{any}', function(){ return ''; })->where('any', '.*');
 Route::post('/send', [MailController::class, 'sendTelegram'])->middleware('cors');
+Route::post('/send-minified', [MailController::class, 'sendMinifiedForm'])->middleware('cors');
+
 
 Route::get('/categories', [CategoriesController::class, 'getAll'])->middleware('cors');
 

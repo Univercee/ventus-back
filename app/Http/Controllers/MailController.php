@@ -69,4 +69,32 @@ class MailController extends Controller
         }
     }
 
+    function sendMinifiedForm(Request $request){
+        $validated = $request->validate([
+            'name' => 'required',
+            'phone' => 'required',
+            'description' => '',
+        ]);
+        $name = $validated['name'];
+        $phone = $validated['phone'];
+        $date = date("Y-m-d H:i:s");
+        $text = "Имя: $name\n";
+        $text .= "Номер телефона: +$phone\n";
+        $date .= "Дата: $date\n";
+
+        if(isset($validated["description"]) && $validated["description"] > 0){
+            $text .= "Описание обращения: ".$validated["description"];
+        }
+
+        $ids = explode(',', env('TELEGRAM_ADMIN_ID'));
+        foreach ($ids as $id) {
+            var_dump($id);
+            TeleBot::sendMessage([
+                'chat_id' => $id,
+                'text' => $text
+            ]);
+        }
+        return redirect('/');
+    }
+
 }

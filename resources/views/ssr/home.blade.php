@@ -251,7 +251,7 @@
                   <img loading="lazy" src="/images/home/20943659.webp" alt="" style="max-width: min(100%, 35rem);">
                   <p class="text-center mobile tablet">Заполните форму, и наш специалист свяжется с вами в течении часа</p>
                </div>
-               @include('components.form')
+               @include('shared.form')
             </div>
          </div>
       </div>
