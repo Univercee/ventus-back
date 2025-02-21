@@ -1,1 +1,45 @@
-<div><header><div><div><div><div><a href="/"></a><div>Приточная вентиляция</div></div><div><div><a href="/">Главная</a><a href="/about">О компании</a><a href="/blog">Блог</a><a href="/videos">Видео</a><a href="/objects">Завершенные объекты</a><a href="/contacts">Контакты</a></div><div><div><a href="https://www.instagram.com/_ventus_fresh_company_"></a><a href="https://t.me/ventus_fresh_official"></a><a href="https://vk.com/ventus.fresh"></a><a href="https://www.youtube.com/@VENTUS-FRESH"></a><a href="https://rutube.ru/channel/36851173/"></a></div><div><a href="https://www.wildberries.ru/brands/311027089-ventus-fresh"></a><a href="https://www.ozon.ru/seller/ventus-fresh-1462023/stroitelstvo-i-remont-9700/?miniapp=seller_1462023"></a><a href="https://market.yandex.ru/business--ventus-fresh/92498005"></a></div><div><a href="tel:+74953637776">+7 (495) 363-77-76</a></div></div></div></div></div></div><div><div><div></div></div><nav><div><div><a href="/">Главная</a><a href="/about">О компании</a><a href="/blog">Блог</a><a href="/videos">Видео</a><a href="/objects">Завершенные объекты</a><a href="/contacts">Контакты</a></div></div><div><a><button>Оставить заявку</button></a><div><a href="https://www.instagram.com/_ventus_fresh_company_"></a><a href="https://t.me/ventus_fresh_official"></a><a href="https://vk.com/ventus.fresh"></a><a href="https://www.youtube.com/@VENTUS-FRESH"></a><a href="https://rutube.ru/channel/36851173/"></a></div><div><a href="https://market.yandex.ru/business--ventus-fresh/92498005"></a><a href="https://www.wildberries.ru/brands/311027089-ventus-fresh"></a><a href="https://www.ozon.ru/seller/ventus-fresh-1462023/stroitelstvo-i-remont-9700/?miniapp=seller_1462023"></a></div><ul><a href="tel:+74953637776"><li>+7 (495) 363-77-76</li></a></ul><a href="https://ventus-fresh.ru/"></a></div></nav></div></header><main><section><div><div><div><h2>Наши видео</h2><div><div><div><iframe src="https://rutube.ru/play/embed/82548ab02ebb00cb314dcb11d514088d/"></iframe></div><h5>Почему люди выбирают Ventus OK 400?</h5></div><div><div><iframe src="https://rutube.ru/play/embed/b54f0b7ab3a60a0b59db7990e11285ef/"></iframe></div><h5>Как работает Ventus OK 400?</h5></div><div><div><iframe src="https://rutube.ru/play/embed/dc0d017e8c2a18f2d9e6330ee8df3edb/"></iframe></div><h5>О клапане Ventus OK 400</h5></div><div><div><iframe src="https://rutube.ru/play/embed/81814fec2002f5217bf6564508130ef7/"></iframe></div><h5>Установка приточного клапана VENTUS OK 400 в домашних условиях</h5></div><div><div><iframe src="https://rutube.ru/play/embed/d105aa708b97539aadda20a262af201d/"></iframe></div><h5>Почему Ventus OK 400 - это идеальный вариант для вентиляции помещений?</h5></div></div></div><div><h2>Нас рекомендуют блогеры</h2><div><div><div><video><source src="/media/1.mp4#t=0.001"><source src="/media/1.webm#t=0.001"></video></div></div><div><div><video><source src="/media/2.mp4#t=0.001"><source src="/media/2.webm#t=0.001"></video></div></div><div><div><video><source src="/media/3.mp4#t=0.001"><source src="/media/3.webm#t=0.001"></video></div></div><div><div><video><source src="/media/4.mp4#t=0.001"><source src="/media/4.webm#t=0.001"></video></div></div></div></div></div></div></section></main><footer><div><div><div><ul><h2>Компания</h2><a href="/about"><li>О компании</li></a><a href="/contacts"><li>Контакты</li></a><a href="/objects"><li>Завершенные объекты</li></a><a href="/news"><li>Новости</li></a><a href="/videos"><li>Видео</li></a></ul><ul><h2>Документы</h2><a href="/files/Instrukciya.pdf"><li>Инструкция по установке</li></a><a href="/files/Pasport001-2024.pdf"><li>Паспорт продукта</li></a><a href="/files/Patent.pdf"><li>Евразийский патент</li></a><a href="/files/Primenenie pritochnogo okonnogo klapana Ventus OK-400.pdf"><li>Отчет о применении</li></a><a href="/files/Protokol ispytanij.pdf"><li>Протокол испытаний</li></a><a href="/files/Sertifikat.pdf"><li>Сертификат</li></a><a href="/files/Buklet.pdf"><li>Буклет</li></a></ul><ul><h2>Контакты</h2><a href="tel:+74953637776"><li>+7 (495) 363-77-76</li></a><a href="mailto:info@ventus-fresh.ru"><li>info@ventus-fresh.ru</li></a></ul></div><div><p>Оконный приточный вентиляционный клапан Ventus OK 400. Соответствует ГОСТ - 23166-2021</p><a href="https://www.freepik.com">Icons by Freepik</a></div></div></div></footer></div>
+<main>
+  <section class="videos  animated" id="videos">
+    <div class="videos__container container-md">
+      <div class="videos__wrapper gap-0">
+        <h2>Наши видео</h2>
+        <div>
+          <div class="videos__row">
+            <div class="videos__item">
+              <div class="videos__item__outer">
+                <video controls="" preload="auto" style="aspect-ratio: 9 / 16;">
+                  <source src="/media/1.mp4#t=0.001" type="video/mp4">
+                  <source src="/media/1.webm#t=0.001" type="video/webm">
+                </video>
+              </div>
+            </div>
+            <div class="videos__item">
+              <div class="videos__item__outer">
+                <video controls="" preload="auto" style="aspect-ratio: 9 / 16;">
+                  <source src="/media/2.mp4#t=0.001" type="video/mp4">
+                  <source src="/media/2.webm#t=0.001" type="video/webm">
+                </video>
+              </div>
+            </div>
+            <div class="videos__item">
+              <div class="videos__item__outer">
+                <video controls="" preload="auto" style="aspect-ratio: 9 / 16;">
+                  <source src="/media/3.mp4#t=0.001" type="video/mp4">
+                  <source src="/media/3.webm#t=0.001" type="video/webm">
+                </video>
+              </div>
+            </div>
+            <div class="videos__item">
+              <div class="videos__item__outer">
+                <video controls="" preload="auto" style="aspect-ratio: 9 / 16;">
+                  <source src="/media/4.mp4#t=0.001" type="video/mp4">
+                  <source src="/media/4.webm#t=0.001" type="video/webm">
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>

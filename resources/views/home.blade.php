@@ -20,7 +20,15 @@
         @include('shared.styles')
     </head>
     <body>
-        <div id="root"></div>
+        <div id="root">
+            <noscript>
+                <div id="root">
+                    @include('shared.header')
+                    @include('ssr.home')
+                    @include('shared.footer')
+                </div>
+            </noscript>
+        </div>
         <script src="{{ mix('/build/js/home/index.js') }}"></script>
         <script src="{{ mix('/build/js/axios.chunk.js') }}"></script>
         <script src="{{ mix('/build/js/swiper.chunk.js') }}"></script>

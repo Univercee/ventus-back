@@ -1,57 +1,55 @@
 <main style="padding-top: 0px;">
-   <div style="height: 100vh;">
-      <section class="preview  animated" id="preview" style="background-image: url('3d/cubemap/py.jpg');">
-         <div class="preview__container container-md">
-            <div class="preview__wrapper">
-               <div class="preview__slider">
-                  <div class="position-relative">
-                     <div>
-                        <div class="slide0" style="--progress: 1;">
-                           <div>
-                              <div class="slide0__title__flag">
-                                 <div class="d-flex gap-1 align-items-center">
-                                    <img src="images/home/russia.png" alt="" style="width: 25px; margin-right: 5px;">
-                                    <h3 style="margin-top: 5px; white-space: nowrap;">Сделано в России</h3>
-                                 </div>
-                              </div>
-                              <h1 class="slide0__title corner-borders">Вентиляционный<br>клапан<br><span class="color-blue-dark">Ventus OK 400</span></h1>
-                              <ul class="fast-link-wrapper">
-                                 <li><a onclick="scrollToSection('fast-link-documents')" class="fast-link">Документация</a></li>
-                                 <li><a onclick="scrollToSection('fast-link-service')" class="fast-link">Установка</a></li>
-                                 <li><a onclick="scrollToSection('fast-link-advantages')" class="fast-link">Характеристики</a></li>
-                                 <li><a onclick="scrollToSection('fast-link-colors')" class="fast-link">Цвета</a></li>
-                                 <li><a onclick="scrollToSection('fast-link-partners')" class="fast-link">Партнеры</a></li>
-                                 <li><a onclick="scrollToSection('fast-link-form')" class="fast-link">Оставить заявку</a></li>
-                              </ul>
-                              <div class="slide0__grid">
-                                 <div class="slide0__grid__item">
-                                    <img loading="lazy" src="/images/preview/1.webp" alt="">
-                                    <h5>Против<br> духоты<br> в помещении</h5>
-                                 </div>
-                                 <div class="slide0__grid__item">
-                                    <img loading="lazy" src="/images/preview/2.webp" alt="">
-                                    <h5>Против<br> уличного<br> шума</h5>
-                                 </div>
-                                 <div class="slide0__grid__item">
-                                    <img loading="lazy" src="/images/preview/3.webp" alt="">
-                                    <h5>Против<br> открытых<br> сквозняков</h5>
-                                 </div>
-                                 <div class="slide0__grid__item">
-                                    <img loading="lazy" src="/images/preview/4.webp" alt="">
-                                    <h5>Против<br> аллергенов<br> и пыльцы</h5>
-                                 </div>
+   <section class="preview  animated" id="preview" style="background-image: url('3d/cubemap/py.jpg'); position: static;">
+      <div class="preview__container container-md">
+         <div class="preview__wrapper">
+            <div class="preview__slider" style="position: static; padding-top: 6rem;">
+               <div class="position-relative">
+                  <div>
+                     <div class="slide0" style="--progress: 1;">
+                        <div>
+                           <div class="slide0__title__flag">
+                              <div class="d-flex gap-1 align-items-center">
+                                 <img src="images/home/russia.png" alt="" style="width: 25px; margin-right: 5px;">
+                                 <h3 style="margin-top: 5px; white-space: nowrap;">Сделано в России</h3>
                               </div>
                            </div>
-                           <div class="slide0__2" style="--progress: 1; position: absolute; bottom: 0px; left: calc(50% - 7px); z-index: 9999;"></div>
+                           <h1 class="slide0__title corner-borders">Вентиляционный<br>клапан<br><span class="color-blue-dark">Ventus OK 400</span></h1>
+                           <ul class="fast-link-wrapper">
+                              <li><a href="#fast-link-documents" class="fast-link">Документация</a></li>
+                              <li><a href="#fast-link-service" class="fast-link">Установка</a></li>
+                              <li><a href="#fast-link-advantages" class="fast-link">Характеристики</a></li>
+                              <li><a href="#fast-link-colors" class="fast-link">Цвета</a></li>
+                              <li><a href="#fast-link-partners" class="fast-link">Партнеры</a></li>
+                              <li><a href="#fast-link-form" class="fast-link">Оставить заявку</a></li>
+                           </ul>
+                           <div class="slide0__grid">
+                              <div class="slide0__grid__item">
+                                 <img loading="lazy" src="/images/preview/1.webp" alt="">
+                                 <h5>Против<br> духоты<br> в помещении</h5>
+                              </div>
+                              <div class="slide0__grid__item">
+                                 <img loading="lazy" src="/images/preview/2.webp" alt="">
+                                 <h5>Против<br> уличного<br> шума</h5>
+                              </div>
+                              <div class="slide0__grid__item">
+                                 <img loading="lazy" src="/images/preview/3.webp" alt="">
+                                 <h5>Против<br> открытых<br> сквозняков</h5>
+                              </div>
+                              <div class="slide0__grid__item">
+                                 <img loading="lazy" src="/images/preview/4.webp" alt="">
+                                 <h5>Против<br> аллергенов<br> и пыльцы</h5>
+                              </div>
+                           </div>
                         </div>
+                        <div class="slide0__2" style="--progress: 1; position: absolute; bottom: 0px; left: calc(50% - 7px); z-index: 9999;"></div>
                      </div>
                   </div>
-                  <div class="position-relative"></div>
                </div>
+               <div class="position-relative"></div>
             </div>
          </div>
-      </section>
-   </div>
+      </div>
+   </section>
    <section class="advantages  " id="advantages">
       <div class="advantages__container container-md">
          <div class="advantages__wrapper">
@@ -111,7 +109,7 @@
                         <p class="record__value">Россия</p>
                      </div>
                   </div>
-                  <button class="my-button">Заказать бесплатный <span class="text-nowrap">образец <span class="text-danger">*</span></span></button>
+                  <a class="w-100" href="#fast-link-form"><button class="my-button w-100">Заказать бесплатный <span class="text-nowrap">образец <span class="text-danger">*</span></span></button></a>
                   <div class="text-danger">*Только для юридических лиц</div>
                </div>
             </div>
@@ -134,7 +132,7 @@
                         <div>
                            <h6>Черный</h6>
                         </div>
-                        <a><button class="my-button my-button_medium">Заказать</button></a>
+                        <a href="#fast-link-form"><button class="my-button my-button_medium">Заказать</button></a>
                      </div>
                   </div>
                   <div class="my-card shadow colors__color-card p-0" style="--delay: .2s;">
@@ -143,7 +141,7 @@
                         <div>
                            <h6>Белый</h6>
                         </div>
-                        <a><button class="my-button my-button_medium">Заказать</button></a>
+                        <a href="#fast-link-form"><button class="my-button my-button_medium">Заказать</button></a>
                      </div>
                   </div>
                </div>
@@ -167,7 +165,7 @@
                            <div class="color-picker__item mb-2" style="background: rgb(163, 177, 138);"></div>
                            <div class="color-picker__item mb-2" style="background: rgb(53, 79, 82);"></div>
                         </div>
-                        <a><button class="my-button my-button_medium">Заказать</button></a>
+                        <a href="#fast-link-form"><button class="my-button my-button_medium">Заказать</button></a>
                      </div>
                   </div>
                   <p class="note mt-2 text-center">Доступны любые цвета. Для получения подробной информации <span class="link">свяжитесь</span> с нашим специалистом</p>
@@ -213,7 +211,7 @@
                      <div class="flex-grow-1 d-flex align-items-center my-4">
                         <div class="d-flex flex-column align-items-center gap-3">
                            <div>
-                              <a><button class="my-button">Оставить заявку на сотрудничество</button></a>
+                              <a href="#fast-link-form"><button class="my-button">Оставить заявку на сотрудничество</button></a>
                               <p class="note text-center mt-1">Наш специалист свяжется с вами течении часа</p>
                            </div>
                         </div>
@@ -259,74 +257,3 @@
       </div>
    </section>
 </main>
-<footer>
-   <div class="container-lg text-white">
-      <div class="footer__wrapper">
-         <div class="d-flex gap-4 footer__links justify-content-center">
-            <ul class="d-flex flex-column">
-               <h2 class="footer__title">Компания</h2>
-               <a href="/about" class="footer__link">
-                  <li>О компании</li>
-               </a>
-               <a href="/contacts" class="footer__link">
-                  <li>Контакты</li>
-               </a>
-               <a href="/objects" class="footer__link">
-                  <li>Завершенные объекты</li>
-               </a>
-               <a href="/news" class="footer__link">
-                  <li>Новости</li>
-               </a>
-               <a href="/videos" class="footer__link">
-                  <li>Видео</li>
-               </a>
-            </ul>
-            <ul class="d-flex flex-column">
-               <h2 class="footer__title">Документы</h2>
-               <a target="_blank" href="/files/Instrukciya.pdf" class="footer__link">
-                  <li>Инструкция по установке</li>
-               </a>
-               <a target="_blank" href="/files/Pasport001-2024.pdf" class="footer__link">
-                  <li>Паспорт продукта</li>
-               </a>
-               <a target="_blank" href="/files/Patent.pdf" class="footer__link">
-                  <li>Евразийский патент</li>
-               </a>
-               <a target="_blank" href="/files/Primenenie pritochnogo okonnogo klapana Ventus OK-400.pdf" class="footer__link">
-                  <li>Отчет о применении</li>
-               </a>
-               <a target="_blank" href="/files/Protokol ispytanij.pdf" class="footer__link">
-                  <li>Протокол испытаний</li>
-               </a>
-               <a target="_blank" href="/files/Sertifikat.pdf" class="footer__link">
-                  <li>Сертификат</li>
-               </a>
-               <a target="_blank" href="/files/Buklet.pdf" class="footer__link">
-                  <li>Буклет</li>
-               </a>
-            </ul>
-            <ul class="d-flex flex-column">
-               <h2 class="footer__title">Контакты</h2>
-               <a href="tel:+74953637776" class="footer__link">
-                  <li>+7 (495) 363-77-76</li>
-               </a>
-               <a href="mailto:info@ventus-fresh.ru" class="footer__link">
-                  <li>info@ventus-fresh.ru</li>
-               </a>
-            </ul>
-         </div>
-         <div class="footer__logo">
-            <img src="/images/shared/logo.webp" alt="logo" class="mb-2">
-            <p class="footer__logo__text">Оконный приточный вентиляционный клапан Ventus OK 400. Соответствует ГОСТ - 23166-2021</p>
-            <a class="footer__logo__text" href="https://www.freepik.com">Icons by Freepik</a>
-         </div>
-      </div>
-   </div>
-</footer>
-
-<script>
-   function scrollToSection(id){
-      const el = document.getElementById(id)
-      el.scrollIntoView()
-   }
-</script>
