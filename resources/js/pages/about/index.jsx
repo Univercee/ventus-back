@@ -31,33 +31,36 @@ function About(){
           </div>
           <div className='container-md'>
             <div className='section-content mb-5 gap-3'>
-              <div className='about__list-container'>
-                <ul className='about__list'>
-                  <li className="d-flex">
-                    <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
-                      <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
-                    </div>
-                    <p style={{fontWeight: 700}} className="d-inline">Вся продукция сертифицирована</p>
-                  </li>
-                  <li className="d-flex">
-                    <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
-                      <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
-                    </div>
-                    <p style={{fontWeight: 700}} className="d-inline">Оптовые цены</p>
-                  </li>
-                  <li className="d-flex">
-                    <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
-                      <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
-                    </div>
-                    <p style={{fontWeight: 700}} className="d-inline">Индивидуальный подход к каждому клиенту</p>
-                  </li>
-                  <li className="d-flex">
-                    <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
-                      <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
-                    </div>
-                    <p style={{fontWeight: 700}} className="d-inline">Гарантия качества</p>
-                  </li>
-                </ul>
+              <div className='about__list-container striped'>
+                <div className='d-flex flex-column'>
+                  <h3 style={{marginLeft: '12px'}}>Почему Ventus-Fresh?</h3>
+                  <ul className='about__list'>
+                    <li className="d-flex">
+                      <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                        <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                      </div>
+                      <p style={{fontWeight: 700}} className="d-inline">Вся продукция сертифицирована</p>
+                    </li>
+                    <li className="d-flex">
+                      <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                        <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                      </div>
+                      <p style={{fontWeight: 700}} className="d-inline">Оптовые цены</p>
+                    </li>
+                    <li className="d-flex">
+                      <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                        <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                      </div>
+                      <p style={{fontWeight: 700}} className="d-inline">Индивидуальный подход к каждому клиенту</p>
+                    </li>
+                    <li className="d-flex">
+                      <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                        <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                      </div>
+                      <p style={{fontWeight: 700}} className="d-inline">Гарантия качества</p>
+                    </li>
+                  </ul>
+                </div>
               </div>
               <div className='about__text'>
                 <p className='bordered'>Компания «Вентус-Фреш» – <span className='text-decoration-underline'>российский производитель</span> клапанов приточной вентиляции. Цель компании – предоставить потребителям доступное и качественное решение для вентиляции помещений.</p>

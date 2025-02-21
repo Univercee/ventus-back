@@ -8,7 +8,7 @@ function Preview({setShowHeaderBgPosition}) {
   useEffect(()=>{
     onResize()
     window.addEventListener('resize', onResize)
-    loadScript('/build/js/model.js', false, true)
+    // loadScript('/build/js/model.js', false, true)
     return ()=>{
       window.removeEventListener('resize', onResize)
     }
@@ -36,56 +36,54 @@ function Preview({setShowHeaderBgPosition}) {
 
   return (
     <Section id="preview" sectionClassName="preview">
-      <div className='w-100' style={{maxHeight: '1000px', position: 'absolute', height: isMobile?'100svh':'85svh'}} id='model-container'>{/* model renders here */}</div> 
-      <div className='preview__slide'>
-        <div className='d-flex flex-column gap-2'>
-          <div className="preview__slide__title-wrapper mb-4">
-            <div className='flag'>
-              <div className='d-flex gap-1 align-items-center'>
-                <img src="images/home/russia.png" style={{width: '20px', marginRight: '5px'}} alt="" />
-                <h3 style={{marginTop: '5px', whiteSpace: 'nowrap'}}>Отечественный производитель</h3>
-              </div>
+      {/* <div className='w-100 h-100 position-absolute' id='model-container'>model renders here</div>  */}
+      <div className='preview__content-wrapper'>
+        <div className="preview__title-wrapper mb-4">
+          <div className='flag'>
+            <div className='d-flex gap-1 align-items-center'>
+              <img src="images/home/russia.png" style={{width: '20px', marginRight: '5px'}} alt="" />
+              <h3 style={{marginTop: '5px', whiteSpace: 'nowrap'}}>Отечественный производитель</h3>
             </div>
-            <h1 className='preview__slide__title'>
-              <span className='color-blue-dark title'>Ventus Fresh</span>
-              <br/>
-              <span>
-                Инновационные решения<br/>
-                в области вентиляции
-              </span>
-            </h1>
           </div>
-          <ul className='preview__list'>
-            <li className="d-flex">
-              <div style={{minWidth: '16px', margin: '-2px 3px 0 0'}}>
-                <img width={'16px'} src="/images/shared/rhombus.svg" alt="" />
-              </div>
-              <p style={{fontWeight: 700}} className="d-inline">Доступные решения для проветривания помещений</p>
-            </li>
-            <li className="d-flex">
-              <div style={{minWidth: '16px', margin: '-2px 3px 0 0'}}>
-                <img width={'16px'} src="/images/shared/rhombus.svg" alt="" />
-              </div>
-              <p style={{fontWeight: 700}} className="d-inline">Замена более дорогим системам</p>
-            </li>
-            <li className="d-flex">
-              <div style={{minWidth: '16px', margin: '-2px 3px 0 0'}}>
-                <img width={'16px'} src="/images/shared/rhombus.svg" alt="" />
-              </div>
-              <p style={{fontWeight: 700}} className="d-inline">Гарантия качества</p>
-            </li>
-            <li className="d-flex">
-              <div style={{minWidth: '16px', margin: '-2px 3px 0 0'}}>
-                <img width={'16px'} src="/images/shared/rhombus.svg" alt="" />
-              </div>
-              <p style={{fontWeight: 700}} className="d-inline">Сертифицированная продукция</p>
-            </li>
-          </ul>
+          <h1 className='preview__title'>
+            <span className='color-blue-dark title'>Ventus Fresh</span>
+            <br/>
+            <span>
+              Инновационные решения<br/>
+              в области вентиляции
+            </span>
+          </h1>
         </div>
-        <div className='buttons-container'>
-          <ShadowButton text='Для физ.лиц'></ShadowButton>
-          <ShadowButton text='Для компаний'></ShadowButton>
-        </div>
+        <ul className='preview__list mb-3'>
+          <li className="d-flex">
+            <div style={{minWidth: '16px', margin: '-2px 3px 0 0'}}>
+              <img width={'16px'} src="/images/shared/rhombus.svg" alt="" />
+            </div>
+            <p style={{fontWeight: 700}} className="d-inline">Доступные решения для проветривания помещений</p>
+          </li>
+          <li className="d-flex">
+            <div style={{minWidth: '16px', margin: '-2px 3px 0 0'}}>
+              <img width={'16px'} src="/images/shared/rhombus.svg" alt="" />
+            </div>
+            <p style={{fontWeight: 700}} className="d-inline">Замена более дорогим системам</p>
+          </li>
+          <li className="d-flex">
+            <div style={{minWidth: '16px', margin: '-2px 3px 0 0'}}>
+              <img width={'16px'} src="/images/shared/rhombus.svg" alt="" />
+            </div>
+            <p style={{fontWeight: 700}} className="d-inline">Гарантия качества</p>
+          </li>
+          <li className="d-flex">
+            <div style={{minWidth: '16px', margin: '-2px 3px 0 0'}}>
+              <img width={'16px'} src="/images/shared/rhombus.svg" alt="" />
+            </div>
+            <p style={{fontWeight: 700}} className="d-inline">Сертифицированная продукция</p>
+          </li>
+        </ul>
+        <a href="#"><div className='my-button'>Смотреть продукцию</div></a>
+      </div>
+      <div className='preview__image-wrapper'>
+        <img className='preview__image' src="/images/shared/window.webp" alt="" />
       </div>
     </Section>
   );

@@ -3,20 +3,30 @@
     "id": 1,
     "stage": 1,
     "city": "Москва",
+    "year": 2025,
+    "name": "\"Кавказский бульвар 51\"",
+    "image": "images/objects/3/1.webp",
+    "address": "Кавказский бульвар, 51",
+    "developer": "Группа \"ПИК\""
+  },
+  {
+    "id": 2,
+    "stage": 1,
+    "city": "Москва",
     "year": 2024,
     "name": "ЖК \"Клубный дом Full House\"",
     "image": "images/objects/2/1.webp",
     "address": "проспект Вернадского, 80",
-    "amount": ""
+    "developer": "\"Sezar Group\""
   },
   {
-    "id": 2,
+    "id": 3,
     "stage": 0,
     "city": "Новосибирск",
     "year": 2024,
-    "name": "Многофункциональный комплекс \"Freedom\"",
+    "name": "Комплекс \"Freedom\"",
     "image": "images/objects/1/1.webp",
     "address": "Октябрьский район, ул. Большевистская, стр. 14",
-    "amount": 1050
+    "developer": "СЗ \"ФРИДОМ-СИТИ\""
   }
 ]

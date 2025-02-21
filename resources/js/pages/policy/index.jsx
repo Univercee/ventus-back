@@ -2,12 +2,14 @@ import Section from '@layout/section'
 import ReactDOM from 'react-dom/client';
 
 import Footer from '@layout/footer';
+import Header from '@layout/header';
 
 function Page(){
   return (
     <>
+    <Header></Header>
       <main>
-        <Section id="">
+        <Section id="policy">
         <a className="link" href="/">На главную</a>
         <h2>Политика в отношении обработки персональных данных</h2>
         <p>

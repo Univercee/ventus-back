@@ -9,27 +9,25 @@
   min-height: 100dvh;
 }
 
-h2{
-  font-weight: 300 !important;
+h1 {
+  font-size: 1.5rem !important;
   text-transform: uppercase !important;
-  letter-spacing: .6rem !important;
+}
+
+h2{
+  color: $color-blue-dark;
+  font-size: 2.3rem;
+  line-height: 2.3rem;
+  text-align: center;
+  margin-bottom: 1.5rem !important;
+  font-weight: 500 !important;
+  text-transform: uppercase !important;
   font-family: 'Uncage';
 }
 
 h3 {
   color: $color-blue-dark !important;
   font-family: 'Uncage' !important;
-}
-
-h1 {
-  font-size: 1.5rem !important;
-  text-transform: uppercase !important;
-}
-
-h2 {
-  font-size: 2.3rem;
-  text-align: center;
-  margin-bottom: 2rem !important;
 }
 
 h4, label {
@@ -60,11 +58,19 @@ section {
 
   &:first-child {
     padding-top: 6rem !important;
-
-    &.preview {
-      padding-top: 0 !important;
-    }
   }
+}
+
+.bordered {
+  margin: 10px 10px 3rem 0px !important;
+  background-color: white;
+  box-shadow: 0px 0px 0 10px white, 28px 28px 0px -10px #3572EF;
+  max-width: calc(100% - 20px);
+}
+
+.striped {
+  background: repeating-linear-gradient(45deg,#efefef,#efefef 60px,#fff 0,#fff 120px);
+  padding: 1rem 3rem;
 }
 
 .section-content {
@@ -148,7 +154,8 @@ section {
   transition: all .2s;
   backdrop-filter: blur(5px);
   font-weight: 300;
-  color: $color-dark;
+  color: black;
+  text-align: center;
 
   &_inverted{
     color: white;
@@ -407,9 +414,9 @@ header {
     justify-content: space-between;
     transition: right .3s;
 
-    &.open {
-      right: 0;
-    }
+    // &.open {
+    //   right: 0;
+    // }
 
     &::-webkit-scrollbar {
       display: none;
@@ -421,10 +428,6 @@ header {
   position: fixed;
   width: 100%;
   z-index: 99;
-  left: 0;
-  right: 0;
-  margin: auto;
-  max-width: 1600px;
 
   &__wrapper {
     padding: 1rem;
@@ -436,6 +439,8 @@ header {
     gap: 1.5rem !important;
     align-items: center;
     position: relative;
+    max-width: 1600px;
+    margin: auto;
   }
 
   
@@ -520,11 +525,36 @@ header {
   margin-top: .8rem;
   z-index: 100;
   position: absolute;
-  right: 2rem;
-  top: .9rem;
+  right: 1rem;
+  top: .35rem;
+}
+
+#nav-toggler-open {
+  display: block;
+}
+
+#nav-toggler-close {
+  display: none;
+}
+
+#navigation:target {
+  
+  nav {
+    right: 0 !important;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+  }
+
+  #nav-toggler-open {
+    display: none !important;
+  }
+
+  #nav-toggler-close {
+    display: block !important;
+  }
 }
 
 main {
+  min-height: calc(50dvh + 12rem);
   flex-grow: 1;
   display: flex;
   flex-direction: column;
@@ -532,7 +562,7 @@ main {
 
 footer {
   background-color: $color-blue-dark;
-  color: $color-light;
+  color: $color-light !important;
   padding: 50px 0;
 
   h4 {
@@ -566,6 +596,7 @@ footer {
   }
 
   &__title {
+    color: $color-light !important;
     font-size: 16px;
     margin-bottom: 1rem !important;
     text-transform: uppercase;
@@ -625,6 +656,11 @@ footer {
 }
 
 @include media-breakpoint-down(lg) {
+  
+  h3 {
+    font-size: 1.2rem;
+  }
+
   .desktop-only {
     display: none !important;
   }
@@ -634,13 +670,28 @@ footer {
 }
 
 @include media-breakpoint-down(md) {
+
+  h2 {
+    letter-spacing: .3rem !important;
+  }
+
   .desktop {
     display: none !important;
+  }
+
+  .striped {
+    padding: 1rem;
   }
 
   .showup {
     animation: none !important;
     opacity: 1 !important;
+  }
+
+  .bordered {
+    box-shadow: 0px 0px 0 10px white, 27px 27px 0px -10px #3572EF;
+    margin: 10px 10px 2rem 0px !important;
+    max-width: calc(100% - 17px);
   }
 
   .section-content {

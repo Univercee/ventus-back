@@ -8,15 +8,14 @@ function Footer(){
     <footer>
       <div className="container-lg text-white">
         <div className="footer__wrapper">
-
           <div className="d-flex gap-4 footer__links justify-content-center">
             <ul className="d-flex flex-column">
               <h2 className="footer__title">Компания</h2>
+              <a href="/" className="footer__link"><li>Главная</li></a>
               <a href="/about" className="footer__link"><li>О компании</li></a>
+              <a href="/products" className="footer__link"><li>Продукция</li></a>
+              <a href="/docs" className="footer__link"><li>Документы</li></a>
               <a href="/contacts" className="footer__link"><li>Контакты</li></a>
-              <a href="/objects" className="footer__link"><li>Завершенные объекты</li></a>
-              <a href="/news" className="footer__link"><li>Новости</li></a>
-              <a href="/videos" className="footer__link"><li>Видео</li></a>
             </ul>
             <ul className="d-flex flex-column">
               <h2 className="footer__title">Документы</h2>
@@ -33,8 +32,10 @@ function Footer(){
 
           <div className="footer__logo">
             <img src="/images/shared/logo.webp" alt="logo" className="mb-2"/>
-            <p className="footer__logo__text">Оконный приточный вентиляционный клапан Ventus OK 400. Соответствует ГОСТ - 23166-2021</p>
-            <a className="footer__logo__text" href="https://www.freepik.com">Icons by Freepik</a>
+            <p>© ООО "Вентус-Фреш"</p>
+            <p className="footer__logo__text">Инновационные решения в области вентиляции</p>
+            <br />
+            <p className="footer__logo__text">Designed & coded by <a className='text-decoration-underline' href="https://github.com/Univercee">Aleksandr Ostromogilskii</a></p>
           </div>
 
         </div>

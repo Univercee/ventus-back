@@ -1,11 +1,8 @@
 import Header from '@layout/header'
 import Section from '@layout/section'
-import Loader from '@components/loader'
-import Check from '@components/check';
 import distributors from '@data/distributors.json'
 import agents from '@data/agents.json'
 import { useEffect, useRef, useState } from 'react'
-import axios from 'axios'
 import ReactDOM from 'react-dom/client';
 
 import Footer from '@layout/footer';
@@ -17,13 +14,6 @@ function Page(){
   const script = document.createElement("script")
   script.src = "https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A3c0513e2e7b6e9537f04d949db29fd76257ad5dc3fccd14ab0bc55c07f350f4f&amp;width=500&amp;height=400&amp;lang=ru_RU&amp;scroll=true"
   script.async = true
-
-  const [isValid, setIsValid] = useState(false)
-  const [status, setStatus] = useState('input')
-  const [phone, setPhone] = useState(null);
-  const [name, setName] = useState(null)
-  const [clientType, setClientType] = useState(0)
-  const [description, setDescription] = useState(null)
 
   
   useEffect(()=>{
@@ -62,7 +52,7 @@ function Page(){
                     </div>
                     <div className='d-flex justify-content-between'>
                       <a className='link' href={`tel:${el.phone}`} style={{textTransform: 'uppercase'}}>{el.phone_formatted}</a>
-                      <a href={`/contacts/distributors/${el.id}`} className='link' style={{marginRight: '5%'}}>Подробнее →</a>
+                      {/* <a href={`/contacts/distributors/${el.id}`} className='link' style={{marginRight: '5%'}}>Подробнее →</a> */}
                     </div>
                   </div>
                 ))}
