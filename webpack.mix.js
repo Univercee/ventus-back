@@ -1,7 +1,6 @@
 let path = require('path')
 const glob = require("glob");
 let mix = require('laravel-mix');
-const OptimizeThreeWebpackPlugin = require('@vxna/optimize-three-webpack-plugin');
 const { PurgeCSSPlugin } = require("purgecss-webpack-plugin");
 const BundleAnalyzerPlugin = require('webpack-bundle-analyzer').BundleAnalyzerPlugin;
 require('laravel-mix-merge-manifest');
@@ -11,7 +10,7 @@ scssFiles.forEach(function (filepath) {
   mix.sass(filepath, 'dist/css/components.css');
 });
 
-const pages = ['about','agents','blog','contacts','distributors','home','news','notFound','object','objects','policy','videos']
+const pages = ['about','contacts','home','notFound','policy', 'docs', 'products']
 
 pages.forEach(page => {
   const pageStyles = glob.sync(`resources/js/pages/${page}/**/*.scss`, { nodir: true })
@@ -23,17 +22,12 @@ pages.forEach(page => {
 
 mix.setPublicPath('public')
   .js('resources/js/pages/about/index.jsx', 'dist/pages/about/').react()
-  .js('resources/js/pages/agents/index.jsx', 'dist/pages/agents/').react()
-  .js('resources/js/pages/blog/index.jsx', 'dist/pages/blog/').react()
   .js('resources/js/pages/contacts/index.jsx', 'dist/pages/contacts/').react()
-  .js('resources/js/pages/distributors/index.jsx', 'dist/pages/distributors/').react()
   .js('resources/js/pages/home/index.jsx', 'dist/pages/home/').react()
-  .js('resources/js/pages/news/index.jsx', 'dist/pages/news/').react()
   .js('resources/js/pages/notFound/index.jsx', 'dist/pages/notFound/').react()
-  .js('resources/js/pages/object/index.jsx', 'dist/pages/object/').react()
-  .js('resources/js/pages/objects/index.jsx', 'dist/pages/objects/').react()
   .js('resources/js/pages/policy/index.jsx', 'dist/pages/policy/').react()
-  .js('resources/js/pages/videos/index.jsx', 'dist/pages/videos/').react()
+  .js('resources/js/pages/docs/index.jsx', 'dist/pages/docs/').react()
+  .js('resources/js/pages/products/index.jsx', 'dist/pages/products/').react()
   .sass('resources/css/index.scss', 'dist/css/')
   .sass('resources/css/fonts.scss', 'dist/css/')
 
@@ -78,14 +72,13 @@ mix.webpackConfig({
     },
   },
   plugins: [
-    // new BundleAnalyzerPlugin(),
-    // new OptimizeThreeWebpackPlugin(),  
-    // new PurgeCSSPlugin({
-    //   paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
-    //   safelist: {
-    //     greedy: [/__wrapper$/, /__container$/]
-    //   }
-    // }),
+    !mix.inProduction() ? new BundleAnalyzerPlugin() : false,
+    mix.inProduction() ? new PurgeCSSPlugin({
+      paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
+      safelist: {
+        greedy: [/__wrapper$/, /__container$/]
+      }
+    }) : false,
   ],
   devServer: {
     proxy: {

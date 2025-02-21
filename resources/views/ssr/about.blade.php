@@ -1,1 +1,122 @@
-<div><header><div><div><div><div><a href="/"></a><div>Приточная вентиляция</div></div><div><div><a href="/">Главная</a><a href="/about">О компании</a><a href="/blog">Блог</a><a href="/videos">Видео</a><a href="/objects">Завершенные объекты</a><a href="/contacts">Контакты</a></div><div><div><a href="https://www.instagram.com/_ventus_fresh_company_"></a><a href="https://t.me/ventus_fresh_official"></a><a href="https://vk.com/ventus.fresh"></a><a href="https://www.youtube.com/@VENTUS-FRESH"></a><a href="https://rutube.ru/channel/36851173/"></a></div><div><a href="https://www.wildberries.ru/brands/311027089-ventus-fresh"></a><a href="https://www.ozon.ru/seller/ventus-fresh-1462023/stroitelstvo-i-remont-9700/?miniapp=seller_1462023"></a><a href="https://market.yandex.ru/business--ventus-fresh/92498005"></a></div><div><a href="tel:+74953637776">+7 (495) 363-77-76</a></div></div></div></div></div></div><div><div><div></div></div><nav><div><div><a href="/">Главная</a><a href="/about">О компании</a><a href="/blog">Блог</a><a href="/videos">Видео</a><a href="/objects">Завершенные объекты</a><a href="/contacts">Контакты</a></div></div><div><a><button>Оставить заявку</button></a><div><a href="https://www.instagram.com/_ventus_fresh_company_"></a><a href="https://t.me/ventus_fresh_official"></a><a href="https://vk.com/ventus.fresh"></a><a href="https://www.youtube.com/@VENTUS-FRESH"></a><a href="https://rutube.ru/channel/36851173/"></a></div><div><a href="https://market.yandex.ru/business--ventus-fresh/92498005"></a><a href="https://www.wildberries.ru/brands/311027089-ventus-fresh"></a><a href="https://www.ozon.ru/seller/ventus-fresh-1462023/stroitelstvo-i-remont-9700/?miniapp=seller_1462023"></a></div><ul><a href="tel:+74953637776"><li>+7 (495) 363-77-76</li></a></ul><a href="https://ventus-fresh.ru/"></a></div></nav></div></header><main><section><div><div><div><div><div><div><div></div><div><p>Компания «ВЕНТУС - ФРЕШ» основана в 2023 году. Мы создали для Вас уникальный приточный вентиляционный клапан, который является альтернативой более дорогих систем вентиляции.</p><p>Наше производство и склады размещены в Москве. Клапан «Ventus OK 400» выпускается на оборудовании «HAITIAN MARS» и «PIOVAN» с использованием качественного сырья. Мы обеспечиваем бесперебойные поставки на дилерские склады и объекты заказчиков.</p><p>На приточный вентиляционный клапан «Ventus OK 400» получен сертификат <a href="/files/Sertifikat.pdf">РОСС RU.32623.OC10.05074</a> на основании протокола испытаний <a href="/files/Protokol ispytanij.pdf">N°ИЛ10-32568</a>. Протоколом подтверждается эффективность воздухопроницаемости и шумопоглощении.</p><p>Цель нашей компании - обеспечить каждый дом свежим воздухом и сохранить здоровье наших клиентов.</p><p>В соответствии с собственной технологией мы создали и доработали инновационный продукт, миссия которого наполнить каждый дом свежестью и движением.</p><p>Мы качественно подошли к разработке нашего продукта и от года в год будем стремиться улучшать его. Наша цель - стать успешной, лидирующей компанией в сфере оконного вентиляционного оборудования и с помощью государственной поддержки и совместных усилий команды обеспечить рынок новым, необходимым для Вашего дома продуктом.</p><p>Нашими партнерами являются крупные строительные компании, которые разделяют наше мировоззрение и готовы делать жизнь клиентов лучше.</p><p>Мы помогаем Вам дышать легко!</p></div></div><div><div><p>Горкунов Сергей Сергеевич,</p><p>Директор по развитию</p><div></div></div><div></div></div></div></div><div></div></div></div></div></section></main><footer><div><div><div><ul><h2>Компания</h2><a href="/about"><li>О компании</li></a><a href="/contacts"><li>Контакты</li></a><a href="/objects"><li>Завершенные объекты</li></a><a href="/news"><li>Новости</li></a><a href="/videos"><li>Видео</li></a></ul><ul><h2>Документы</h2><a href="/files/Instrukciya.pdf"><li>Инструкция по установке</li></a><a href="/files/Pasport001-2024.pdf"><li>Паспорт продукта</li></a><a href="/files/Patent.pdf"><li>Евразийский патент</li></a><a href="/files/Primenenie pritochnogo okonnogo klapana Ventus OK-400.pdf"><li>Отчет о применении</li></a><a href="/files/Protokol ispytanij.pdf"><li>Протокол испытаний</li></a><a href="/files/Sertifikat.pdf"><li>Сертификат</li></a><a href="/files/Buklet.pdf"><li>Буклет</li></a></ul><ul><h2>Контакты</h2><a href="tel:+74953637776"><li>+7 (495) 363-77-76</li></a><a href="mailto:info@ventus-fresh.ru"><li>info@ventus-fresh.ru</li></a></ul></div><div><p>Оконный приточный вентиляционный клапан Ventus OK 400. Соответствует ГОСТ - 23166-2021</p><a href="https://www.freepik.com">Icons by Freepik</a></div></div></div></footer></div>
+<main>
+  <section class="about" id="about">
+      <div class="about__container container-md">
+        <div class="about__wrapper">
+            <div class="w-100 p-3 about__header-bg">
+              <div class="container-md">
+                  <div class="about__header">
+                    <h1>Ventus Fresh</h1>
+                    <div class="about__leaves">
+                        <div style="width: 100%; height: 100%; line-height: 0;">
+                          <canvas width="356" height="178" style="width: 100%; height: 100%;"></canvas>
+                        </div>
+                    </div>
+                    <p style="color: rgb(41, 50, 65); font-family: Uncage; z-index: 2;">Инновационные решения<br>в области вентиляции</p>
+                  </div>
+              </div>
+            </div>
+            <div class="container-md">
+              <div class="section-content mb-5 gap-3">
+                  <div class="about__list-container striped">
+                    <div class="d-flex flex-column">
+                        <h3 style="margin-left: 12px;">Почему Ventus-Fresh?</h3>
+                        <ul class="about__list">
+                          <li class="d-flex">
+                              <div style="min-width: 12px; margin: -2px 3px 0px 0px;"><img width="12px" src="/images/shared/rhombus.svg" alt=""></div>
+                              <p class="d-inline" style="font-weight: 700;">Вся продукция сертифицирована</p>
+                          </li>
+                          <li class="d-flex">
+                              <div style="min-width: 12px; margin: -2px 3px 0px 0px;"><img width="12px" src="/images/shared/rhombus.svg" alt=""></div>
+                              <p class="d-inline" style="font-weight: 700;">Оптовые цены</p>
+                          </li>
+                          <li class="d-flex">
+                              <div style="min-width: 12px; margin: -2px 3px 0px 0px;"><img width="12px" src="/images/shared/rhombus.svg" alt=""></div>
+                              <p class="d-inline" style="font-weight: 700;">Индивидуальный подход к каждому клиенту</p>
+                          </li>
+                          <li class="d-flex">
+                              <div style="min-width: 12px; margin: -2px 3px 0px 0px;"><img width="12px" src="/images/shared/rhombus.svg" alt=""></div>
+                              <p class="d-inline" style="font-weight: 700;">Гарантия качества</p>
+                          </li>
+                        </ul>
+                    </div>
+                  </div>
+                  <div class="about__text">
+                    <p class="bordered">Компания «Вентус-Фреш» – <span class="text-decoration-underline">российский производитель</span> клапанов приточной вентиляции. Цель компании – предоставить потребителям доступное и качественное решение для вентиляции помещений.</p>
+                    <p class="bordered">«Вентус-Фреш» специализируется на <span class="text-decoration-underline">B2B</span> продажах. Мы предлагаем комфортные условия сотрудничества для компаний-поставщиков, производителей светопрозрачных конструкций и застройщиков.</p>
+                  </div>
+              </div>
+              <div class="d-flex flex-column align-items-center justify-content-center gap-5">
+                  <div style="position: relative; width: 100%;">
+                    <div class="dot dot_large"></div>
+                    <div style="position: absolute; width: calc(50% - 35px); top: -50%; text-align: end;">
+                        <h3>2023</h3>
+                        <p style="max-width: 350px; float: right;">Разработка и наладка производства фрезеровочного вентиляционного клапана Ventus OK 400</p>
+                    </div>
+                    <div style="position: absolute; overflow: hidden; width: calc(50% - 35px); left: calc(50% + 35px); top: -50%;">
+                        <div style="width: 50vw; max-width: 350px; float: left; margin-left: -20px;">
+                          <div style="width: 100%; height: 100%; line-height: 0;">
+                              <canvas width="415" height="207" style="width: 100%; height: 100%;"></canvas>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+                  <div class="dot"></div>
+                  <div class="dot"></div>
+                  <div class="dot"></div>
+                  <div style="position: relative; width: 100%;">
+                    <div class="dot dot_large"></div>
+                    <div style="position: absolute; width: calc(50% - 35px); left: calc(50% + 35px); top: -50%;">
+                        <h3>2024</h3>
+                        <p style="max-width: 350px; float: left;">Закрыто более 80 сделок и реализовано более 100.000 единиц продукции. Начали внедрение щелевого вентиляционного клапана</p>
+                    </div>
+                    <div style="position: absolute; overflow: hidden; width: calc(50% - 35px); top: -50%;">
+                        <div style="width: 50vw; max-width: 350px; float: right; margin-right: -20px;">
+                          <div style="width: 100%; height: 100%; line-height: 0;">
+                              <canvas width="415" height="207" style="width: 100%; height: 100%;"></canvas>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+                  <div class="dot"></div>
+                  <div class="dot"></div>
+                  <div class="dot"></div>
+                  <div style="position: relative; width: 100%;">
+                    <div class="dot dot_large"></div>
+                    <div style="width: 100%; text-align: center; margin-top: 1rem; display: flex; align-items: center; flex-direction: column;">
+                        <h3>2025</h3>
+                        <div style="margin-left: -25px;">
+                          <div style="width: 100%; height: 100%; line-height: 0;">
+                              <canvas width="356" height="178" style="width: 100%; height: 100%;"></canvas>
+                          </div>
+                        </div>
+                        <p style="max-width: 400px;">Мы готовы начать сотрудничать! <br> Оставьте заявку, и наш специалист свяжется с вами</p>
+                    </div>
+                  </div>
+              </div>
+              <section class="form" id="form">
+                  <div class="form__container container-md">
+                    <div class="form__wrapper">
+                        <div class="w-100 section-content flex-row-reverse align-items-start justify-content-center gap-5">
+                          <form class="my-form w-50 align-self-end" action="" id="form-element">
+                              <div class="d-flex flex-column gap-2"><label for="name">Контактное лицо<span style="color: red;">*</span></label><input class="my-input " id="name" type="text" placeholder="Иван Иванов" required="" value=""></div>
+                              <div class="d-flex flex-column gap-2">
+                                <label for="phone">Номер телефона<span style="color: red;">*</span></label>
+                                <div class="position-relative"><span class="country-code">+7</span><input required="" placeholder="(495) 123 45 67" class="my-input " type="tel" maxlength="10" value="" style="padding-left: 1.5rem;"></div>
+                              </div>
+                              <div class="d-flex flex-column gap-2 height-showup"><label for="description">Описание</label><textarea placeholder="Как мы можем вам помочь?" name="description" id="description"></textarea></div>
+                              <div class="w-100 d-flex justify-content-center" style="height: 7rem;">
+                                <div class="w-100">
+                                    <button class="my-button w-100" type="submit">Отправить</button>
+                                    <div class="note">При отправке заявки вы соглашаетесь на <a href="/private-policy" class="link">обработку персональных данных</a></div>
+                                </div>
+                              </div>
+                          </form>
+                        </div>
+                    </div>
+                  </div>
+              </section>
+            </div>
+        </div>
+      </div>
+  </section>
+</main>

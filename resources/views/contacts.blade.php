@@ -19,8 +19,15 @@
         @include('shared.styles')
     </head>
     <body>
-        <div id="root"></div>
+        <div id="root">
+            <noscript>
+                @include('shared.header')
+                @include('ssr.contacts')
+                @include('shared.footer')
+            </noscript>
+        </div>
         <script src="{{ mix('/dist/pages/contacts/index.js') }}"></script>
+        <script src="{{ mix('dist/vendors/lottiefiles.chunk.js') }}"></script>
         @include('shared.scripts')
     </body>
 </html>
