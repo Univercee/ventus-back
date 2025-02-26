@@ -3,6 +3,7 @@ import Section from '@layout/section'
 import ReactDOM from 'react-dom/client';
 
 import Footer from '@layout/footer';
+import CForm from '@components/form';
 
 function About(){
   return (
@@ -10,52 +11,55 @@ function About(){
       <Header></Header>
       <main>
         <Section id="about" sectionClassName="about">
-          <div className='d-flex flex-column position-relative bg-white shadow'
-            style={{
-              borderRadius: '.75rem',
-              zIndex: 2
-            }}
-          >
-            <div className='d-flex'>
-              <div className='about__content'>
-                <div className='p-5 pb-0'>
-                  <div className='d-flex flex-column gap-3'>
-                    <p>
-                      Компания «ВЕНТУС - ФРЕШ» основана в 2023 году. Мы создали для Вас уникальный приточный вентиляционный клапан, который является альтернативой более дорогих систем вентиляции.
-                    </p>
-                    <p>
-                      Наше производство и склады размещены в Москве. Клапан «Ventus OK 400» выпускается на оборудовании «HAITIAN MARS» и «PIOVAN» с использованием качественного сырья. Мы обеспечиваем бесперебойные поставки на дилерские склады и объекты заказчиков.
-                    </p>
-                    <p>
-                      На приточный вентиляционный клапан «Ventus OK 400» получен сертификат <a target='_blank' href="/files/Sertifikat.pdf" className='link link_light'>РОСС RU.32623.OC10.05074</a> на основании протокола испытаний <a target='_blank' href="/files/Protokol ispytanij.pdf" className='link link_light'>N°ИЛ10-32568</a>. Протоколом подтверждается эффективность воздухопроницаемости и шумопоглощении.
-                    </p>
-                    <p>
-                      Цель нашей компании - обеспечить каждый дом свежим воздухом и сохранить здоровье наших клиентов.
-                    </p>
-                    <p>
-                      В соответствии с собственной технологией мы создали и доработали инновационный продукт, миссия которого наполнить каждый дом свежестью и движением.
-                    </p>
-                    <p>
-                      Мы качественно подошли к разработке нашего продукта и от года в год будем стремиться улучшать его. Наша цель - стать успешной, лидирующей компанией в сфере оконного вентиляционного оборудования и с помощью государственной поддержки и совместных усилий команды обеспечить рынок новым, необходимым для Вашего дома продуктом.
-                    </p>
-                    <p>
-                      Нашими партнерами являются крупные строительные компании, которые разделяют наше мировоззрение и готовы делать жизнь клиентов лучше.
-                    </p>
-                    <p>
-                      Мы помогаем Вам дышать легко!
-                    </p>
-                  </div>
-                </div>
-                <div className='d-flex align-items-center p-5 justify-content-between about__signature'>
-                  <div className='d-flex flex-column'>
-                    <div className='mt-3'>
-                      <img style={{width: '8rem'}} src="/images/shared/logo-dark.webp" alt="Логотип Ventus Fresh" />
-                    </div>
-                  </div>
-                </div>
+          <div className='d-flex flex-wrap gap-3'>
+            <div className='d-flex flex-column gap-3'>
+              <div className='ticket' style={{maxWidth: '500px'}}>
+                <p>Компания «Вентус-Фреш» – <span className='text-decoration-underline'>российский производитель</span> клапанов приточной вентиляции.
+                Цель компании – предоставить потребителям доступное и качественное решение для вентиляции помещений.</p>
               </div>
-              <div className='w-25 d-flex flex-column justify-content-end desktop'>
-                
+              <div className='ticket' style={{maxWidth: '500px'}}>
+                <p>«Вентус-Фреш» специализируется на <span className='text-decoration-underline'>B2B</span> продажах. 
+                Мы предлагаем комфортные условия сотрудничества для компаний-поставщиков, производителей светопрозрачных конструкций и застройщиков.</p>
+              </div>
+            </div>
+            <div className='d-flex flex-column flex-grow-1 align-items-center justify-content-center ticket'>
+              <h3>Почему Ventus-Fresh?</h3>
+              <ul className='about__list'>
+                <li className="d-flex ms-3">
+                  <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                    <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                  </div>
+                  <p style={{fontWeight: 700}} className="d-inline">Вся продукция сертифицирована</p>
+                </li>
+                <li className="d-flex ms-3">
+                  <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                    <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                  </div>
+                  <p style={{fontWeight: 700}} className="d-inline">Оптовые цены</p>
+                </li>
+                <li className="d-flex ms-3">
+                  <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                    <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                  </div>
+                  <p style={{fontWeight: 700}} className="d-inline">Индивидуальный подход к каждому клиенту</p>
+                </li>
+                <li className="d-flex ms-3">
+                  <div style={{minWidth: '12px', margin: '-2px 3px 0 0'}}>
+                    <img width={'12px'} src="/images/shared/rhombus.svg" alt="" />
+                  </div>
+                  <p style={{fontWeight: 700}} className="d-inline">Гарантия качества</p>
+                </li>
+              </ul>
+            </div>
+            <div className='mt-5'>
+              <h2>Узнайте больше!</h2>
+              <div className='w-100 section-content flex-row-reverse align-items-start gap-3'>
+                <div className='d-flex flex-column justify-content-center align-items-start form-image gap-3' style={{flex: '1 1 0'}}>
+                  <p className='text-center ticket' style={{maxWidth: 'min(100%, 35rem)'}}>Если вам необходима консультация, вы хотите приобрести продукцию "Ventus Fresh" или обратиться к представителям 
+                  компании с предложением - заполните форму, и мы свяжемся с вами!</p>
+                  <img className='ticket' loading="lazy" style={{maxWidth: 'min(100%, 35rem)'}} src="/images/home/20943659.webp" alt="" />
+                </div>
+                <CForm className='ticket'></CForm>
               </div>
             </div>
           </div>
