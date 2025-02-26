@@ -27,56 +27,14 @@ class MailController extends Controller
     //
     function sendTelegram(Request $request){
         $validated = $request->validate([
-            'client_type' => 'required',
-            'name' => 'required',
-            'phone' => 'required',
-            'subject' => 'required',
-            'description' => '',
-            'count' => '',
-            'color' => ''
-        ]);
-        $name = $validated['name'];
-        $color = EmailManager::getColor($validated['color']??null);
-        $subject = EmailManager::getSubject($validated['subject']);
-        $phone = $validated['phone'];
-        $client_type = EmailManager::getClientType($validated["client_type"]);
-        $date = date("Y-m-d H:i:s");
-        $text = "Имя: $name\n";
-        $text .= "Номер телефона: +$phone\n";
-        $text .= "Тип клиента: ".$client_type."\n";
-        $text .= "Тема обращения: $subject\n";
-        $date .= "Дата: $date\n";
-
-        if(isset($validated["count"]) && $validated["count"] > 0){
-            $text .= "Количество продукции: ".$validated["count"]."\n";
-        }
-
-        if(!is_null($color)){
-            $text .= "Цвет: $color";
-        }
-
-        if(isset($validated["description"]) && $validated["description"] > 0){
-            $text .= "Описание обращения: ".$validated["description"];
-        }
-
-        $ids = explode(',', env('TELEGRAM_ADMIN_ID'));
-        foreach ($ids as $id) {
-            var_dump($id);
-            TeleBot::sendMessage([
-                'chat_id' => $id,
-                'text' => $text
-            ]);
-        }
-    }
-
-    function sendMinifiedForm(Request $request){
-        $validated = $request->validate([
             'name' => 'required',
             'phone' => 'required',
             'description' => '',
+            'token' => 'required'
         ]);
         $name = $validated['name'];
         $phone = $validated['phone'];
+        $token = $validated['token'];
         $date = date("Y-m-d H:i:s");
         $text = "Имя: $name\n";
         $text .= "Номер телефона: +$phone\n";
@@ -86,15 +44,43 @@ class MailController extends Controller
             $text .= "Описание обращения: ".$validated["description"];
         }
 
-        $ids = explode(',', env('TELEGRAM_ADMIN_ID'));
-        foreach ($ids as $id) {
-            var_dump($id);
-            TeleBot::sendMessage([
-                'chat_id' => $id,
-                'text' => $text
-            ]);
+        if(self::checkCaptcha($token)) {
+            $ids = explode(',', env('TELEGRAM_ADMIN_ID'));
+            foreach ($ids as $id) {
+                var_dump($id);
+                TeleBot::sendMessage([
+                    'chat_id' => $id,
+                    'text' => $text
+                ]);
+            }
+            return response(null, 200);
         }
-        return redirect('/');
+        else {
+            return response(null, 403);
+        }
     }
 
+    static function checkCaptcha($token) {
+        $ch = curl_init("https://smartcaptcha.yandexcloud.net/validate");
+        $args = [
+            "secret" => env('SMARTCAPTCHA_SERVER_KEY'),
+            "token" => $token
+        ];
+        curl_setopt($ch, CURLOPT_TIMEOUT, 1);
+        curl_setopt($ch, CURLOPT_POST, true);    
+        curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($args));
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+    
+        $server_output = curl_exec($ch); 
+        $httpcode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        curl_close($ch);
+    
+        if ($httpcode !== 200) {
+            echo "Allow access due to an error: code=$httpcode; message=$server_output\n";
+            return true;
+        }
+     
+        $resp = json_decode($server_output);
+        return $resp->status === "ok";
+    }
 }

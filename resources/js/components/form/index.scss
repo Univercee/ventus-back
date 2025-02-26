@@ -1,0 +1,93 @@
+@import '~styles/variables.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
+
+.my-input {
+  border: none !important;
+  border-bottom: solid $color-dark 1px !important;
+  padding-bottom: 5px !important;
+  font-weight: 300 !important;
+  transition: all .3s !important;
+  color: $color-dark !important;
+  font-weight: 300 !important;
+  border-radius: 0 !important;
+  width: 100% !important;
+  font-family: 'Inter', sans-serif !important;
+  height: max-content !important;
+
+  &:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    // font-size: 1.5rem !important;
+  }
+}
+
+.my-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  flex-grow: 1;
+  overflow: hidden;
+
+  .country-code {
+    position: absolute;
+    left: 2px;
+    top: 1px;
+    font-weight: 300;
+  }
+
+  label {
+    font-weight: 100 !important;
+    text-transform: uppercase !important;
+    letter-spacing: .3rem !important;
+    font-size: 1.2rem;
+    position: relative;
+  }
+
+  textarea {
+    // border: solid $color-dark 1px;
+    border-radius: .1rem;
+    padding: .75rem;
+    font-weight: 300;
+
+    &.invalid {
+      border-color: #ef233c !important;
+    }
+
+    &::placeholder {
+      opacity: 0.5;
+    }
+
+    &:focus {
+      outline: none !important;
+    }
+  }
+
+  input {
+    border: none;
+    border-bottom: solid $color-dark 1px;
+    padding-bottom: 5px;
+    font-weight: 300;
+    transition: all .3s;
+
+    &.invalid {
+      border-color: #ef233c !important;
+    }
+
+    &::placeholder {
+      opacity: 0.5;
+    }
+
+    &:focus {
+      outline: none !important;
+      // font-size: 1.5rem !important; 
+    }
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .form-image {
+    flex-direction: column-reverse !important;
+  }
+}

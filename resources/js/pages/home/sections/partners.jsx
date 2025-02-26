@@ -34,7 +34,7 @@ function Partners() {
 
   return (
     <Section id="partners" sectionClassName="partners">
-      {showForm && <FormModal close={closeForm} clientType={1} subject={3}></FormModal>}
+      {showForm && <FormModal close={closeForm}></FormModal>}
       <h2 className='mb-4 text-center' id='fast-link-partners'>Наши партнеры</h2>
       <div className='section-content flex-column align-items-center gap-5'>
         <div className='section-content'>

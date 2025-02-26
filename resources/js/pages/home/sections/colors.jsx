@@ -4,21 +4,19 @@ import FormModal from '@components/form-modal'
 import ColorPicker from '@components/color-picker';
 
 function Colors() {
-  const [color, setColor] = useState(0)
   const [showForm, setShowForm] = useState(false)
 
   function closeForm(){
     setShowForm(false)
   }
 
-  function openForm(_color){
-    setColor(_color)
+  function openForm(){
     setShowForm(true)
   }
 
   return (
     <Section id="colors" sectionClassName="colors">
-      {showForm && <FormModal close={closeForm} clientType={0} subject={2} color={color}></FormModal>}
+      {showForm && <FormModal close={closeForm}></FormModal>}
       <h2 id='fast-link-colors'>Цветовая палитра</h2>
       <div className='d-flex gap-3 section-content'>
         <div className='d-flex flex-wrap gap-5 justify-content-center'>
@@ -27,14 +25,14 @@ function Colors() {
             <div style={{backgroundColor: 'black', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
               <div><h6>Черный</h6></div>
-              <a onClick={()=>{openForm(1)}}><button className='my-button my-button_medium'>Заказать</button></a>
+              <a onClick={openForm}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
           <div className='my-card shadow colors__color-card p-0' style={{'--delay': `.2s`}}>
             <div style={{backgroundColor: 'whitesmoke', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
               <div><h6>Белый</h6></div>
-              <a onClick={()=>{openForm(0)}}><button className='my-button my-button_medium'>Заказать</button></a>
+              <a onClick={openForm}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
         </div>
@@ -45,7 +43,7 @@ function Colors() {
             <div style={{backgroundColor: '#3572EF', height: '20%', borderRadius: '.75rem .75rem 0 0'}}></div>
             <div className='d-flex flex-column text-center align-items-center justify-content-between flex-grow-1 p-3'>
               <ColorPicker></ColorPicker>
-              <a onClick={()=>{openForm(2)}}><button className='my-button my-button_medium'>Заказать</button></a>
+              <a onClick={openForm}><button className='my-button my-button_medium'>Заказать</button></a>
             </div>
           </div>
           <p className='note mt-2 text-center'>Доступны любые цвета. Для получения подробной информации <span className='link'onClick={openForm}>свяжитесь</span> с нашим специалистом</p>

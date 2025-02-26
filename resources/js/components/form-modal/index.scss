@@ -1,0 +1,18 @@
+@import '~styles/variables.scss';
+@import '~bootstrap/scss/mixins';
+@import '~bootstrap/scss/functions';
+@import '~bootstrap/scss/variables';
+
+.form-modal {
+  .form-image {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+  .my-form {
+    width: 100% !important;
+  }
+  .form{
+    padding: 25px 0 0 0 !important;
+  }
+}

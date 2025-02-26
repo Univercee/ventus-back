@@ -241,19 +241,4 @@
          </div>
       </div>
    </section>
-   <section class="form  " id="form">
-      <div class="form__container container-md">
-         <div class="form__wrapper">
-            <h2 id="fast-link-form">Оставить заявку</h2>
-            <p class="text-center desktop mb-3">Заполните форму, и наш специалист свяжется с вами в течении часа</p>
-            <div class="w-100 section-content flex-row-reverse align-items-start">
-               <div class="w-50 mb-4 d-flex flex-column justify-content-center align-items-center" style="aspect-ratio: 1 / 1;">
-                  <img loading="lazy" src="/images/home/20943659.webp" alt="" style="max-width: min(100%, 35rem);">
-                  <p class="text-center mobile tablet">Заполните форму, и наш специалист свяжется с вами в течении часа</p>
-               </div>
-               @include('shared.form')
-            </div>
-         </div>
-      </div>
-   </section>
 </main>

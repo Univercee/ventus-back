@@ -1,8 +1,6 @@
-import Form from "@pages/home/sections/form";
+import Form from "@components/form";
 
-function FormModal({close, clientType=0, subject=0, color=0}) {
-
-
+function FormModal({close}) {
   return (
     <div className='mask mask_fixed no-scroll'>
       <div className="p-2 d-flex align-items-start justify-content-center h-100" style={{overflowY: 'scroll'}}>
@@ -10,7 +8,7 @@ function FormModal({close, clientType=0, subject=0, color=0}) {
           <div className='mask__close' style={{zIndex: 14}} onClick={close}>
             <img src="images/shared/xmark.svg" alt="Закрыть форму" />
           </div>
-          <Form onSend={close} _clientType={clientType} _subject={subject} _color={color}></Form>
+          <Form onSend={close}></Form>
         </div>
       </div>
     </div>   

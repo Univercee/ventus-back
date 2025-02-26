@@ -1,15 +1,12 @@
 import Header from '@layout/header'
 import Section from '@layout/section'
-import Loader from '@components/loader'
-import Check from '@components/check';
 import distributors from '@data/distributors.json'
 import agents from '@data/agents.json'
 import { useEffect, useRef, useState } from 'react'
-import axios from 'axios'
 import ReactDOM from 'react-dom/client';
 
 import Footer from '@layout/footer';
-import Form from '@pages/home/sections/form';
+import CForm from '@components/form';
 
 function Page(){
   const ya_map = useRef()
@@ -17,20 +14,13 @@ function Page(){
   const script = document.createElement("script")
   script.src = "https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A3c0513e2e7b6e9537f04d949db29fd76257ad5dc3fccd14ab0bc55c07f350f4f&amp;width=500&amp;height=400&amp;lang=ru_RU&amp;scroll=true"
   script.async = true
-
-  const [isValid, setIsValid] = useState(false)
-  const [status, setStatus] = useState('input')
-  const [phone, setPhone] = useState(null);
-  const [name, setName] = useState(null)
-  const [clientType, setClientType] = useState(0)
-  const [description, setDescription] = useState(null)
-
   
   useEffect(()=>{
     if(map_added || !ya_map.current) return
     ya_map.current.appendChild(script)
     setMapAdded(true)
   }, [])
+
   return (
     <>
       <Header></Header>
@@ -87,8 +77,18 @@ function Page(){
               </div>
             </div>
           </div>
+          <div className='mt-4'>
+            <h2>Свяжитесь с нами!</h2>
+            <div className='w-100 section-content flex-row-reverse align-items-start gap-3'>
+              <div className='d-flex flex-column justify-content-center align-items-start form-image gap-3' style={{flex: '1 1 0'}}>
+                <p className='text-center ticket' style={{maxWidth: 'min(100%, 35rem)'}}>Если вам необходима консультация, вы хотите приобрести продукцию "Ventus Fresh" или обратиться к представителям 
+                компании с предложением - заполните форму, и мы свяжемся с вами!</p>
+                <img className='ticket' loading="lazy" style={{maxWidth: 'min(100%, 35rem)'}} src="/images/home/20943659.webp" alt="" />
+              </div>
+              <CForm className='ticket'></CForm>
+            </div>
+          </div>
         </Section>
-        <Form _subject={4}></Form>
       </main>
       <Footer></Footer>
     </>
