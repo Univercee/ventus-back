@@ -21,12 +21,12 @@ function Component({progress, gltf}){
           <span className='color-blue-dark'>Ventus OK 400</span>
         </h1>
         <ul className='fast-link-wrapper'>
-          <li><a onClick={()=>{scrollToSection('fast-link-documents')}} className='fast-link'>Документация</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-service')}} className='fast-link'>Установка</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-advantages')}} className='fast-link'>Характеристики</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-colors')}} className='fast-link'>Цвета</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-partners')}} className='fast-link'>Партнеры</a></li>
-          <li><a onClick={()=>{scrollToSection('fast-link-form')}} className='fast-link'>Оставить заявку</a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-documents')}} className='fast-link'>Документация <img src="images/shared/link.svg" alt="" style={{width: '1em'}} /></a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-service')}} className='fast-link'>Установка <img src="images/shared/link.svg" alt="" style={{width: '1em'}} /></a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-advantages')}} className='fast-link'>Характеристики <img src="images/shared/link.svg" alt="" style={{width: '1em'}} /></a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-colors')}} className='fast-link'>Цвета <img src="images/shared/link.svg" alt="" style={{width: '1em'}} /></a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-partners')}} className='fast-link'>Партнеры <img src="images/shared/link.svg" alt="" style={{width: '1em'}} /></a></li>
+          <li><a onClick={()=>{scrollToSection('fast-link-form')}} className='fast-link'>Оставить заявку <img src="images/shared/link.svg" alt="" style={{width: '1em'}} /></a></li>
         </ul>
         <div className='slide0__grid'>
           <div className='slide0__grid__item'>
