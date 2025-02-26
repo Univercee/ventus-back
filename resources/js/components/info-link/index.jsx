@@ -21,12 +21,14 @@ function Component({text, imageSrc, id, isActive, setIsActive, isLast}){
   }, [])
 
   function enable(e){
+    if(!ref.current) return
     e.stopPropagation()
     if(window.innerWidth<768) document.getElementById('info-link-image').src = imageSrc
     setIsActive(id)
   }
 
   function disable(e){
+    if(!ref.current) return
     e.stopPropagation()
     if(window.innerWidth<768) document.getElementById('info-link-image').src = ''
     setIsActive(null)

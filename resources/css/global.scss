@@ -9,7 +9,17 @@
   min-height: 100dvh;
 }
 
+
+h1 {
+  font-size: 3rem;
+  text-transform: uppercase !important;
+  letter-spacing: .3rem !important;
+}
+
 h2{
+  font-size: 2.3rem;
+  text-align: center;
+  margin-bottom: 2rem !important;
   font-weight: 300 !important;
   text-transform: uppercase !important;
   letter-spacing: .6rem !important;
@@ -19,18 +29,6 @@ h2{
 h3 {
   color: $color-blue-dark !important;
   font-family: 'Uncage' !important;
-}
-
-h1 {
-  font-size: 3rem;
-  text-transform: uppercase !important;
-  letter-spacing: .3rem !important;
-}
-
-h2 {
-  font-size: 2.3rem;
-  text-align: center;
-  margin-bottom: 2rem !important;
 }
 
 h4, label {
@@ -165,6 +163,12 @@ section {
     font-size: 1.2rem;
     padding: .75rem 1.5rem;
   }
+
+  &:disabled {
+    border: solid rgba($color-primary, .5) 2px;
+    color: $color-muted;
+    pointer-events: none;
+  }
 }
 
 .link {
@@ -204,30 +208,6 @@ section {
   border-radius: .75rem;
 }
 
-.my-card {
-  border-radius: .75rem;
-  color: black;
-  z-index: 3;
-  width: 14rem;
-  padding: .75rem 1rem;
-  display: flex;
-  flex-direction: column;
-
-  &__title {
-    height: 2rem;
-  }
-  
-  &__img {
-    height: 50px;
-    margin-bottom: 1rem;
-
-    img{
-      width: 50px;
-      height: 50px;
-    }
-  }
-}
-
 
 .showup {
   // opacity: 0;
@@ -253,31 +233,28 @@ section {
   animation: showup 1s ease var(--delay) forwards;
 }
 
-.my-input {
-  border: none !important;
-  border-bottom: solid $color-dark 1px !important;
-  padding-bottom: 5px !important;
-  font-weight: 300 !important;
-  transition: all .3s !important;
-  color: $color-dark !important;
-  font-weight: 300 !important;
-  border-radius: 0 !important;
-  width: 100% !important;
-  font-family: 'Inter', sans-serif !important;
-  height: max-content !important;
+.my-card {
+  border-radius: .75rem;
+  color: black;
+  z-index: 3;
+  width: 14rem;
+  padding: .75rem 1rem;
+  display: flex;
+  flex-direction: column;
 
-  &:focus {
-    outline: none !important;
-    box-shadow: none !important;
-    // font-size: 1.5rem !important;
+  &__title {
+    height: 2rem;
   }
-}
+  
+  &__img {
+    height: 50px;
+    margin-bottom: 1rem;
 
-.country-code {
-  position: absolute;
-  left: 2px;
-  top: 1px;
-  font-weight: 300;
+    img{
+      width: 50px;
+      height: 50px;
+    }
+  }
 }
 
 .corner-borders {
@@ -293,84 +270,6 @@ section {
   mask:
     conic-gradient(at var(--s) var(--s),#0000 75%,#000 0) 0 0/calc(100% - var(--s)) calc(100% - var(--s)),
     linear-gradient(#000 0 0) content-box;
-}
-
-.form-modal {
-  .form-image {
-    display: none !important;
-    width: 0 !important;
-    height: 0 !important;
-  }
-  .my-form {
-    width: 100% !important;
-  }
-  .form{
-    padding: 25px 0 0 0 !important;
-  }
-}
-
-.my-form {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  width: 50%;
-
-  label {
-    font-weight: 100 !important;
-    text-transform: uppercase !important;
-    letter-spacing: .3rem !important;
-    font-size: 1.2rem;
-    position: relative;
-  }
-
-  textarea {
-    // border: solid $color-dark 1px;
-    border-radius: .1rem;
-    padding: .75rem;
-    font-weight: 300;
-
-    &.invalid {
-      border-color: #ef233c !important;
-    }
-
-    &::placeholder {
-      opacity: 0.5;
-    }
-
-    &:focus {
-      outline: none !important;
-    }
-  }
-
-  input {
-    border: none;
-    border-bottom: solid $color-dark 1px;
-    padding-bottom: 5px;
-    font-weight: 300;
-    transition: all .3s;
-
-    &.invalid {
-      border-color: #ef233c !important;
-    }
-
-    &::placeholder {
-      opacity: 0.5;
-    }
-
-    &:focus {
-      outline: none !important;
-      // font-size: 1.5rem !important; 
-    }
-  }
-}
-
-.selected-flag {
-  pointer-events: none !important;
-  cursor: default !important;
-}
-
-.flag-dropdown {
-  cursor: default !important;
 }
 
 body {
@@ -679,12 +578,6 @@ footer {
   }
   h2 {
     font-size: 1.4rem;
-  }
-
-  .my-card {
-    &-100 {
-      width: 100% !important;
-    }
   }
 
   .footer__title {
