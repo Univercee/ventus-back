@@ -36,6 +36,7 @@
     "@types/react-dom": "^18.3.0",
     "@vxna/optimize-three-webpack-plugin": "^5.1.3",
     "buffer": "^6.0.3",
+    "dotenv-webpack": "^8.1.0",
     "eslint": "^9.9.0",
     "eslint-plugin-react": "^7.35.0",
     "eslint-plugin-react-hooks": "^5.1.0-rc.0",

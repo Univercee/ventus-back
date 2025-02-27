@@ -5,6 +5,9 @@ const OptimizeThreeWebpackPlugin = require('@vxna/optimize-three-webpack-plugin'
 const { PurgeCSSPlugin } = require("purgecss-webpack-plugin");
 const BundleAnalyzerPlugin = require('webpack-bundle-analyzer').BundleAnalyzerPlugin;
 require('laravel-mix-merge-manifest');
+const Dotenv = require('dotenv-webpack');
+const webpack = require('webpack');
+const { env } = require('process');
 
 const scssFiles = glob.sync(`resources/js/components/**/*.scss`, { nodir: true })
 scssFiles.forEach(function (filepath) {
@@ -60,7 +63,7 @@ mix.alias({
 })
 .options({
   hmrOptions: {
-    host: '172.16.153.176',
+    host: env.DEV_HOST,
     port: 8000
   }
 })
@@ -74,11 +77,17 @@ mix.webpackConfig({
   plugins: [
     // new BundleAnalyzerPlugin(),
     new OptimizeThreeWebpackPlugin(),
-    new PurgeCSSPlugin({
+    mix.inProduction() ? new PurgeCSSPlugin({
       paths: glob.sync(`public/build/***/**/*`, { nodir: true }),
       safelist: {
         greedy: [/__wrapper$/, /__container$/]
       }
+    }) : false,
+    new Dotenv({
+      path: '.env',
+    }),
+    new webpack.DefinePlugin({
+      'process.env.SMARTCAPTCHA_CLIENT_KEY': JSON.stringify(env.SMARTCAPTCHA_CLIENT_KEY),
     }),
   ],
   devServer: {

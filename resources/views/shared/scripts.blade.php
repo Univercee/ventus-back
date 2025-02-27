@@ -1,10 +1,6 @@
 <script src="{{ mix('/build/js/manifest.js') }}"></script>
 <script src="{{ mix('/build/js/vendors.chunk.js') }}"></script>
 <script src="{{mix('/build/js/axios.chunk.js')}}"></script>
-<script src="https://smartcaptcha.yandexcloud.net/captcha.js" defer></script>
-<script type="text/javascript">
-  window.SMARTCAPTCHA_CLIENT_KEY = '<?php echo env('SMARTCAPTCHA_CLIENT_KEY'); ?>'
-</script>
 
 @if (env('APP_ENV')=='production')
   <noscript><div><img src="https://mc.yandex.ru/watch/97650487" style="position:absolute; left:-9999px;" alt="" /></div></noscript>

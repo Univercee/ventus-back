@@ -11,7 +11,7 @@ function Component({onSend=()=>{}, className=''}) {
   const [name, setName] = useState('')
   const [description, setDescription] = useState('')
   const [token, setToken] = useState('');
-  const [resetCaptcha, setResetCaptcha] = useState(0);
+  const [resetCaptcha, setResetCaptcha] = useState(Date.now());
 
   const [phoneIsValid, setPhoneIsValid] = useState(true)
   const [nameIsValid, setNameIsValid] = useState(true)
@@ -110,7 +110,7 @@ function Component({onSend=()=>{}, className=''}) {
         ></textarea>
       </div>
       <div className='w-100 d-flex justify-content-start' style={{height: '102px'}}>
-        <SmartCaptcha sitekey={window.SMARTCAPTCHA_CLIENT_KEY} onSuccess={setToken} key={resetCaptcha}/>
+        <SmartCaptcha sitekey={process.env.SMARTCAPTCHA_CLIENT_KEY} onSuccess={setToken} key={resetCaptcha}/>
       </div>
       <div className='w-100 d-flex justify-content-center' style={{height: '7rem'}}>
         {status == 'input' && <div className='w-100'>
