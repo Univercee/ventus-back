@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\CategoriesController;
+use App\Http\Controllers\FirewallController;
 use App\Http\Controllers\MailController;
 use App\Http\Controllers\NewsController;
 use Illuminate\Http\Request;
@@ -18,7 +19,7 @@ use Illuminate\Support\Facades\Route;
 */
 Route::options('/{any}', function(){ return ''; })->where('any', '.*');
 Route::post('/send', [MailController::class, 'sendTelegram'])->middleware('cors');
-Route::post('/send-minified', [MailController::class, 'sendMinifiedForm'])->middleware('cors');
+Route::post('/verify-firewall', [FirewallController::class, 'verify'])->middleware('cors');
 
 
 Route::get('/categories', [CategoriesController::class, 'getAll'])->middleware('cors');

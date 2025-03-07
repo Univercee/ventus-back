@@ -44,10 +44,9 @@ class MailController extends Controller
             $text .= "Описание обращения: ".$validated["description"];
         }
 
-        if(self::checkCaptcha($token)) {
+        if(FirewallController::checkCaptcha($token)) {
             $ids = explode(',', env('TELEGRAM_ADMIN_ID'));
             foreach ($ids as $id) {
-                var_dump($id);
                 TeleBot::sendMessage([
                     'chat_id' => $id,
                     'text' => $text
@@ -58,29 +57,5 @@ class MailController extends Controller
         else {
             return response(null, 403);
         }
-    }
-
-    static function checkCaptcha($token) {
-        $ch = curl_init("https://smartcaptcha.yandexcloud.net/validate");
-        $args = [
-            "secret" => env('SMARTCAPTCHA_SERVER_KEY'),
-            "token" => $token
-        ];
-        curl_setopt($ch, CURLOPT_TIMEOUT, 1);
-        curl_setopt($ch, CURLOPT_POST, true);    
-        curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($args));
-        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-    
-        $server_output = curl_exec($ch); 
-        $httpcode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-        curl_close($ch);
-    
-        if ($httpcode !== 200) {
-            echo "Allow access due to an error: code=$httpcode; message=$server_output\n";
-            return true;
-        }
-     
-        $resp = json_decode($server_output);
-        return $resp->status === "ok";
     }
 }
