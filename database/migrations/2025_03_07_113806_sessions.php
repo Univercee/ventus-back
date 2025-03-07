@@ -1,5 +1,6 @@
 <?php
 
+use Carbon\Carbon;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\DB;
@@ -17,7 +18,7 @@ return new class extends Migration
             $table->id();
             $table->string('token', 255)->unique()->require();
             $table->timestamp('created_at')->default(DB::raw('CURRENT_TIMESTAMP'));
-            $table->timestamp('expires_at')->default(DB::raw('DATE_ADD(CURRENT_TIMESTAMP, INTERVAL 720 MINUTE)'));
+            $table->timestamp('expires_at')->default(DB::raw('(CURRENT_TIMESTAMP + INTERVAL 1 DAY)'));
         });
     }
 

@@ -3,7 +3,8 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Проверка</title>
+        <meta name="robots" content="noindex, nofollow" />
+        <title>Пожалуйста, подтвердите, что вы не робот</title>
         @include('shared.styles')
     </head>
     <body>
