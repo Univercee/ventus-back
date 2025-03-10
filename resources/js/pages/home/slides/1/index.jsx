@@ -41,7 +41,13 @@ function Component({progress, isMobile, gltf}){
 
   return (
     <div className='slide1' style={{'--progress': progress}}>
-      {isMobile && <img id='info-link-image' className='info-link__content ticket'/>}
+      {isMobile && INFO.map((el, i) => (
+        <>
+          {activeInfoImage==i && <div key={i} className='ticket info-link__content'>
+            <img src={el.src} style={{zIndex: 90, width: '100%'}} className='ticket'/>
+          </div>}
+        </>
+      ))}
       {!isMobile && <div className='slide1__grid'>
         <div className='slide1__grid__item'>
           <h5>Внутренняя решетка</h5>

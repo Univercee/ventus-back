@@ -13,24 +13,24 @@ function Component({text, imageSrc, id, isActive, setIsActive, isLast}){
 
     return ()=>{
       if(!ref.current) return
-      ref.current.addEventListener('mouseenter', enable)
-      ref.current.addEventListener('touchstart', enable)
-      ref.current.addEventListener('mouseleave', disable)
-      window.addEventListener('touchstart', disable)
+      ref.current.removeEventListener('mouseenter', enable)
+      ref.current.removeEventListener('touchstart', enable)
+      ref.current.removeEventListener('mouseleave', disable)
+      window.removeEventListener('touchstart', disable)
     }
   }, [])
 
   function enable(e){
     if(!ref.current) return
     e.stopPropagation()
-    if(window.innerWidth<768) document.getElementById('info-link-image').src = imageSrc
+    // if(window.innerWidth<768) document.getElementById('info-link-image').src = imageSrc
     setIsActive(id)
   }
 
   function disable(e){
     if(!ref.current) return
     e.stopPropagation()
-    if(window.innerWidth<768) document.getElementById('info-link-image').src = ''
+    // if(window.innerWidth<768) document.getElementById('info-link-image').src = ''
     setIsActive(null)
   }
 
