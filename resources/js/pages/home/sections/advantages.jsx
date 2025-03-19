@@ -4,6 +4,10 @@ import Row from '@components/row'
 import markets from '@data/markets.json'
 import FormModal from '@components/form-modal'
 import { useState } from 'react';
+import docs from '@data/docs.json'
+
+const docName = 'Протокол испытаний от МИНОБРНАУКИ РФ.pdf'
+const el = docs.find(el => el.name == docName)
 
 function Advantages() {
   const [showForm, setShowForm] = useState(false)
@@ -54,12 +58,16 @@ function Advantages() {
             </div>
         </div>
         <div className='flex-grow-1 d-flex flex-column gap-2' style={{flex: '1 1 50%'}} id='fast-link-advantages'>
-          <div className='d-flex flex-column gap-2 mb-4'>
-            <Row name={"Воздухообмен (при 10Па)"} value={"до 40м.куб/ч"}></Row>
-            <Row name={"Шумоизоляция"} value={"до 40дБа"}></Row>
+          <div className='d-flex flex-column gap-2 mb-2'>
+            <Row name={"Воздухообмен (∆Р=100Па)"} value={"40м.куб/ч"}></Row>
+            <Row name={"Индекс звукоизоляции"} value={"41дБ"}></Row>
             <Row name={"Габариты (мм)"} value={"25x20x400"}></Row>
             <Row name={"Тип установки"} value={"фрезеровочный"}></Row>
             <Row name={"Страна производства"} value={"Россия"}></Row>
+          </div>
+          <div className='d-flex gap-1 mb-4'>
+            <img loading="lazy" style={{width: '25px', height: '27px'}} src="/images/shared/pdf_3997593.png" alt="pdf" />
+            <a target="_blank" className='link align-self-end' href={el.link}>{el.name}</a>
           </div>
           <button className='my-button' onClick={openForm}>Заказать бесплатный <span className='text-nowrap'>образец <span className='text-danger'>*</span></span></button>
           <div className='text-danger'>*Только для юридических лиц</div>

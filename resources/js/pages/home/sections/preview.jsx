@@ -5,7 +5,7 @@ import Slide1 from '@pages/home/slides/1'
 import { useEffect, useState } from 'react';
 
 const SLIDES = [Slide0, Slide1]
-const SLIDE_LENGTH = 2.5
+const SLIDE_LENGTH = 1.7
 
 function Preview({setShowHeaderBgPosition}) {
   const [slideHeight, setSlideHeight] = useState(window.innerHeight)

@@ -67,6 +67,10 @@
   text-wrap: nowrap;
   cursor: pointer;
 
+  * {
+    font-size: 1.1vw !important;
+  }
+
   &:hover {
     background-color: #ccc;
   }
@@ -106,6 +110,9 @@
 
   .fast-link {
     font-size: 2.9vw;
+    * {
+      font-size: 2.9vw !important;
+    }
   }
 
   .fast-link-wrapper {

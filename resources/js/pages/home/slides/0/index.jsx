@@ -1,4 +1,8 @@
 
+import docs from '@data/docs.json'
+
+const docName = 'Протокол испытаний от МИНОБРНАУКИ РФ.pdf'
+const el = docs.find(el => el.name == docName)
 
 function Component({progress, gltf}){
   function scrollToSection(id){
@@ -28,6 +32,11 @@ function Component({progress, gltf}){
           <li><a onClick={()=>{scrollToSection('fast-link-partners')}} className='fast-link'>Партнеры <img src="images/shared/link.svg" alt="" style={{width: '1em'}} /></a></li>
           <li><a onClick={()=>{scrollToSection('fast-link-form')}} className='fast-link'>Оставить заявку <img src="images/shared/link.svg" alt="" style={{width: '1em'}} /></a></li>
         </ul>
+        <div className='d-flex gap-1 mt-2 fast-link align-items-center' style={{width: 'max-content'}}>
+          <img loading="lazy" style={{height: '1rem'}} src="/images/shared/pdf_3997593.png" alt="pdf" />
+          <a target="_blank" href={el.link}>{el.name}</a>
+          <img src="images/shared/link.svg" alt="" style={{width: '1em'}} />
+        </div>
         <div className='slide0__grid'>
           <div className='slide0__grid__item'>
             <img loading='lazy' src="/images/preview/1.webp" alt="" />

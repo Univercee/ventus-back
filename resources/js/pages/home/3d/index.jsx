@@ -6,7 +6,7 @@ import { GLTFLoader } from '@three/loaders/GLTFLoader'
 import { useEffect, useState } from 'react';
 
 //consts
-const SLIDE_HEIGHT = window.innerHeight*2.5
+const SLIDE_HEIGHT = window.innerHeight*1.7
 const CONTAINER_HEIGHT = 2 * SLIDE_HEIGHT
 
 //path

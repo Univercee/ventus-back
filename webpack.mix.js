@@ -41,7 +41,8 @@ mix.setPublicPath('public/')
   .sass('resources/css/fonts.scss', 'build/css/').version()
 
 mix.js('resources/js/pages/home/3d/index.jsx', 'build/js/model.js')
-  .extract(['@fortawesome'], '/build/js/icons.chunk.js')
+
+mix.extract(['@fortawesome'], '/build/js/icons.chunk.js')
   .extract(['@reduxjs', 'redux', 'react-redux'], '/build/js/redux.chunk.js')
   .extract(['htmlparser2', 'entities', 'html-to-react'], '/build/js/htmlparser.chunk.js')
   .extract(['three'], '/build/js/three.chunk.js')
