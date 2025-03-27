@@ -14,7 +14,7 @@ scssFiles.forEach(function (filepath) {
   mix.sass(filepath, 'build/css/components.css');
 });
 
-const pages = ['about','agents','blog','contacts','distributors','home','news','notFound','object','objects','policy','videos']
+const pages = ['about','blog','contacts','home','news','notFound','object','objects','policy','videos']
 
 pages.forEach(page => {
   const pageStyles = glob.sync(`resources/js/pages/${page}/**/*.scss`, { nodir: true })
@@ -26,10 +26,8 @@ pages.forEach(page => {
 
 mix.setPublicPath('public/')
   .js('resources/js/pages/about/index.jsx', 'build/js/about').react().version()
-  .js('resources/js/pages/agents/index.jsx', 'build/js/agents').react().version()
   .js('resources/js/pages/blog/index.jsx', 'build/js/blog').react().version()
   .js('resources/js/pages/contacts/index.jsx', 'build/js/contacts').react().version()
-  .js('resources/js/pages/distributors/index.jsx', 'build/js/distributors').react().version()
   .js('resources/js/pages/home/index.jsx', 'build/js/home').react().version()
   .js('resources/js/pages/news/index.jsx', 'build/js/news').react().version()
   .js('resources/js/pages/notFound/index.jsx', 'build/js/notFound').react().version()
@@ -40,7 +38,7 @@ mix.setPublicPath('public/')
   .sass('resources/css/index.scss', 'build/css/').version()
   .sass('resources/css/fonts.scss', 'build/css/').version()
 
-mix.js('resources/js/pages/home/3d/index.jsx', 'build/js/model.js')
+mix.js('resources/js/pages/home/3d/index.jsx', 'build/js/model.js').version()
 
 mix.extract(['@fortawesome'], '/build/js/icons.chunk.js')
   .extract(['@reduxjs', 'redux', 'react-redux'], '/build/js/redux.chunk.js')

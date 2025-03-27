@@ -17,8 +17,6 @@ Route::middleware(['firewall'])->group(function () {
   Route::view('/', 'home');
   Route::view('/about', 'about');
   Route::view('/contacts', 'contacts');
-  Route::view('/contacts/distributors/{id}', 'distributors');
-  Route::view('/contacts/agents/{id}', 'agents');
   Route::view('/blog', 'blog');
   Route::view('/blog/{id}', 'news');
   Route::view('/private-policy', 'policy');

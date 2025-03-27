@@ -1,7 +1,5 @@
 import Header from '@layout/header'
 import Section from '@layout/section'
-import distributors from '@data/distributors.json'
-import agents from '@data/agents.json'
 import { useEffect, useRef, useState } from 'react'
 import ReactDOM from 'react-dom/client';
 
@@ -39,43 +37,6 @@ function Page(){
               </div>
             </div>
             <div ref={ya_map} className='w-50 ya_map'></div>
-          </div>
-          <div className='section-content d-flex justify-content-center align-items-center'>
-            <div style={{width: '95%'}}>
-              <h4 className='mb-3 text-center'>Дистрибьюторы</h4>
-              <div className='contacts__distributors section-content'>
-                {distributors.map((el, i) => (
-                  <div className='contacts__distributors__item ticket' key={i}>
-                    <div>
-                      <p style={{fontSize: '1.1rem', fontWeight: '500'}}>{el.area}</p>
-                      <p>{el.name}</p>
-                    </div>
-                    <div className='d-flex justify-content-between'>
-                      <a className='link' href={`tel:${el.phone}`} style={{textTransform: 'uppercase'}}>{el.phone_formatted}</a>
-                      <a href={`/contacts/distributors/${el.id}`} className='link' style={{marginRight: '5%'}}>Подробнее →</a>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-          <div className='section-content d-flex justify-content-center align-items-center'>
-            <div style={{width: '95%'}}>
-              <h4 className='mb-3 text-center'>Торговые агенты</h4>
-              <div className='contacts__distributors section-content'>
-                {agents.map((el, i) => (
-                  <div className='contacts__distributors__item ticket' key={i}>
-                    <div>
-                      <p>{el.name}</p>
-                    </div>
-                    <div className='d-flex justify-content-between'>
-                      <a className='link' href={`tel:${el.phone}`} style={{textTransform: 'uppercase'}}>{el.phone_formatted}</a>
-                      <a href={`/contacts/agents/${el.id}`} className='link' style={{marginRight: '5%'}}>Подробнее →</a>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
           </div>
           <div className='mt-4'>
             <h2>Свяжитесь с нами!</h2>
