@@ -69,8 +69,7 @@ function Advantages() {
             <img loading="lazy" style={{width: '25px', height: '27px'}} src="/images/shared/pdf_3997593.png" alt="pdf" />
             <a target="_blank" className='link align-self-end' href={el.link}>{el.name}</a>
           </div>
-          <button className='my-button' onClick={openForm}>Заказать бесплатный <span className='text-nowrap'>образец <span className='text-danger'>*</span></span></button>
-          <div className='text-danger'>*Только для юридических лиц</div>
+          <button className='my-button' onClick={openForm}>Оставить заявку</button>
         </div>
       </div>
       <div>
