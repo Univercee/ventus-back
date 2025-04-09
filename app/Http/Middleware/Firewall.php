@@ -9,14 +9,13 @@ use Illuminate\Support\Facades\Cookie;
 use Symfony\Component\HttpFoundation\Response;
 
 const SUSPECT_LIST = [
-    '213.87.90.51',
-    '129.227.149.22',
-    '94.25.169.249',
-    '91.221.199.73',
-    '213.87.89.17',
-    '83.220.238.19',
-    '79.137.138.0',
-    '79.137.151.0'
+    '94.25.0.0',
+    '213.87.0.0',
+    '83.220.0.0',
+    '79.137.0.0',
+    '27.115.0.0',
+    '185.212.0.0',
+    '95.165.0.0'
 ];
 
 class Firewall
@@ -57,8 +56,8 @@ class Firewall
         $i = 0;
         $ip = ip2long($ip);
         while(!$in_list && $i < count(SUSPECT_LIST)) {
-            $ip_from = ip2long(join('.', [...array_slice(explode('.', SUSPECT_LIST[$i]), 0, 3), '0']));
-            $ip_to = ip2long(join('.', [...array_slice(explode('.', SUSPECT_LIST[$i]), 0, 3), '255']));
+            $ip_from = ip2long(SUSPECT_LIST[$i]);
+            $ip_to = ip2long(join('.', [...array_slice(explode('.', SUSPECT_LIST[$i]), 0, 2), '255', '255']));
             $in_list = $ip >= $ip_from && $ip <= $ip_to;
             $i++;
         }
