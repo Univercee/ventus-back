@@ -2,10 +2,12 @@ import { useEffect, useState } from "react"
 import BarsToggler from "@components/bars-toggler"
 import links from '@data/links.json'
 import markets from '@data/markets.json'
+import FormModal from "@components/form-modal"
 
 function Header({className='', showHeaderBgPosition = 0}){
   const [isOpen, setIsOpen] = useState(false)
   const [scrollPosition, setScrollPosition] = useState(0)
+  const [showForm, setShowForm] = useState(false)
 
   useEffect(()=>{
     document.body.style.overflow = isOpen&&window.innerWidth<=576?'hidden':'auto'
@@ -27,8 +29,13 @@ function Header({className='', showHeaderBgPosition = 0}){
     setIsOpen(o => !o)
   }
 
-  function scrollToForm(){
-    document.getElementById('form-element').scrollIntoView()
+  function closeForm(){
+    setShowForm(false)
+  }
+
+  function openForm(){
+    setIsOpen(false)
+    setShowForm(true)
   }
 
   return (
@@ -72,6 +79,7 @@ function Header({className='', showHeaderBgPosition = 0}){
           </div>
         </div>
         <div className="tablet">
+          {showForm && <FormModal close={closeForm}></FormModal>}
           <div className="nav-toggler">
             <BarsToggler isOpen={isOpen} toggle={toggle}></BarsToggler>
           </div>
@@ -87,7 +95,7 @@ function Header({className='', showHeaderBgPosition = 0}){
               </div>
             </div>
             <div className="d-flex flex-column align-items-center justify-content-between gap-3">
-              <a onClick={scrollToForm}><button onClick={onLinkClick} className="my-button w-100">Оставить заявку</button></a>
+              <button onClick={openForm} className="my-button w-100">Оставить заявку</button>
               <div className='d-flex gap-3'>
                 <a href={links.instagram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.instagram.image} alt="instagram" /></a>
                 <a href={links.telegram.link}><img loading="lazy" style={{height: '1.7rem'}} src={links.telegram.image} alt="telegram" /></a>
