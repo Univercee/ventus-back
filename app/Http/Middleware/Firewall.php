@@ -34,15 +34,15 @@ class Firewall
     public function handle(Request $request, Closure $next): Response
     {
         $ip = $_SERVER['REMOTE_ADDR'];
-        if(!$this->verify($ip)) {
+        if($this->isSuspect($ip)) {
             return redirect('/firewall?to='. $request->route()->uri);
         }
         return $next($request);
     }
 
     //
-    private function verify($ip){
-        return($this->isSessionExists() || !$this->isAndroid());
+    private function isSuspect($ip){
+        return(!$this->isSessionExists() && ($this->isAndroid() || $this->isIPv6($ip) || $this->inSuspectList($ip)));
     }
 
     //
