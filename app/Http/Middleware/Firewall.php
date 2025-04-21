@@ -42,7 +42,7 @@ class Firewall
 
     //
     private function verify($ip){
-        return($this->isSessionExists() || (!$this->isIPv6($ip) && !$this->inSuspectList($ip)));
+        return($this->isSessionExists() || !$this->isAndroid());
     }
 
     //
@@ -68,6 +68,12 @@ class Firewall
             $i++;
         }
         return $in_list;
+    }
+
+    //
+    private function isAndroid(){
+        $useragent=$_SERVER['HTTP_USER_AGENT'];
+        return str_contains($useragent, 'Android');
     }
     
 }
