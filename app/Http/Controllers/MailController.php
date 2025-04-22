@@ -37,7 +37,7 @@ class MailController extends Controller
         $token = $validated['token'];
         $date = date("Y-m-d H:i:s");
         $text = "Имя: $name\n";
-        $text .= "Номер телефона: +$phone\n";
+        $text .= "Номер телефона: +7$phone\n";
         $date .= "Дата: $date\n";
 
         if(isset($validated["description"]) && $validated["description"] > 0){
