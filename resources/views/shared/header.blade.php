@@ -34,17 +34,6 @@
                 <img loading="lazy" src="/images/socials/rutube.svg" alt="rubute" style="height: 1.7rem;">
               </a>
             </div>
-            <div class="d-flex gap-3 align-items-center header__markets mx-2">
-              <a href="https://www.wildberries.ru/brands/311027089-ventus-fresh">
-                <img loading="lazy" src="/images/socials/wb.webp" alt="wildberries" style="height: 1.7rem;">
-              </a>
-              <a href="https://www.ozon.ru/seller/ventus-fresh-1462023/stroitelstvo-i-remont-9700/?miniapp=seller_1462023">
-                <img loading="lazy" src="/images/socials/ozon.webp" alt="ozon" style="height: 1.7rem;">
-              </a>
-              <a href="https://market.yandex.ru/business--ventus-fresh/92498005">
-                <img loading="lazy" src="/images/socials/yandex_market.webp" alt="yandex market" style="height: 1.7rem;">
-              </a>
-            </div>
             <div class="d-flex flex-column justify-content-center desktop">
               <a class="link" href="tel:+74953637776">+7 (495) 363-77-76</a>
             </div>
@@ -101,17 +90,6 @@
           </a>
           <a href="https://rutube.ru/channel/36851173/">
             <img loading="lazy" src="/images/socials/rutube.svg" alt="rutube" style="height: 1.7rem;">
-          </a>
-        </div>
-        <div class="header__markets">
-          <a href="https://market.yandex.ru/business--ventus-fresh/92498005" class="header__icon">
-            <img loading="lazy" src="/images/socials/yandex_market.webp" alt="Yandex Market">
-          </a>
-          <a href="https://www.wildberries.ru/brands/311027089-ventus-fresh" class="header__icon">
-            <img loading="lazy" src="/images/socials/wb.webp" alt="Wildberries" style="height: 15px;">
-          </a>
-          <a href="https://www.ozon.ru/seller/ventus-fresh-1462023/stroitelstvo-i-remont-9700/?miniapp=seller_1462023" class="header__icon">
-            <img loading="lazy" src="/images/socials/ozon.webp" alt="Ozon" style="height: 12px;">
           </a>
         </div>
         <ul class="header__contacts">

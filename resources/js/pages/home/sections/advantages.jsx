@@ -48,18 +48,13 @@ function Advantages() {
       </div>
       <div className='ticket w-100 mb-4 d-flex gap-4 section-content' style={{'--delay': '0.8s'}}>
         <div className='d-flex flex-column advantages__preview' style={{flex: '1 1 50%'}}>
-            <div className='d-flex gap-3 align-items-center'>
-              <a href={markets.wb.link}><img  style={{height: '2.5rem'}} src={markets.wb.imageSm} alt="wildberries" /></a>
-              <a href={markets.ozon.link}><img  style={{height: '2.5rem'}} src={markets.ozon.imageSm} alt="ozon" /></a>
-              <a href={markets.yaMarket.link}><img  style={{height: '2.5rem'}} src={markets.yaMarket.imageSm} alt="yandex market" /></a>
-            </div>
             <div className='flex-grow-1 d-flex align-items-center w-100' style={{aspectRatio: '3.75/1'}}>
               <img loading='lazy' src="/images/home/product.webp" className='w-100'/>
             </div>
         </div>
         <div className='flex-grow-1 d-flex flex-column gap-2' style={{flex: '1 1 50%'}} id='fast-link-advantages'>
           <div className='d-flex flex-column gap-2 mb-2'>
-            <Row name={"Воздухообмен (∆Р=100Па)"} value={"40м.куб/ч"}></Row>
+            <Row name={"Воздухообмен (∆Р=10Па)"} value={"до 40м.куб/ч"}></Row>
             <Row name={"Индекс звукоизоляции"} value={"41дБ"}></Row>
             <Row name={"Габариты (мм)"} value={"25x20x400"}></Row>
             <Row name={"Тип установки"} value={"фрезеровочный"}></Row>
