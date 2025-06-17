@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react"
 import BarsToggler from "@components/bars-toggler"
 import links from '@data/links.json'
-import markets from '@data/markets.json'
 import FormModal from "@components/form-modal"
 
-function Header({className='', showHeaderBgPosition = 0}){
+function Header(){
   const [isOpen, setIsOpen] = useState(false)
   const [scrollPosition, setScrollPosition] = useState(0)
   const [showForm, setShowForm] = useState(false)
@@ -40,8 +39,8 @@ function Header({className='', showHeaderBgPosition = 0}){
 
   return (
     <>
-      <header className={`header ${className}`}>
-        <div  className={`header__wrapper ${scrollPosition>showHeaderBgPosition?'bg-white shadow':''}`}>
+      <header className="header">
+        <div  className={`header__wrapper ${scrollPosition>0?'bg-white shadow':''}`}>
           <div className="px-4">
             <div className='header__content'>
               <div className="d-flex flex-column">

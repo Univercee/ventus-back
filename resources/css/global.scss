@@ -9,13 +9,6 @@
   min-height: 100dvh;
 }
 
-
-h1 {
-  font-size: 3rem;
-  text-transform: uppercase !important;
-  letter-spacing: .3rem !important;
-}
-
 h2{
   font-size: 2.3rem;
   text-align: center;
@@ -208,15 +201,6 @@ section {
   border-radius: .75rem;
 }
 
-
-.showup {
-  // opacity: 0;
-}
-
-.appear {
-  animation: appear 1s ease 0s forwards;
-}
-
 .dissolve {
   animation: appear 1.5s ease .5s forwards reverse;
 }
@@ -286,7 +270,12 @@ body {
   }
 }
 
-header {
+.header {
+  position: fixed;
+  width: 100%;
+  z-index: 99;
+  top: 0;
+
   nav {
     overflow: scroll;
     padding: 3rem;
@@ -311,12 +300,6 @@ header {
       display: none;
     }
   }
-}
-
-.header {
-  position: fixed;
-  width: 100%;
-  z-index: 99;
 
   &__wrapper {
     padding-top: 1rem;
@@ -423,7 +406,8 @@ main {
   flex-direction: column;
 }
 
-footer {
+
+.footer {
   background-color: $color-blue-dark;
   color: $color-light;
   padding: 50px 0;
@@ -431,9 +415,7 @@ footer {
   h4 {
     color: white !important;
   }
-}
-
-.footer {
+  
   &__wrapper {
     display: flex;
     justify-content: space-between;
@@ -477,22 +459,11 @@ footer {
     }
   }
 }
-@media screen and (max-width: 1100px) {
-  .header__markets {
-    display: none !important;
-  }
-}
 
 @media screen and (max-width: 396px) {
   nav {
     gap: 4rem;
     justify-content: center;
-  }
-
-  .header__markets {
-    flex-direction: column;
-    gap: 0 !important;
-    align-items: center;
   }
 
   .header__contacts {
@@ -566,13 +537,13 @@ footer {
     --t: 3px;
   }
 
-  h1, h2{
+  h2{
     letter-spacing: .4rem !important;
   }
 }
 
 @include media-breakpoint-down(sm) {
-  header nav {
+  .header nav {
     width: 100dvw;
     right: -100dvw;
   }
@@ -596,7 +567,7 @@ footer {
     word-wrap: break-word;
   }
 
-  h1, h2{
+  h2{
     letter-spacing: .4rem !important;
     word-wrap: break-word;
   }

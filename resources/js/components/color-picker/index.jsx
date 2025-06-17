@@ -3,7 +3,7 @@
 const COLORS = [
   '#3572EF',
   '#006494',
-  '#EEEEEE',
+  '#ffffff',
   '#293241',
   '#00b4d8',
   '#6ECFF6',
@@ -15,14 +15,16 @@ const COLORS = [
   '#354f52'
 ]
 
-function ColorPicker(){
+function ColorPicker({setColor=()=>{}, color}){
   return (
     <div className='color-picker d-flex flex-wrap w-100' style={{gap: '4%'}}>
       {COLORS.map((el, i)=>(
         <div 
           key={i}
-          className={`color-picker__item mb-2`}
-          style={{background: el}}>
+          className={`color-picker__item mb-2 ${color==el?'active':''}`}
+          style={{background: el}}
+          onClick={()=>{setColor(el)}}
+          >
         </div>
       ))}
     </div>

@@ -20,7 +20,6 @@
 }
 
 .preview {
-  background-image: url('../../../../public/3d/bg.webp');
   padding: 0 !important;
   padding-top: 0 !important;
   margin-top: 0 !important;
@@ -186,12 +185,6 @@
   }
 }
 
-@include media-breakpoint-down(xl) {
-  .preview h1 {
-    font-size: 3vw;
-  }
-}
-
 //=====================BREAKPOINTS
 @include media-breakpoint-down(md) {
   .advantages {
@@ -207,10 +200,6 @@
       align-items: center;
       gap: 3rem;
      }
-  }
-
-  .preview {
-    background-image: url('../../../../public/3d/bg_mobile.webp');
   }
 
   .preview__slider {
@@ -231,19 +220,5 @@
     width: 100%;
     height: 1px;
     margin: 1rem 0 !important;
-  }
-}
-
-@include media-breakpoint-down(sm){
-  .preview {
-    h1 {
-      font-size: 4vw;
-    }
-
-    &__title-wrapper {
-      width: calc(100vw - 3rem);
-      text-align: center;
-      left: auto;
-    }
   }
 }

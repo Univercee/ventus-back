@@ -5,7 +5,7 @@ _docs.forEach(el => {el.linkName = el.name.split('.')[0]})
 
 function Footer(){
   return (
-    <footer>
+    <footer className='footer'>
       <div className="container-lg text-white">
         <div className="footer__wrapper">
 

@@ -21,6 +21,10 @@
     // cursor: pointer;
     border-radius: .5rem;
 
+    &.active {
+      border: solid white 3px;
+    }
+
     // &:hover {
     //   border: solid #293241 3px;
     // }

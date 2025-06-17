@@ -60,12 +60,12 @@ mix.alias({
   '@libs': path.resolve(__dirname, 'resources/js/libs'),
   '@': path.resolve(__dirname, 'resources/js/src')
 })
-.options({
-  hmrOptions: {
-    host: env.DEV_HOST,
-    port: 8000
-  }
-})
+// .options({
+//   hmrOptions: {
+//     host: env.DEV_HOST,
+//     port: 8000
+//   }
+// })
 
 mix.webpackConfig({
   resolve: {
